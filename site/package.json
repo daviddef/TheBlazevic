@@ -52,7 +52,7 @@
     "check:datalinks": "python3 ../tools/datalinks.py",
     "check:notes": "python3 ../tools/notescheck.py",
     "check:household": "python3 ../tools/householdcheck.py",
-    "check:snapshots": "python3 ../tools/snapshots.py",
+    "check:snapshots": "python3 node_modules/@daviddef/archive-kit/kit/tools/snapshots.py --root .. --check",
     "check:era-ground": "python3 ../tools/build_era.py --check",
     "check:era": "python3 ../tools/build_era.py --living-urls && python3 node_modules/@daviddef/archive-kit/kit/tools/checkera.py --dist \"${ARCHIVE_OUT:-dist}\" --snapshot src/data/era-snapshot.json --living-urls ../../private/blazevic/era-living.json --require-tracked",
     "check:era:selftest": "python3 node_modules/@daviddef/archive-kit/kit/tools/era_selftest.py"

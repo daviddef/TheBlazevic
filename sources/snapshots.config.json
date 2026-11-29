@@ -1,0 +1,11 @@
+{
+ "imageDir": "snaps",
+ "people": [
+  {"file": "site/src/data/people.json", "route": "/people/{slug}/"},
+  {"file": "site/src/data/ancestors.json", "route": "/people/{slug}/"},
+  {"file": "site/src/data/found.json", "route": "/found/{slug}/",
+   "via": {"key": "ahn", "file": "site/src/data/ancestors.json", "route": "/people/{slug}/"}}
+ ],
+ "require": ["view", "captured"],
+ "repo": "https://github.com/daviddef/TheBlazevic/blob/main"
+}

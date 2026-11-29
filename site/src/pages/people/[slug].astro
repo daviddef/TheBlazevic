@@ -11,7 +11,7 @@ import latin from "../../data/latincases.json";
 import evidence from "../../data/evidence.json";
 import readings from "../../data/readings.json";
 import snapshots from "../../data/snapshots.json";
-import Snapshot from "../../components/Snapshot.astro";
+import Snapshot from "@daviddef/archive-kit/components/Snapshot.astro";
 import linkage from "../../data/linkage.json";
 import dupes from "../../data/duplicates.json";
 import placefixes from "../../data/placefixes.json";
@@ -679,7 +679,7 @@ const SPOUSES = STORYMODE && !LS ? spouses.filter((r) => !heldOutRow(r)).map(spo
         <div class="lab">{snaps.length} {snaps.length === 1 ? "page" : "pages"} kept</div>
         <p class="dek">The page as it was read, with the film, the image number and a link to the
         viewer. <a href={u("/snapshots/")}>What a snapshot is and is not →</a></p>
-        {snaps.map((s) => <Snapshot s={s} compact />)}
+        {snaps.map((s) => <Snapshot s={s} compact linkable={publicHref} />)}
       </PersonSection>
     )}
 

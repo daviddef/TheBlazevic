@@ -23,7 +23,8 @@ import { u } from "../../lib/url.js";
 import F from "../../data/found.json";
 import { md, plain } from "@daviddef/archive-kit/lib/md.js";
 import snapshots from "../../data/snapshots.json";
-import Snapshot from "../../components/Snapshot.astro";
+import { publicHref } from "../../lib/plain.js";
+import Snapshot from "@daviddef/archive-kit/components/Snapshot.astro";
 import ancestors from "../../data/ancestors.json";
 
 export function getStaticPaths() {
@@ -98,7 +99,7 @@ const relationHtml = md(kin.map((k, i) => (k.href ? `\u0001${i}\u0001` : k.text)
   {snaps.length > 0 && (
     <section class="blk">
       <h2>The register page</h2>
-      {snaps.map((s) => <Snapshot s={s} compact />)}
+      {snaps.map((s) => <Snapshot s={s} compact linkable={publicHref} />)}
     </section>
   )}
 
