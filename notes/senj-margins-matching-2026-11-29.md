@@ -67,6 +67,10 @@ Snapshots: `/snapshots/`, one per entry. Disagreements with the tree, and the qu
 |---|---|---|---|---|
 | 1828–1846 | Dubrava house 29, the household of Vitus Sekula | House 29 of Dubrava: «Vitus Sekula», born 5 April 1787; «Paulus», born 17 June 1809, illegitimate son of the late Markovich; «Marcus Oreskovich adoptatus», born 18 April 1809, with his sons «Franciscus» (3 June 1844) and «Petrus» (29 June 1846); «Maria uxor Viti», born 2 July 1783; «Lucia uxor Marci», born 14 April 1815; «Maria» (14 May 1820) and «Susanna» (14 July 1823), daughters of Vitus, struck through; and daughters of Marcus, among them «Catharina» (September 1835) and «Francisca» (5 March 1840) | Marcus is written as adopted; the two women born in 1820 and 1823 are written as the daughters of Vitus. | 36 |
 
+## Added to the found list
+
+- Three spouses named only in a margin note: Emilija Ježić (married at Osijek, 28 March 1944), Katica Dragičević (married at Senj, 6 January 1923) and Anka Šestak (married at Karlovac, 9 April 1928). None is in the tree.
+
 ## An earlier reading put right
 
 - The bride of the Zrinski–Papić marriage of 4 May 1919 was born on 16 July 1890, not 16 March (Senj marriages 1859–1920 image 360 entry 17). Changed in the readings, the found list, the snapshot caption and `notes/senj-books-matching-2026-11-27.md`.
@@ -89,5 +93,4 @@ Nothing here has been merged.
 - Margins were looked for only beside baptisms the index matched to a tree person and this archive had not yet cited.
 - The matched pages of Senj births 1859–1877 had been read earlier; only the Špalj entry of 1873 was new.
 - The Otočac birth books of 1834–1858 have no remarks column. Their matched pages were looked at at overview size for later notes only; none was seen beside a matched entry, and those baptisms were not read.
-- Spouses named only in a margin note (Šestak 1928, Dragičević 1923, Ježić 1944) are not added to the found list.
 - The tree holds Božica Tonka Papić (born December 1891) and, apparently, a second entry for her as Tonica Klotilola (1893). Not examined further.

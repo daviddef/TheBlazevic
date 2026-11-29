@@ -1,6 +1,6 @@
 {
  "note": "People read out of a register who are not in the family tree. Deliberately not given slugs and not merged into it: the tree is a MyHeritage export and this archive does not edit it.",
- "count": 1001,
+ "count": 1004,
  "onDirectLine": 2,
  "places": {
   "\"Zubern\" 4, župnija Kranj-Šmartin": 1,
@@ -14,6 +14,7 @@
   "Holy Trinity, North Terrace, Adelaide": 1,
   "Kamenica, Brinje parish, Croatia": 64,
   "Karlobag": 57,
+  "Karlovac": 1,
   "Krivi Put": 41,
   "Križ Kamenica, Brinje parish, Croatia": 2,
   "Križpolje, Brinje parish, Croatia": 1,
@@ -27,6 +28,7 @@
   "Oberfeichting (Zgornje Bitnje) 9, župnija Kranj-Šmartin": 6,
   "Oberfeichting (Zgornje Bitnje), župnija Kranj-Šmartin": 1,
   "Oberfeichting bei St. Ursula 9, župnija Kranj-Šmartin": 1,
+  "Osijek": 1,
   "Otocac": 1,
   "Otočac": 29,
   "Otočac, house No. 53": 2,
@@ -37,7 +39,7 @@
   "Prozor, Otočac": 2,
   "Sacred Heart Cathedral, Broken Hill, New South Wales": 1,
   "Selce": 18,
-  "Senj": 354,
+  "Senj": 355,
   "Senjska Draga": 3,
   "Solomontown, South Australia": 1,
   "Stražišče 84, župnija Kranj-Šmartin": 1,
@@ -10068,6 +10070,36 @@
    "place": "Novi Vinodolski",
    "citation": "Novi Vinodolski births 1875–1900 (FamilySearch waypoint 9R28-YWG), image 249: born 12, baptised 19 January 1890, «Ivan Anton», son of Franjo Bačić, a corporal of the financial guard, and Roža née Blažević; ark 3:1:3QSQ-G99X-R9W5-8; read at full size. Snapshot /snapshots/#novi-baptism-1890-01-ivan-anton-bacic; notes/neighbour-towns-matching-2026-11-29.md",
    "slug": "ivan-anton-bacic-of-1890"
+  },
+  {
+   "name": "Emilija Ježić married Osijek March 1944",
+   "ahn": null,
+   "relation": "Wife of Ivan Blažević (born 1888) of Senj; the marriage dissolved by a court judgment of 16 January 1968",
+   "event": "marriage",
+   "date": "28 March 1944",
+   "place": "Osijek",
+   "citation": "Senj births 1878–1894 (FamilySearch waypoint 9R2D-JWL), image 156 entry 4: in the margin of the baptism of «Ivan» Blažević, 4 January 1888: married at Osijek on 28 March 1944 to «Emilija Ježić» (no. 59/1944); on a pasted slip, the marriage dissolved by the Rijeka District Court on 16 January 1968; ark 3:1:3QS7-L99X-1QY2; read at full size. Snapshot /snapshots/#senj-baptism-1888-01-ivan-blazevic; notes/senj-margins-matching-2026-11-29.md",
+   "slug": "emilija-jezic-married-osijek-march-1944"
+  },
+  {
+   "name": "Katica Dragičević married Senj January 1923",
+   "ahn": null,
+   "relation": "Wife of Anton Krmpotić (born 1890) of Senj",
+   "event": "marriage",
+   "date": "6 January 1923",
+   "place": "Senj",
+   "citation": "Senj births 1878–1894 (FamilySearch waypoint 9R2D-JWL), image 200 entry 59: in the margin of the baptism of «Anton» Krmpotić, 3 August 1890: married at Senj on 6 January 1923 to «Katica Dragičević»; ark 3:1:3QS7-L99X-17WC; read at full size. Snapshot /snapshots/#senj-baptism-1890-08-anton-krmpotic; notes/senj-margins-matching-2026-11-29.md",
+   "slug": "katica-dragicevic-married-senj-january-1923"
+  },
+  {
+   "name": "Anka Šestak married Karlovac April 1928",
+   "ahn": null,
+   "relation": "Wife of Marijan Blažević (born 1891) of Senj",
+   "event": "marriage",
+   "date": "9 April 1928",
+   "place": "Karlovac",
+   "citation": "Senj births 1878–1894 (FamilySearch waypoint 9R2D-JWL), image 226 entry 88: in the margin of the baptism of «Marijan» Blažević, 9 December 1891: married in Holy Trinity church, Karlovac, on 9 April 1928 to «Anka Šestak»; ark 3:1:3QSQ-G99X-1QY1; read at full size. Snapshot /snapshots/#senj-baptism-1891-12-marijan-blazevic; notes/senj-margins-matching-2026-11-29.md",
+   "slug": "anka-sestak-married-karlovac-april-1928"
   }
  ]
 }
