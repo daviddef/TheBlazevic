@@ -3,7 +3,7 @@
 "built": "2026-11-29",
 "catalogueBuilt": "2026-11-29",
 "inputs": {
-"site/src/data/searched.json": "9075b0ade0ffd58e",
+"site/src/data/searched.json": "1d7e4c6b3e00b6de",
 "site/src/data/people.json": "78a0a2b91365d3fd",
 "site/src/data/families.json": "73c8a9ff2b7b8892",
 "site/src/data/living.json": "347436be3b469fca",
@@ -35,6 +35,7 @@
 "glavas": "glavas",
 "grandic": "grandic",
 "grzanic": "grzanic",
+"grzin": "grzin",
 "jellicic": "jellicic",
 "jurcic": "jurcic",
 "kalanj": "kalanj",
@@ -48,6 +49,7 @@
 "lenac": "lenac",
 "loncaric": "loncaric",
 "loncarich": "loncaric",
+"loncsarich": "loncaric",
 "luckinic": "luckinic",
 "maric": "maric",
 "marich": "maric",
@@ -96,6 +98,7 @@
 "glavas": "Glavaš",
 "grandic": "Grandic",
 "grzanic": "Gržanić",
+"grzin": "Grzin",
 "jellicic": "Jelličić",
 "jurcic": "Jurčić",
 "kalanj": "Kalanj",
@@ -330,6 +333,191 @@
 "href": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G99X-R94P-Q?cc=2040054",
 "volumes": [
 "9R28-YWG"
+]
+},
+{
+"id": 334,
+"src": "FamilySearch",
+"volume": "Senj births 1878–1894 (waypoint 9R2D-JWL): tree people's baptisms of 1878–1882 and their margins",
+"years": "1878–1894",
+"span": [
+1878,
+1894
+],
+"what": "Images 19, 25, 51, 67, 85 only, from a private copy. The pages were chosen from FamilySearch's index of the book, and each entry and its margin were read on the page at full size. The index is a way to the page and is not cited. The book…",
+"when": "29 Nov 2026",
+"ord": 20261129,
+"outcome": "yield",
+"surnames": [
+"grzin",
+"prpic",
+"rivosechi",
+"tomljanovic"
+],
+"places": [
+"senj"
+],
+"href": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L99X-17L4?cc=2040054",
+"volumes": [
+"9R2D-JWL"
+]
+},
+{
+"id": 335,
+"src": "FamilySearch",
+"volume": "Senj births 1878–1894 (waypoint 9R2D-JWL): tree people's baptisms of 1883–1887 and their margins",
+"years": "1878–1894",
+"span": [
+1878,
+1894
+],
+"what": "Images 98, 124, 127, 128, 133, 139, 140, 146, 150 only, from a private copy. The pages were chosen from FamilySearch's index of the book, and each entry and its margin were read on the page at full size. The index is a way to the page and…",
+"when": "29 Nov 2026",
+"ord": 20261129,
+"outcome": "yield",
+"surnames": [
+"babic",
+"blazevic",
+"boras",
+"grandic",
+"krmpotic",
+"papic",
+"spalj",
+"zubrinic"
+],
+"places": [
+"senj"
+],
+"href": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L99X-1QNN?cc=2040054",
+"volumes": [
+"9R2D-JWL"
+]
+},
+{
+"id": 336,
+"src": "FamilySearch",
+"volume": "Senj births 1878–1894 (waypoint 9R2D-JWL): tree people's baptisms of 1888–1894 and their margins",
+"years": "1878–1894",
+"span": [
+1878,
+1894
+],
+"what": "Images 156, 170, 195, 200, 224, 225, 226, 244, 250, 254, 260, 262, 265 only, from a private copy. The pages were chosen from FamilySearch's index of the book, and each entry and its margin were read on the page at full size. The index is a…",
+"when": "29 Nov 2026",
+"ord": 20261129,
+"outcome": "yield",
+"surnames": [
+"babic",
+"blazevic",
+"krmpotic",
+"loncaric",
+"papic",
+"spalj"
+],
+"places": [
+"senj"
+],
+"href": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L99X-1QY2?cc=2040054",
+"volumes": [
+"9R2D-JWL"
+]
+},
+{
+"id": 337,
+"src": "FamilySearch",
+"volume": "Senj births 1756–1858 (waypoint 9R2M-L27): two baptisms of 1855 and 1858 and their margins",
+"years": "1756–1858",
+"span": [
+1756,
+1858
+],
+"what": "Images 546, 574 only, from a private copy. The pages were chosen from FamilySearch's index of the book, and each entry and its margin were read on the page at full size. The index is a way to the page and is not cited. The book was not…",
+"when": "29 Nov 2026",
+"ord": 20261129,
+"outcome": "yield",
+"surnames": [
+"blazevic",
+"loncaric"
+],
+"places": [
+"senj"
+],
+"href": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L99C-5T17?cc=2040054",
+"volumes": [
+"9R2M-L27"
+]
+},
+{
+"id": 338,
+"src": "FamilySearch",
+"volume": "Senj births 1859–1877 (waypoint 9R2D-JW5): one baptism of 1873",
+"years": "1859–1877",
+"span": [
+1859,
+1877
+],
+"what": "Images 300 only, from a private copy. The pages were chosen from FamilySearch's index of the book, and each entry and its margin were read on the page at full size. The index is a way to the page and is not cited. The book was not walked.",
+"when": "29 Nov 2026",
+"ord": 20261129,
+"outcome": "yield",
+"surnames": [
+"spalj"
+],
+"places": [
+"senj"
+],
+"href": "https://www.familysearch.org/ark:/61903/3:1:3QS7-899X-179V?cc=2040054",
+"volumes": [
+"9R2D-JW5"
+]
+},
+{
+"id": 339,
+"src": "FamilySearch",
+"volume": "Otočac Church Census (Stanje duša) 1710–1846, filmed with Deaths 1780–1836 and Marriages 1859–1872 (waypoint 9R2D-16X): the census household of Dubrava house 29",
+"years": "1710–1872",
+"span": [
+1710,
+1872
+],
+"what": "Image 36 only, from a private copy: the left page, house 29, read at full size. The book was not walked.",
+"when": "29 Nov 2026",
+"ord": 20261129,
+"outcome": "yield",
+"surnames": [
+"oreskovic",
+"sekula"
+],
+"places": [
+"otocac"
+],
+"href": "https://www.familysearch.org/ark:/61903/3:1:3QS7-899F-MQ7M?cc=2040054",
+"volumes": [
+"9R2D-16X"
+]
+},
+{
+"id": 340,
+"src": "FamilySearch",
+"volume": "Senj marriages 1859–1920 (waypoint 9R2D-N3F): the bride's birth figure in the Zrinski–Papić marriage of 1919 read again",
+"years": "1859–1920",
+"span": [
+1859,
+1920
+],
+"what": "Image 360 entry 17 only, from a private copy, read again at larger size. The book was not walked.",
+"when": "29 Nov 2026",
+"ord": 20261129,
+"outcome": "yield",
+"surnames": [
+"papic"
+],
+"places": [
+"senj"
+],
+"href": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G99X-176N?cc=2040054",
+"volumes": [
+"9R2D-N3F"
 ]
 },
 {
@@ -6183,12 +6371,12 @@
 "stats": {
 "a surname but no place the people records name": 57,
 "internal (the archive's own data audits, not a source)": 9,
-"shown on person pages (by tag)": 205,
+"shown on person pages (by tag)": 212,
 "no surname tag": 60,
 "wanted at a place (pending or blocked, no surname): shown to anyone at the place": 3
 },
 "totals": {
-"register": 334,
-"shown": 208
+"register": 341,
+"shown": 215
 }
 }

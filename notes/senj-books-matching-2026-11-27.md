@@ -44,7 +44,7 @@ Snapshots: `/snapshots/`, one per entry. Disagreements with the tree are on `/co
 | 14 May 1918 | Ivan Belobarbić and Lucija Špalj | «Ivan Belobarbić», sailor, born 15 February 1894, and «Lucija Špalj», born 14 January 1894, of Sv. Jelena; parents the late Anton Belobarbić and Vinka née Lukanović; Josip Špalj and Ana née Prpić | The tree has the marriage in 1919; the register has 14 May 1918. The groom's parents are new. | 354, 7 |
 | 18 August 1918 | Marko Ridjan and Ana Papić | «Marko Ridjan», born 2 August 1895 at Podvinje, and «Ana Papić», born 25 May 1888; parents Josip Ridjan and Ivka Ivezić; Josip Papić and Antonija née Prpić | The tree has 18 August 1919; the register has 18 August 1918. The groom's parents are new. | 355, 16 |
 | 11 November 1918 | Juraj Sučić and Marija Anka Kalanj | «Juraj Sučić», barber, born 15 April 1892, and «Marija Anka Kalanj», born 4 October 1897, of Klenovica; parents Vjekoslav Sučić and Ana née Butković; Lovro Kalanj and Klara née Blažević | The date, his birth day and his parents are new. | 356, 23 |
-| 4 May 1919 | Mate Ludvik Zrinski and Marija Papić | «Mate Ludvik Zrinski», born 16 September 1889, and «Marija Papić», born 16 March 1890, tobacco-factory worker; parents the late Mate Zrinski and Katarina; the late Stjepan Papić and Anica née Fajdetić | Her marriage, husband and full birth date are new. | 360, 17 |
+| 4 May 1919 | Mate Ludvik Zrinski and Marija Papić | «Mate Ludvik Zrinski», born 16 September 1889, and «Marija Papić», born 16 July 1890, tobacco-factory worker; parents the late Mate Zrinski and Katarina; the late Stjepan Papić and Anica née Fajdetić | Her marriage, husband and full birth date are new. | 360, 17 |
 | 18 October 1919 | Jakov Pajdaš and Andjelika Boras | «Jakov Pajdaš», widower, born 2 May 1883, and «Andjelika Boras», born 9 October 1888; parents the late Juraj Pajdaš and the late Franjka née Milošević; Ivan Boras and Vlada née Baričević | The year agrees; the day and the groom's parents are new. | 363, 41 |
 
 ## Deaths (waypoint 9R2D-K6D)
@@ -99,3 +99,7 @@ Snapshots: `/snapshots/`, one per entry. Disagreements with the tree are on `/co
 - Whether Ivan Prpić and Matia, parents of Olga Oktavia in 1886, are the couple married in 1884.
 - The parents the tree gives Nikola Žubrinić, born 1880.
 - The death year on the slip pasted beside Marijan Krmpotić is read as 1952 for the reasons on `/corrections/`; the Zagreb death register would settle it.
+
+## Put right on 29 November 2026
+
+The bride of 4 May 1919 was first read here as born in March 1890. The month figure, looked at again at larger size, is VII, July, and her baptism (Senj births 1878–1894 image 200 entry 60) gives 16 July 1890.

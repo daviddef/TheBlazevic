@@ -975,11 +975,11 @@
  },
  {
   "id": "@I508319@",
-  "kind": "disputed",
+  "kind": "corrected",
   "what": "Recorded a woman, under a man's name",
   "tree": "Nikula Zubrinic, born 1886 at Senj — sex recorded F, child of Andre Zubrinić and Franciska Brajković",
-  "record": "Nikula is a Croatian form of Nikola, and 28 of the 29 other people here bearing that name are men",
-  "why": "Cited to a FamilySearch image of the Senj books that has not been read out here. Until it is, the archive has the tree's name and the tree's sex field, and they contradict each other.",
+  "record": "Entered as a son («zakonit»), born 9, baptised 13 September 1886, of Andre Zubrinić and Francika née Brajković",
+  "why": "Senj births 1878–1894 image 139 entry 86, read at full size: the legitimacy column has «zakonit», the form for a boy, where the next entry has «zakonita». This entry was left open until the page was read. Snapshot /snapshots/#senj-baptism-1886-09-nikula-zubrinic.",
   "href": "/impossible"
  },
  {
@@ -3078,5 +3078,401 @@
   "record": "A Nikola Blažević born 2 and baptised 8 September 1889, marked dead on 5 February 1890, is entered as a son of Mijo Blažević and Ruža née Butorac, Polje 136",
   "why": "Krmpotske Vodice births 1815–1896 image 123 entry 54, read at full size. Name and both years agree and the parents do not. It may be the same child; nothing is merged without the tree owner. Snapshot /snapshots/#krmpote-baptism-1889-09-nikola-blazevic.",
   "href": "/people/nikola-blazevic-8/"
+ },
+ {
+  "id": "@I508310@",
+  "kind": "corrected",
+  "what": "Death date",
+  "tree": "Died 28 March 1944",
+  "record": "Died at Rijeka on 13 April 1972; 28 March 1944 is the day of a marriage, at Osijek, to Emilija Ježić",
+  "why": "Senj births 1878–1894 image 156 entry 4, read at full size. A note under the name gives the marriage; a pasted slip gives the death, and a judgment of January 1968 dissolving that marriage. Snapshot /snapshots/#senj-baptism-1888-01-ivan-blazevic.",
+  "href": "/people/ivan-blazevic-3/"
+ },
+ {
+  "id": "@I508310@",
+  "kind": "upgraded",
+  "what": "Birth date",
+  "tree": "Born 1888",
+  "record": "Born 3, baptised 4 January 1888",
+  "why": "Senj births 1878–1894 image 156 entry 4, read at full size. Snapshot /snapshots/#senj-baptism-1888-01-ivan-blazevic.",
+  "href": "/people/ivan-blazevic-3/"
+ },
+ {
+  "id": "@I508358@",
+  "kind": "corrected",
+  "what": "Death date",
+  "tree": "Died 17 March 1971",
+  "record": "Died at Zagreb on 15 February 1971",
+  "why": "Senj births 1878–1894 image 85 entry 69, read at full size. 17 March 1971 is the day the note was entered. Snapshot /snapshots/#senj-baptism-1882-10-milka-rivosechi.",
+  "href": "/people/milka-rivosechi/"
+ },
+ {
+  "id": "@I508358@",
+  "kind": "upgraded",
+  "what": "Birth date",
+  "tree": "Born 1882",
+  "record": "Born 28 September, baptised 15 October 1882",
+  "why": "Senj births 1878–1894 image 85 entry 69, read at full size. Snapshot /snapshots/#senj-baptism-1882-10-milka-rivosechi.",
+  "href": "/people/milka-rivosechi/"
+ },
+ {
+  "id": "@I508817@",
+  "kind": "corrected",
+  "what": "Sex",
+  "tree": "A daughter",
+  "record": "A son: «Marijan», entered «zakonit»",
+  "why": "Senj births 1878–1894 image 226 entry 88, read at full size. The later notes use the forms for a man, and record a marriage to a woman. Snapshot /snapshots/#senj-baptism-1891-12-marijan-blazevic.",
+  "href": "/people/marijan-blazevic-3/"
+ },
+ {
+  "id": "@I508817@",
+  "kind": "upgraded",
+  "what": "Marriage",
+  "tree": "No marriage",
+  "record": "Married Anka Šestak in Holy Trinity church, Karlovac, on 9 April 1928",
+  "why": "Senj births 1878–1894 image 226 entry 88, read at full size. From a note in the margin of the baptism. The death on 6 October 1969 at Karlovac agrees with the tree. Snapshot /snapshots/#senj-baptism-1891-12-marijan-blazevic.",
+  "href": "/people/marijan-blazevic-3/"
+ },
+ {
+  "id": "@I509129@",
+  "kind": "corrected",
+  "what": "Sex",
+  "tree": "A daughter",
+  "record": "A son: «Vićenco Marijan», entered «zakonit»",
+  "why": "Senj births 1878–1894 image 250 entry 48, read at full size. Snapshot /snapshots/#senj-baptism-1893-07-vicenco-marijan-papic.",
+  "href": "/people/vicenco-marijan-papic/"
+ },
+ {
+  "id": "@I509129@",
+  "kind": "upgraded",
+  "what": "Birth date",
+  "tree": "Born 1893",
+  "record": "Born 15, baptised 30 July 1893",
+  "why": "Senj births 1878–1894 image 250 entry 48, read at full size. Snapshot /snapshots/#senj-baptism-1893-07-vicenco-marijan-papic.",
+  "href": "/people/vicenco-marijan-papic/"
+ },
+ {
+  "id": "@I508345@",
+  "kind": "open",
+  "what": "Son or daughter?",
+  "tree": "A daughter",
+  "record": "The name is «Marijan Vincenza»; the next column ends in the form used of a girl, with a letter written above it; the death note of 1948 says «umro», the form used of a man",
+  "why": "Senj births 1878–1894 image 133 entry 30, read at full size. The page does not settle it. The tree is unchanged. Snapshot /snapshots/#senj-baptism-1886-03-marijan-vincenza-boras.",
+  "href": "/people/marijan-vincenza-boras/"
+ },
+ {
+  "id": "@I508345@",
+  "kind": "upgraded",
+  "what": "Birth date and place of death",
+  "tree": "Born 1886; died 11 September 1948",
+  "record": "Born 1, baptised 25 March 1886; died 11 September 1948 at Murska Sobota",
+  "why": "Senj births 1878–1894 image 133 entry 30, read at full size. Snapshot /snapshots/#senj-baptism-1886-03-marijan-vincenza-boras.",
+  "href": "/people/marijan-vincenza-boras/"
+ },
+ {
+  "id": "@I508352@",
+  "kind": "open",
+  "what": "Birth and death on one day?",
+  "tree": "Born and died 27 July 1883",
+  "record": "Born 27 July, baptised 12 August 1883; a pencil note gives a death on 27 July 1883",
+  "why": "Senj births 1878–1894 image 98 entry 60, read at full size. A child cannot have died sixteen days before being baptised, so one of the dates is wrong. The page does not say which. Snapshot /snapshots/#senj-baptism-1883-08-anton-frane-krmpotic.",
+  "href": "/people/anton-frane-krmpotic/"
+ },
+ {
+  "id": "@I508307@",
+  "kind": "open",
+  "what": "Is this the Krmpote couple?",
+  "tree": "Ivan Blažević and Marija Tomljanović, of Senj, with no dates or origin",
+  "record": "Their son Josip, baptised at Senj in November 1885, is entered under the parish of Sveti Jakov in Krmpote, the father a financial guard. An Ivan Blažević and Marija née Tomljanović of Smokvica 114, in that parish, had Juraj baptised in April 1881 and Marija Amalija in January 1884, the father by 1884 a financial guard",
+  "why": "Senj births 1878–1894 image 128 entry 85, read at full size. Probably one couple, with Juraj and Marija Amalija as two more of their children. House 114 also holds other Blažević households, and none of these entries names Ivan's parents. Nothing is merged without the tree owner. Snapshots /snapshots/#senj-baptism-1885-11-josip-blazevic, /snapshots/#krmpote-baptism-1881-04-juraj-blazevic, /snapshots/#krmpote-baptism-1884-01-marija-amalija-blazevic.",
+  "href": "/people/ivan-blazevic-2/"
+ },
+ {
+  "id": "@I504589@",
+  "kind": "open",
+  "what": "His parents",
+  "tree": "Son of Vitus Sekula and Maria",
+  "record": "The census of Dubrava house 29 writes «Marcus Oreskovich adoptatus», born 18 April 1809, in Vitus Sekula's household, where Maria (1820) and Susanna (1823) are written as the daughters of Vitus",
+  "why": "Otočac Church Census (Stanje duša) 1710–1846, filmed with Deaths 1780–1836 and Marriages 1859–1872 image 36, read at full size. The page does not show that Vitus and Maria were Marcus's own parents, and it does not name who were. The tree is unchanged. Snapshot /snapshots/#otocac-census-dubrava-29-sekula.",
+  "href": "/people/marcus-oreskovic-oreskovic/"
+ },
+ {
+  "id": "@I508401@",
+  "kind": "upgraded",
+  "what": "Birth date",
+  "tree": "Born 1878",
+  "record": "Born 15, baptised 20 October 1878",
+  "why": "Senj births 1878–1894 image 19 entry 70, read at full size. Snapshot /snapshots/#senj-baptism-1878-10-ivanja-tereza-bacic.",
+  "href": "/people/ivanja-tereza-bacic/"
+ },
+ {
+  "id": "@I508394@",
+  "kind": "upgraded",
+  "what": "Birth date",
+  "tree": "Born 1879",
+  "record": "Born 9, baptised 12 February 1879, a twin",
+  "why": "Senj births 1878–1894 image 25 entries 15 and 16, read at full size. Snapshot /snapshots/#senj-baptism-1879-02-grzin-twins.",
+  "href": "/people/filip-anton-grzin/"
+ },
+ {
+  "id": "@I508395@",
+  "kind": "upgraded",
+  "what": "Birth date",
+  "tree": "Born 1879",
+  "record": "Born 9, baptised 12 February 1879, a twin",
+  "why": "Senj births 1878–1894 image 25 entries 15 and 16, read at full size. Snapshot /snapshots/#senj-baptism-1879-02-grzin-twins.",
+  "href": "/people/filipina-apolonia-grzin/"
+ },
+ {
+  "id": "@I508393@",
+  "kind": "upgraded",
+  "what": "Birth date",
+  "tree": "Born 1879",
+  "record": "Born 25 February, baptised 2 March 1879",
+  "why": "Senj births 1878–1894 image 25 entry 17, read at full size. Snapshot /snapshots/#senj-baptism-1879-02-matija-tomljanovic.",
+  "href": "/people/matija-tomljanovic/"
+ },
+ {
+  "id": "@I508387@",
+  "kind": "upgraded",
+  "what": "Birth date",
+  "tree": "Born 1880",
+  "record": "Born 28 August, baptised 8 September 1880",
+  "why": "Senj births 1878–1894 image 51 entry 68, read at full size. Snapshot /snapshots/#senj-baptism-1880-09-silva-rivosechi.",
+  "href": "/people/silva-angjelika-rivosechi/"
+ },
+ {
+  "id": "@I508374@",
+  "kind": "upgraded",
+  "what": "Birth date",
+  "tree": "Born 1881",
+  "record": "Born 6, baptised 16 July 1881",
+  "why": "Senj births 1878–1894 image 67 entry 56, read at full size. Snapshot /snapshots/#senj-baptism-1881-07-mile-prpic.",
+  "href": "/people/mile-prpic-2/"
+ },
+ {
+  "id": "@I504992@",
+  "kind": "confirmed",
+  "what": "Marriage and death",
+  "tree": "Married 10 September 1911; died 24 January 1981",
+  "record": "The margin of her baptism gives both days",
+  "why": "Senj births 1878–1894 image 124 entry 65, read at full size. Snapshot /snapshots/#senj-baptism-1885-08-marija-papic.",
+  "href": "/people/marija-papic/"
+ },
+ {
+  "id": "@I508848@",
+  "kind": "confirmed",
+  "what": "Birth and death",
+  "tree": "Born 26 October 1885; died 25 May 1959",
+  "record": "Born 26 October, baptised 8 November 1885; the margin gives the death on 25 May 1959",
+  "why": "Senj births 1878–1894 image 127 entry 82, read at full size. Snapshot /snapshots/#senj-baptism-1885-11-slavka-krmpotic.",
+  "href": "/people/slavka-katarina-krmpotic/"
+ },
+ {
+  "id": "@I508347@",
+  "kind": "upgraded",
+  "what": "Birth date",
+  "tree": "Born 1885",
+  "record": "Born 8, baptised 17 November 1885",
+  "why": "Senj births 1878–1894 image 128 entry 85, read at full size. Snapshot /snapshots/#senj-baptism-1885-11-josip-blazevic.",
+  "href": "/people/josip-blazevic-3/"
+ },
+ {
+  "id": "@I509156@",
+  "kind": "upgraded",
+  "what": "Birth date",
+  "tree": "Born 1886",
+  "record": "Born 21 July as written, baptised 26 September 1886",
+  "why": "Senj births 1878–1894 image 140 entry 89, read at full size. The month is written «srpnja», July, between entries of September births, and may be the clerk's slip. Snapshot /snapshots/#senj-baptism-1886-09-stjepan-nikula-rivosechi.",
+  "href": "/people/stjepan-nikula-rivosechi/"
+ },
+ {
+  "id": "@I508338@",
+  "kind": "upgraded",
+  "what": "Birth date",
+  "tree": "Born 1887",
+  "record": "Born 23, baptised 26 March 1887",
+  "why": "Senj births 1878–1894 image 146 entry 25, read at full size. Snapshot /snapshots/#senj-baptism-1887-03-ana-spalj.",
+  "href": "/people/ana-spalj-spalj/"
+ },
+ {
+  "id": "@I508335@",
+  "kind": "upgraded",
+  "what": "Birth and death days",
+  "tree": "Born 1887, died 1891",
+  "record": "Born 25 July 1887; died 28 January 1891",
+  "why": "Senj births 1878–1894 image 150 entry 53, read at full size. The death is a pencil note, faint. Snapshot /snapshots/#senj-baptism-1887-08-ivan-frane-grandic.",
+  "href": "/people/ivan-frane-grandic/"
+ },
+ {
+  "id": "@I508331@",
+  "kind": "upgraded",
+  "what": "Birth date",
+  "tree": "Born 1887",
+  "record": "Born 27 July, baptised 7 August 1887",
+  "why": "Senj births 1878–1894 image 150 entry 56, read at full size. Snapshot /snapshots/#senj-baptism-1887-08-marija-babic.",
+  "href": "/people/marija-babic/"
+ },
+ {
+  "id": "@I504995@",
+  "kind": "upgraded",
+  "what": "Place of death",
+  "tree": "Died 18 December 1943",
+  "record": "Died at Vrapče on 18 December 1943; born a twin",
+  "why": "Senj births 1878–1894 image 170 entries 93 and 94, read at full size. Snapshot /snapshots/#senj-baptism-1888-10-boras-twins.",
+  "href": "/people/franjo-boras/"
+ },
+ {
+  "id": "@I505401@",
+  "kind": "upgraded",
+  "what": "Birth date",
+  "tree": "Born 1888",
+  "record": "Born 1, baptised 2 October 1888, twin of Frane",
+  "why": "Senj births 1878–1894 image 170 entries 93 and 94, read at full size. Snapshot /snapshots/#senj-baptism-1888-10-boras-twins.",
+  "href": "/people/rozalija-boras/"
+ },
+ {
+  "id": "@I506385@",
+  "kind": "upgraded",
+  "what": "Second marriage date",
+  "tree": "Married Manda Tomljanović in 1929",
+  "record": "Married her, a widow, at Senj on 3 November 1929",
+  "why": "Senj births 1878–1894 image 195 entry 22, read at full size. From a note in the margin of the baptism. Snapshot /snapshots/#senj-baptism-1890-03-josip-papic.",
+  "href": "/people/josip-papic/"
+ },
+ {
+  "id": "@I509148@",
+  "kind": "upgraded",
+  "what": "Birth, marriage and death",
+  "tree": "Born 1890, died 1934; no marriage",
+  "record": "Born 2 July 1890; married Katica Dragičević at Senj on 6 January 1923; died at Stenjevec on 28 March 1934",
+  "why": "Senj births 1878–1894 image 200 entry 59, read at full size. Snapshot /snapshots/#senj-baptism-1890-08-anton-krmpotic.",
+  "href": "/people/anton-krmpotic/"
+ },
+ {
+  "id": "@I509147@",
+  "kind": "upgraded",
+  "what": "Birth and death days",
+  "tree": "Born 1890, no death",
+  "record": "Born 16 July 1890; died at Senj on 22 December 1983",
+  "why": "Senj births 1878–1894 image 200 entry 60, read at full size. The death is in a note of January 1984 at the foot of the entry. Snapshot /snapshots/#senj-baptism-1890-08-marija-carmela-papic.",
+  "href": "/people/marija-carmela-papic/"
+ },
+ {
+  "id": "@I509139@",
+  "kind": "upgraded",
+  "what": "Birth date",
+  "tree": "Born 1891",
+  "record": "Born 6, baptised 8 November 1891",
+  "why": "Senj births 1878–1894 image 224 entry 79, read at full size. Snapshot /snapshots/#senj-baptism-1891-11-jure-milkan-spalj.",
+  "href": "/people/jure-milkan-spalj-spalj/"
+ },
+ {
+  "id": "@I509138@",
+  "kind": "upgraded",
+  "what": "Birth and death days",
+  "tree": "Born 1891, died 1938",
+  "record": "Born 5 November 1891; died at Zagreb on 9 May 1938",
+  "why": "Senj births 1878–1894 image 225 entry 84, read at full size. Snapshot /snapshots/#senj-baptism-1891-11-mirko-babic.",
+  "href": "/people/mirko-babic/"
+ },
+ {
+  "id": "@I508817@",
+  "kind": "upgraded",
+  "what": "Birth date",
+  "tree": "Born 1891",
+  "record": "Born 8, baptised 9 December 1891",
+  "why": "Senj births 1878–1894 image 226 entry 88, read at full size. Snapshot /snapshots/#senj-baptism-1891-12-marijan-blazevic.",
+  "href": "/people/marijan-blazevic-3/"
+ },
+ {
+  "id": "@I508818@",
+  "kind": "upgraded",
+  "what": "Death",
+  "tree": "Died 1973",
+  "record": "Died at Otočac on 23 April 1973",
+  "why": "Senj births 1878–1894 image 226 entry 90, read at full size. From a note in the margin of the baptism. Snapshot /snapshots/#senj-baptism-1891-12-lucija-bozica-papic.",
+  "href": "/people/bozica-lucija-papic/"
+ },
+ {
+  "id": "@I509132@",
+  "kind": "upgraded",
+  "what": "Birth date",
+  "tree": "Born 1893",
+  "record": "Born 2, baptised 6 March 1893",
+  "why": "Senj births 1878–1894 image 244 entry 15, read at full size. Snapshot /snapshots/#senj-baptism-1893-03-klara-spalj.",
+  "href": "/people/klara-spalj-spalj/"
+ },
+ {
+  "id": "@I509128@",
+  "kind": "upgraded",
+  "what": "Birth date",
+  "tree": "Born 1893",
+  "record": "Born 8, baptised 12 November 1893",
+  "why": "Senj births 1878–1894 image 254 entry 74, read at full size. Snapshot /snapshots/#senj-baptism-1893-11-martin-spalj.",
+  "href": "/people/martin-spalj-spalj/"
+ },
+ {
+  "id": "@I509126@",
+  "kind": "upgraded",
+  "what": "Birth date",
+  "tree": "Born 1894",
+  "record": "Born 20 February, baptised 12 March 1894",
+  "why": "Senj births 1878–1894 image 260 entry 28, read at full size. Snapshot /snapshots/#senj-baptism-1894-03-leon-krmpotic.",
+  "href": "/people/leon-davorim-krmpotic/"
+ },
+ {
+  "id": "@I509125@",
+  "kind": "upgraded",
+  "what": "Birth date and marriage",
+  "tree": "Born 1894; no marriage",
+  "record": "Born 20 April 1894; married at Krivi Put, no date given",
+  "why": "Senj births 1878–1894 image 262 entry 41, read at full size. Snapshot /snapshots/#senj-baptism-1894-05-ivan-juraj-prpic.",
+  "href": "/people/ivan-juraj-prpic/"
+ },
+ {
+  "id": "@I509124@",
+  "kind": "upgraded",
+  "what": "Birth date",
+  "tree": "Born 1894",
+  "record": "Born 10, baptised 12 August 1894",
+  "why": "Senj births 1878–1894 image 265 entry 71, read at full size. Snapshot /snapshots/#senj-baptism-1894-08-franjka-grandic.",
+  "href": "/people/franjka-grandic/"
+ },
+ {
+  "id": "@I508951@",
+  "kind": "upgraded",
+  "what": "Death",
+  "tree": "No death date",
+  "record": "Dead before 3 September 1855",
+  "why": "Senj births 1756–1858 image 546 entry 83, read at full size. His son is baptised as born after his death («posthumum»). Snapshot /snapshots/#senj-baptism-1855-09-gregorius-blazevic.",
+  "href": "/people/gregorius-gregoru-blazevic/"
+ },
+ {
+  "id": "@I508993@",
+  "kind": "upgraded",
+  "what": "Baptism",
+  "tree": "Born 3 September 1855",
+  "record": "Baptised 3 September 1855; the entry gives no day of birth",
+  "why": "Senj births 1756–1858 image 546 entry 83, read at full size. Snapshot /snapshots/#senj-baptism-1855-09-gregorius-blazevic.",
+  "href": "/people/gregorium-blazevic/"
+ },
+ {
+  "id": "@I508830@",
+  "kind": "upgraded",
+  "what": "Birth and death days",
+  "tree": "Born 1858, no death date",
+  "record": "Born 21 February 1858; died 11 October 1920",
+  "why": "Senj births 1756–1858 image 574 entry 22, read at full size. The death is a later hand's note above the entry. Snapshot /snapshots/#senj-baptism-1858-02-mathias-loncaric.",
+  "href": "/people/mate-loncaric-2/"
+ },
+ {
+  "id": "@I509226@",
+  "kind": "upgraded",
+  "what": "Birth date",
+  "tree": "Born 1873",
+  "record": "Born 14, baptised 16 February 1873",
+  "why": "Senj births 1859–1877 image 300 entry 24, read at full size. Snapshot /snapshots/#senj-baptism-1873-02-stanislava-spalj.",
+  "href": "/people/stanislava-spalj-spalj/"
  }
 ]
