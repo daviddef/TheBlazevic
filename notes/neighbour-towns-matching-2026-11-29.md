@@ -174,7 +174,7 @@ Nothing here has been merged.
 ## Not attached
 
 - Krmpote entries for other Blažević couples (Ivan and Ana of Staroselo 115; Ilija and Marija Tomljanović; Anton and Ivka) were not matched to the tree's people of those names.
-- The children of Ivan Blažević and Marija née Tomljanović (1881, 1884) are listed as found people; the tree's couple of those names has nothing but the names to tie them.
+- The children of Ivan Blažević and Marija née Tomljanović (1881, 1884) are listed as found people; the tree's couple of those names had nothing but the names to tie them when this was written. A Senj baptism of 1885 read later the same day ties them by parish and occupation (`notes/senj-margins-matching-2026-11-29.md`); probable, and for the tree's owner.
 - A Sveti Juraj entry of 1881 (Lukovo 1) reads «Joka», not Ivka, and was not given to Ivka Tomaić.
 
 ## Not settled
