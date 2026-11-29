@@ -1,7 +1,7 @@
 {
  "note": "Built by tools/snapshots.py from sources/snapshots.psv.",
- "count": 830,
- "images": 1050,
+ "count": 920,
+ "images": 1140,
  "rows": [
   {
    "id": "karlobag-marriage-1774",
@@ -988,11 +988,11 @@
    "id": "senj-marriage-1918-potocnjak-blazevic",
    "entry": "senj-marriage-1918-potocnjak-blazevic-left.jpg",
    "page": "senj-marriage-1918-potocnjak-blazevic-right.jpg",
-   "title": "Senj, 1 April 1918 — Vinko Potočnjak and Antonija Blažević, born 12 May 1884",
+   "title": "Senj, 1 April 1918 — Vinko Potočnjak and Antonija Blažević, born 17 May 1884",
    "film": "Senj marriages (Vjenčani) 1859–1920 (FamilySearch waypoint 9R2D-N3F)",
    "where": "image 353, a two-page spread: the LEFT page (printed p. 348) has the couple, the RIGHT page the parents, witnesses and priest; the entry is no. 5, the bottom row of both",
    "view": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G99X-1QBL",
-   "says": "Left: «5. 1918 travnja 1 · Potočnjak Vinko [occupation], widower [read at one zoom], b. 1888 4/4 · Blažević Antonija, nadglednica u tvornici duhana, Senj, b. 1884 12/5, unmarried». Right: parents «Blažević Pavao i Marija rođ. Tomljanović, poljodjelci iz župe Krmpote», witnesses Josip Nagoda and Franjo Blažević, priest Josip Benac; banns read three times. The birth «1884 12/5» is the register's, where the tree says 17 May.",
+   "says": "Left: «5. 1918 travnja 1 · Potočnjak Vinko [occupation], widower [read at one zoom], b. 1888 4/4 · Blažević Antonija, nadglednica u tvornici duhana, Senj, b. 1884 17/5, unmarried». Right: parents «Blažević Pavao i Marija rođ. Tomljanović, poljodjelci iz župe Krmpote», witnesses Josip Nagoda and Franjo Blažević, priest Josip Benac; banns read three times. The birth «1884 17/5» agrees with her baptism and with the tree; it was first read here as 12/5.",
    "slugs": [
     "antonija-blazevic"
    ],
@@ -21946,6 +21946,3102 @@
    "captured": "28 November 2026",
    "note": "notes/otocac-births-matching-2026-11-28.md",
    "noteUrl": "https://github.com/daviddef/TheBlazevic/blob/main/notes/otocac-births-matching-2026-11-28.md"
+  },
+  {
+   "id": "krmpote-baptism-1881-02-marija-blazevic",
+   "entry": "krmpote-baptism-1881-02-marija-blazevic.jpg",
+   "page": "",
+   "title": "Krmpote, 27 February 1881 — Marija Blažević",
+   "film": "Krmpotske Vodice births 1815–1896 (FamilySearch waypoint 9R2Z-FMX, 194 images)",
+   "where": "image 30 of the waypoint's list (ark 3QS7-899X-PL6S): the entry's row under its column headings",
+   "view": "https://www.familysearch.org/ark:/61903/3:1:3QS7-899X-PL6S?cc=2040054",
+   "says": "Entry 8: born 26, baptised 27 February 1881, «Marija», daughter of Pavao Blažević and Vica née Blažević, Staroselo 86; godparents Stjepan Blažević and Marija Blažević, daughter of Filip; margin: married at Senj on 4 February 1904 to Anton Desanti; died 3 January 1973 at Poljica, Krmpote (entered at Novi Vinodolski on 11 January 1973). Read at full size.",
+   "slugs": [
+    "marija-blazevic-11",
+    "pavao-pave-blazevic",
+    "vincencija-vica-vice-blazevic"
+   ],
+   "people": [
+    {
+     "slug": "marija-blazevic-11",
+     "kind": "people",
+     "name": "Marija Blažević"
+    },
+    {
+     "slug": "pavao-pave-blazevic",
+     "kind": "people",
+     "name": "Pavao Pave \"Pavao\" Blažević"
+    },
+    {
+     "slug": "vincencija-vica-vice-blazevic",
+     "kind": "people",
+     "name": "Vincencija Vica Vice Blažević"
+    }
+   ],
+   "captured": "29 November 2026",
+   "note": "notes/neighbour-towns-matching-2026-11-29.md",
+   "noteUrl": "https://github.com/daviddef/TheBlazevic/blob/main/notes/neighbour-towns-matching-2026-11-29.md"
+  },
+  {
+   "id": "krmpote-baptism-1883-05-marta-blazevic",
+   "entry": "krmpote-baptism-1883-05-marta-blazevic.jpg",
+   "page": "",
+   "title": "Krmpote, 19 May 1883 — Marta Blažević",
+   "film": "Krmpotske Vodice births 1815–1896 (FamilySearch waypoint 9R2Z-FMX, 194 images)",
+   "where": "image 55 of the waypoint's list (ark 3QS7-899X-PLWM): the entry's row under its column headings",
+   "view": "https://www.familysearch.org/ark:/61903/3:1:3QS7-899X-PLWM?cc=2040054",
+   "says": "Entry 43: born 17, baptised 19 May 1883, «Marta», daughter of Pavao Blažević and Vica née Blažević, Staroselo 86; godparents Stjepan Blažević and Tereza Krpan, wife of Ivan. Read at full size.",
+   "slugs": [
+    "marta-blazevic-3",
+    "pavao-pave-blazevic",
+    "vincencija-vica-vice-blazevic"
+   ],
+   "people": [
+    {
+     "slug": "marta-blazevic-3",
+     "kind": "people",
+     "name": "Marta Blažević"
+    },
+    {
+     "slug": "pavao-pave-blazevic",
+     "kind": "people",
+     "name": "Pavao Pave \"Pavao\" Blažević"
+    },
+    {
+     "slug": "vincencija-vica-vice-blazevic",
+     "kind": "people",
+     "name": "Vincencija Vica Vice Blažević"
+    }
+   ],
+   "captured": "29 November 2026",
+   "note": "notes/neighbour-towns-matching-2026-11-29.md",
+   "noteUrl": "https://github.com/daviddef/TheBlazevic/blob/main/notes/neighbour-towns-matching-2026-11-29.md"
+  },
+  {
+   "id": "krmpote-baptism-1884-12-ivan-blazevic",
+   "entry": "krmpote-baptism-1884-12-ivan-blazevic.jpg",
+   "page": "",
+   "title": "Krmpote, 29 December 1884 — Ivan Blažević",
+   "film": "Krmpotske Vodice births 1815–1896 (FamilySearch waypoint 9R2Z-FMX, 194 images)",
+   "where": "image 71 of the waypoint's list (ark 3QS7-899X-PLW5): the entry's row under its column headings",
+   "view": "https://www.familysearch.org/ark:/61903/3:1:3QS7-899X-PLW5?cc=2040054",
+   "says": "Entry 72: born and baptised 29 December 1884, «Ivan», son of Pavao Blažević and Vica née Blažević, Staroselo 86; baptised in need by the midwife Matija Blažević, and died at once. Read at full size.",
+   "slugs": [
+    "ivan-blazevic-17",
+    "pavao-pave-blazevic",
+    "vincencija-vica-vice-blazevic"
+   ],
+   "people": [
+    {
+     "slug": "ivan-blazevic-17",
+     "kind": "people",
+     "name": "Ivan Blažević"
+    },
+    {
+     "slug": "pavao-pave-blazevic",
+     "kind": "people",
+     "name": "Pavao Pave \"Pavao\" Blažević"
+    },
+    {
+     "slug": "vincencija-vica-vice-blazevic",
+     "kind": "people",
+     "name": "Vincencija Vica Vice Blažević"
+    }
+   ],
+   "captured": "29 November 2026",
+   "note": "notes/neighbour-towns-matching-2026-11-29.md",
+   "noteUrl": "https://github.com/daviddef/TheBlazevic/blob/main/notes/neighbour-towns-matching-2026-11-29.md"
+  },
+  {
+   "id": "krmpote-baptism-1885-12-ivan-blazevic",
+   "entry": "krmpote-baptism-1885-12-ivan-blazevic.jpg",
+   "page": "",
+   "title": "Krmpote, 8 December 1885 — Ivan Blažević",
+   "film": "Krmpotske Vodice births 1815–1896 (FamilySearch waypoint 9R2Z-FMX, 194 images)",
+   "where": "image 81 of the waypoint's list (ark 3QSQ-G99X-PL9M): the entry's row under its column headings",
+   "view": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G99X-PL9M?cc=2040054",
+   "says": "Entry 61: born and baptised 8 December 1885, «Ivan», son of Pavao Blažević and Vica née Blažević, Staroselo 86. Read at full size.",
+   "slugs": [
+    "ivan-blazevic-18",
+    "pavao-pave-blazevic",
+    "vincencija-vica-vice-blazevic"
+   ],
+   "people": [
+    {
+     "slug": "ivan-blazevic-18",
+     "kind": "people",
+     "name": "Ivan Blažević"
+    },
+    {
+     "slug": "pavao-pave-blazevic",
+     "kind": "people",
+     "name": "Pavao Pave \"Pavao\" Blažević"
+    },
+    {
+     "slug": "vincencija-vica-vice-blazevic",
+     "kind": "people",
+     "name": "Vincencija Vica Vice Blažević"
+    }
+   ],
+   "captured": "29 November 2026",
+   "note": "notes/neighbour-towns-matching-2026-11-29.md",
+   "noteUrl": "https://github.com/daviddef/TheBlazevic/blob/main/notes/neighbour-towns-matching-2026-11-29.md"
+  },
+  {
+   "id": "krmpote-baptism-1890-01-kata-blazevic",
+   "entry": "krmpote-baptism-1890-01-kata-blazevic.jpg",
+   "page": "",
+   "title": "Krmpote, 19 January 1890 — Kata Blažević",
+   "film": "Krmpotske Vodice births 1815–1896 (FamilySearch waypoint 9R2Z-FMX, 194 images)",
+   "where": "image 127 of the waypoint's list (ark 3QSQ-G99X-P2TJ): the entry's row under its column headings",
+   "view": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G99X-P2TJ?cc=2040054",
+   "says": "Entry 5: born 18, baptised 19 January 1890, «Kata», daughter of Pavao Blažević and Vica née Blažević, Staroselo 86; margin: married at Trsat on 13 June 1921 (the husband's surname is not transcribed here). Read at full size.",
+   "slugs": [
+    "kata-katarina-blazevic",
+    "pavao-pave-blazevic",
+    "vincencija-vica-vice-blazevic"
+   ],
+   "people": [
+    {
+     "slug": "kata-katarina-blazevic",
+     "kind": "people",
+     "name": "Kata Katarina Blažević"
+    },
+    {
+     "slug": "pavao-pave-blazevic",
+     "kind": "people",
+     "name": "Pavao Pave \"Pavao\" Blažević"
+    },
+    {
+     "slug": "vincencija-vica-vice-blazevic",
+     "kind": "people",
+     "name": "Vincencija Vica Vice Blažević"
+    }
+   ],
+   "captured": "29 November 2026",
+   "note": "notes/neighbour-towns-matching-2026-11-29.md",
+   "noteUrl": "https://github.com/daviddef/TheBlazevic/blob/main/notes/neighbour-towns-matching-2026-11-29.md"
+  },
+  {
+   "id": "krmpote-birth-1894-02-blazevic-stillborn",
+   "entry": "krmpote-birth-1894-02-blazevic-stillborn.jpg",
+   "page": "",
+   "title": "Krmpote, 12 February 1894 — A stillborn daughter",
+   "film": "Krmpotske Vodice births 1815–1896 (FamilySearch waypoint 9R2Z-FMX, 194 images)",
+   "where": "image 167 of the waypoint's list (ark 3QS7-L99X-PL78): the entry's row under its column headings",
+   "view": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L99X-PL78?cc=2040054",
+   "says": "Entry 8: a girl stillborn on 12 February 1894, entered with her mother as «Vica Blažević Pavina», Vica, Pavao's, of Staroselo 86. Read at full size.",
+   "slugs": [
+    "pavao-pave-blazevic",
+    "vincencija-vica-vice-blazevic"
+   ],
+   "people": [
+    {
+     "slug": "pavao-pave-blazevic",
+     "kind": "people",
+     "name": "Pavao Pave \"Pavao\" Blažević"
+    },
+    {
+     "slug": "vincencija-vica-vice-blazevic",
+     "kind": "people",
+     "name": "Vincencija Vica Vice Blažević"
+    }
+   ],
+   "captured": "29 November 2026",
+   "note": "notes/neighbour-towns-matching-2026-11-29.md",
+   "noteUrl": "https://github.com/daviddef/TheBlazevic/blob/main/notes/neighbour-towns-matching-2026-11-29.md"
+  },
+  {
+   "id": "krmpote-baptism-1884-05-tonka-blazevic",
+   "entry": "krmpote-baptism-1884-05-tonka-blazevic.jpg",
+   "page": "",
+   "title": "Krmpote, 18 May 1884 — Tonka (Antonija) Blažević",
+   "film": "Krmpotske Vodice births 1815–1896 (FamilySearch waypoint 9R2Z-FMX, 194 images)",
+   "where": "image 65 of the waypoint's list (ark 3QS7-L99X-PLPN): the entry's row under its column headings",
+   "view": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L99X-PLPN?cc=2040054",
+   "says": "Entry 35: born 17, baptised 18 May 1884, «Tonka», first-born daughter of Pavao Blažević and Marija née Tomljanović, Smokvica 114; margin: married at Senj in 1918 to Vinko Potočnjak (the day and month are written over); died 8 October 1969 at Senj (notice of 9 October 1969). Read at full size.",
+   "slugs": [
+    "antonija-blazevic",
+    "pavao-blazevic",
+    "marija-tomljanovic"
+   ],
+   "people": [
+    {
+     "slug": "antonija-blazevic",
+     "kind": "people",
+     "name": "Antonija Blažević"
+    },
+    {
+     "slug": "pavao-blazevic",
+     "kind": "people",
+     "name": "Pavao Blažević"
+    },
+    {
+     "slug": "marija-tomljanovic",
+     "kind": "people",
+     "name": "Marija Tomljanović"
+    }
+   ],
+   "captured": "29 November 2026",
+   "note": "notes/neighbour-towns-matching-2026-11-29.md",
+   "noteUrl": "https://github.com/daviddef/TheBlazevic/blob/main/notes/neighbour-towns-matching-2026-11-29.md"
+  },
+  {
+   "id": "krmpote-baptism-1885-10-kata-blazevic",
+   "entry": "krmpote-baptism-1885-10-kata-blazevic.jpg",
+   "page": "",
+   "title": "Krmpote, 25 October 1885 — Kata Blažević",
+   "film": "Krmpotske Vodice births 1815–1896 (FamilySearch waypoint 9R2Z-FMX, 194 images)",
+   "where": "image 80 of the waypoint's list (ark 3QS7-899X-PL9G): the entry's row under its column headings",
+   "view": "https://www.familysearch.org/ark:/61903/3:1:3QS7-899X-PL9G?cc=2040054",
+   "says": "Entry 53: born 19, baptised 25 October 1885, «Kata», daughter of Pavao Blažević and Marija née Tomljanović, Smokvica 114; margin: married at Senj on 12 May 1919 to Viktor Matijević; died 25 October 1970 at Rijeka (notice of 22 February 1971, entered 5 May 1971). Read at full size.",
+   "slugs": [
+    "katica-blazevic",
+    "pavao-blazevic",
+    "marija-tomljanovic"
+   ],
+   "people": [
+    {
+     "slug": "katica-blazevic",
+     "kind": "people",
+     "name": "Katica \"Kata\" Blažević"
+    },
+    {
+     "slug": "pavao-blazevic",
+     "kind": "people",
+     "name": "Pavao Blažević"
+    },
+    {
+     "slug": "marija-tomljanovic",
+     "kind": "people",
+     "name": "Marija Tomljanović"
+    }
+   ],
+   "captured": "29 November 2026",
+   "note": "notes/neighbour-towns-matching-2026-11-29.md",
+   "noteUrl": "https://github.com/daviddef/TheBlazevic/blob/main/notes/neighbour-towns-matching-2026-11-29.md"
+  },
+  {
+   "id": "krmpote-baptism-1888-10-terezija-blazevic",
+   "entry": "krmpote-baptism-1888-10-terezija-blazevic.jpg",
+   "page": "",
+   "title": "Krmpote, 25 October 1888 — Terezija Blažević",
+   "film": "Krmpotske Vodice births 1815–1896 (FamilySearch waypoint 9R2Z-FMX, 194 images)",
+   "where": "image 112 of the waypoint's list (ark 3QS7-L99X-PLDW): the entry's row under its column headings",
+   "view": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L99X-PLDW?cc=2040054",
+   "says": "Entry 60: born 23, baptised 25 October 1888, «Terezija», daughter of Pavao Blažević and Marija née Tomljanović, Smokvica 114; margin: married at Senj on 5 October 1913; died 30 June 1954 at Senj. Read at full size.",
+   "slugs": [
+    "terezija-tereza-blazevic",
+    "pavao-blazevic",
+    "marija-tomljanovic"
+   ],
+   "people": [
+    {
+     "slug": "terezija-tereza-blazevic",
+     "kind": "people",
+     "name": "Terezija (Tereza) Blažević"
+    },
+    {
+     "slug": "pavao-blazevic",
+     "kind": "people",
+     "name": "Pavao Blažević"
+    },
+    {
+     "slug": "marija-tomljanovic",
+     "kind": "people",
+     "name": "Marija Tomljanović"
+    }
+   ],
+   "captured": "29 November 2026",
+   "note": "notes/neighbour-towns-matching-2026-11-29.md",
+   "noteUrl": "https://github.com/daviddef/TheBlazevic/blob/main/notes/neighbour-towns-matching-2026-11-29.md"
+  },
+  {
+   "id": "krmpote-baptism-1890-08-frane-blazevic",
+   "entry": "krmpote-baptism-1890-08-frane-blazevic.jpg",
+   "page": "",
+   "title": "Krmpote, 3 August 1890 — Frane Blažević",
+   "film": "Krmpotske Vodice births 1815–1896 (FamilySearch waypoint 9R2Z-FMX, 194 images)",
+   "where": "image 135 of the waypoint's list (ark 3QS7-L99X-PLZF): the entry's row under its column headings",
+   "view": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L99X-PLZF?cc=2040054",
+   "says": "Entry 49: born 2, baptised 3 August 1890, «Frane», son of Pavao Blažević and Marija née Tomljanović, Smokvica 114; godparents Mate Blažević and Luca, wife of Nikola; margin: married 15 December 1918 to Jelka, born 8 July 1894; died 3 October 1970 at Zagreb. Read at full size.",
+   "slugs": [
+    "franjo-frane-blazevic",
+    "pavao-blazevic",
+    "marija-tomljanovic"
+   ],
+   "people": [
+    {
+     "slug": "franjo-frane-blazevic",
+     "kind": "people",
+     "name": "Franjo (Frane) Blažević"
+    },
+    {
+     "slug": "pavao-blazevic",
+     "kind": "people",
+     "name": "Pavao Blažević"
+    },
+    {
+     "slug": "marija-tomljanovic",
+     "kind": "people",
+     "name": "Marija Tomljanović"
+    }
+   ],
+   "captured": "29 November 2026",
+   "note": "notes/neighbour-towns-matching-2026-11-29.md",
+   "noteUrl": "https://github.com/daviddef/TheBlazevic/blob/main/notes/neighbour-towns-matching-2026-11-29.md"
+  },
+  {
+   "id": "krmpote-baptism-1892-03-josip-blazevic",
+   "entry": "krmpote-baptism-1892-03-josip-blazevic.jpg",
+   "page": "",
+   "title": "Krmpote, 20 March 1892 — Josip Blažević",
+   "film": "Krmpotske Vodice births 1815–1896 (FamilySearch waypoint 9R2Z-FMX, 194 images)",
+   "where": "image 149 of the waypoint's list (ark 3QS7-899X-P2VF): the entry's row under its column headings",
+   "view": "https://www.familysearch.org/ark:/61903/3:1:3QS7-899X-P2VF?cc=2040054",
+   "says": "Entry 17: born 18, baptised 20 March 1892, «Josip», son of Pavao Blažević and Marija née Tomljanović, Smokvica 114; marked in the margin as dead on 31 July 1897. Read at full size.",
+   "slugs": [
+    "josip-blazevic-2",
+    "pavao-blazevic",
+    "marija-tomljanovic"
+   ],
+   "people": [
+    {
+     "slug": "josip-blazevic-2",
+     "kind": "people",
+     "name": "Josip Blažević"
+    },
+    {
+     "slug": "pavao-blazevic",
+     "kind": "people",
+     "name": "Pavao Blažević"
+    },
+    {
+     "slug": "marija-tomljanovic",
+     "kind": "people",
+     "name": "Marija Tomljanović"
+    }
+   ],
+   "captured": "29 November 2026",
+   "note": "notes/neighbour-towns-matching-2026-11-29.md",
+   "noteUrl": "https://github.com/daviddef/TheBlazevic/blob/main/notes/neighbour-towns-matching-2026-11-29.md"
+  },
+  {
+   "id": "krmpote-baptism-1894-02-mate-blazevic",
+   "entry": "krmpote-baptism-1894-02-mate-blazevic.jpg",
+   "page": "",
+   "title": "Krmpote, 22 February 1894 — Mate Blažević",
+   "film": "Krmpotske Vodice births 1815–1896 (FamilySearch waypoint 9R2Z-FMX, 194 images)",
+   "where": "image 167 of the waypoint's list (ark 3QS7-L99X-PL78): the entry's row under its column headings",
+   "view": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L99X-PL78?cc=2040054",
+   "says": "Entry 10: born 17, baptised 22 February 1894, «Mate», son of Pavao Blažević and Marija née Tomljanović, Smokvica 114. Read at full size.",
+   "slugs": [
+    "mate-blazevic",
+    "pavao-blazevic",
+    "marija-tomljanovic"
+   ],
+   "people": [
+    {
+     "slug": "mate-blazevic",
+     "kind": "people",
+     "name": "Mate Blažević"
+    },
+    {
+     "slug": "pavao-blazevic",
+     "kind": "people",
+     "name": "Pavao Blažević"
+    },
+    {
+     "slug": "marija-tomljanovic",
+     "kind": "people",
+     "name": "Marija Tomljanović"
+    }
+   ],
+   "captured": "29 November 2026",
+   "note": "notes/neighbour-towns-matching-2026-11-29.md",
+   "noteUrl": "https://github.com/daviddef/TheBlazevic/blob/main/notes/neighbour-towns-matching-2026-11-29.md"
+  },
+  {
+   "id": "krmpote-baptism-1896-08-ana-blazevic",
+   "entry": "krmpote-baptism-1896-08-ana-blazevic.jpg",
+   "page": "",
+   "title": "Krmpote, 9 August 1896 — Ana Blažević",
+   "film": "Krmpotske Vodice births 1815–1896 (FamilySearch waypoint 9R2Z-FMX, 194 images)",
+   "where": "image 191 of the waypoint's list (ark 3QS7-L99X-P2PT): the entry's row under its column headings",
+   "view": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L99X-P2PT?cc=2040054",
+   "says": "Entry 37: born 6, baptised 9 August 1896, «Ana», daughter of Pavao Blažević and Marija née Tomljanović, Smokvica 114; godparents Nikola Blažević and Ana Krpan, daughter of Ilija; margin: married 6 January 1923 to Mato Blažević, born 24 October 1897. Read at full size.",
+   "slugs": [
+    "ana",
+    "pavao-blazevic",
+    "marija-tomljanovic",
+    "ana-blazevic"
+   ],
+   "people": [
+    {
+     "slug": "ana",
+     "kind": "people",
+     "name": "Ana"
+    },
+    {
+     "slug": "pavao-blazevic",
+     "kind": "people",
+     "name": "Pavao Blažević"
+    },
+    {
+     "slug": "marija-tomljanovic",
+     "kind": "people",
+     "name": "Marija Tomljanović"
+    },
+    {
+     "slug": "ana-blazevic",
+     "kind": "people",
+     "name": "Ana Blažević"
+    }
+   ],
+   "captured": "29 November 2026",
+   "note": "notes/neighbour-towns-matching-2026-11-29.md",
+   "noteUrl": "https://github.com/daviddef/TheBlazevic/blob/main/notes/neighbour-towns-matching-2026-11-29.md"
+  },
+  {
+   "id": "krmpote-baptism-1880-05-marija-blazevic",
+   "entry": "krmpote-baptism-1880-05-marija-blazevic.jpg",
+   "page": "",
+   "title": "Krmpote, 2 May 1880 — Marija Blažević",
+   "film": "Krmpotske Vodice births 1815–1896 (FamilySearch waypoint 9R2Z-FMX, 194 images)",
+   "where": "image 24 of the waypoint's list (ark 3QS7-L99X-PLTH): the entry's row under its column headings",
+   "view": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L99X-PLTH?cc=2040054",
+   "says": "Entry 32: born 27 April, baptised 2 May 1880, «Marija», daughter of Toma Blažević and Terezija née Pećanić, Smokvica 114; godparents Luka Butorac, son of Antun, and Marija Butorac, wife of Jandre. Read at full size.",
+   "slugs": [
+    "marija-blazevic-2",
+    "toma-tomislav-blazevic",
+    "tereza-pecanic"
+   ],
+   "people": [
+    {
+     "slug": "marija-blazevic-2",
+     "kind": "people",
+     "name": "Marija Blazevic"
+    },
+    {
+     "slug": "toma-tomislav-blazevic",
+     "kind": "people",
+     "name": "Toma Tomislav Blazevic"
+    },
+    {
+     "slug": "tereza-pecanic",
+     "kind": "people",
+     "name": "Tereza Pećanić"
+    }
+   ],
+   "captured": "29 November 2026",
+   "note": "notes/neighbour-towns-matching-2026-11-29.md",
+   "noteUrl": "https://github.com/daviddef/TheBlazevic/blob/main/notes/neighbour-towns-matching-2026-11-29.md"
+  },
+  {
+   "id": "krmpote-baptism-1882-07-ivan-blazevic",
+   "entry": "krmpote-baptism-1882-07-ivan-blazevic.jpg",
+   "page": "",
+   "title": "Krmpote, 26 July 1882 — Ivan Blažević",
+   "film": "Krmpotske Vodice births 1815–1896 (FamilySearch waypoint 9R2Z-FMX, 194 images)",
+   "where": "image 45 of the waypoint's list (ark 3QS7-899X-PL39): the entry's row under its column headings",
+   "view": "https://www.familysearch.org/ark:/61903/3:1:3QS7-899X-PL39?cc=2040054",
+   "says": "Entry 32: born 25, baptised 26 July 1882, «Ivan», son of Toma Blažević and Terezija née Pećanić, Smokvica 114; godparents Pere Pećanić and Marija Butorac. Read at full size.",
+   "slugs": [
+    "ivan-blazevic",
+    "toma-tomislav-blazevic",
+    "tereza-pecanic"
+   ],
+   "people": [
+    {
+     "slug": "ivan-blazevic",
+     "kind": "people",
+     "name": "Ivan Blazevic"
+    },
+    {
+     "slug": "toma-tomislav-blazevic",
+     "kind": "people",
+     "name": "Toma Tomislav Blazevic"
+    },
+    {
+     "slug": "tereza-pecanic",
+     "kind": "people",
+     "name": "Tereza Pećanić"
+    }
+   ],
+   "captured": "29 November 2026",
+   "note": "notes/neighbour-towns-matching-2026-11-29.md",
+   "noteUrl": "https://github.com/daviddef/TheBlazevic/blob/main/notes/neighbour-towns-matching-2026-11-29.md"
+  },
+  {
+   "id": "krmpote-baptism-1884-10-tonka-blazevic",
+   "entry": "krmpote-baptism-1884-10-tonka-blazevic.jpg",
+   "page": "",
+   "title": "Krmpote, 27 October 1884 — Tonka (Antonija) Blažević, Toma's daughter",
+   "film": "Krmpotske Vodice births 1815–1896 (FamilySearch waypoint 9R2Z-FMX, 194 images)",
+   "where": "image 70 of the waypoint's list (ark 3QS7-899X-PLHV): the entry's row under its column headings",
+   "view": "https://www.familysearch.org/ark:/61903/3:1:3QS7-899X-PLHV?cc=2040054",
+   "says": "Entry 66: born 25, baptised 27 October 1884, «Tonka», daughter of Toma Blažević and Terezija née Pećanić, Smokvica 114; margin: died 15 August 1969 at Rijeka. Read at full size.",
+   "slugs": [
+    "antonija-blazevic-2",
+    "toma-tomislav-blazevic",
+    "tereza-pecanic"
+   ],
+   "people": [
+    {
+     "slug": "antonija-blazevic-2",
+     "kind": "people",
+     "name": "Antonija \"Tonka\" Blažević"
+    },
+    {
+     "slug": "toma-tomislav-blazevic",
+     "kind": "people",
+     "name": "Toma Tomislav Blazevic"
+    },
+    {
+     "slug": "tereza-pecanic",
+     "kind": "people",
+     "name": "Tereza Pećanić"
+    }
+   ],
+   "captured": "29 November 2026",
+   "note": "notes/neighbour-towns-matching-2026-11-29.md",
+   "noteUrl": "https://github.com/daviddef/TheBlazevic/blob/main/notes/neighbour-towns-matching-2026-11-29.md"
+  },
+  {
+   "id": "krmpote-baptism-1895-04-marijan-blazevic",
+   "entry": "krmpote-baptism-1895-04-marijan-blazevic.jpg",
+   "page": "",
+   "title": "Krmpote, 16 April 1895 — Marijan Blažević",
+   "film": "Krmpotske Vodice births 1815–1896 (FamilySearch waypoint 9R2Z-FMX, 194 images)",
+   "where": "image 177 of the waypoint's list (ark 3QS7-899X-P2KD): the entry's row under its column headings",
+   "view": "https://www.familysearch.org/ark:/61903/3:1:3QS7-899X-P2KD?cc=2040054",
+   "says": "Entry 26: born 12, baptised 16 April 1895, «Marijan», son of Juraj Blažević and Tereza née Žubrinić, Smokvica 114; godparents Ive, son of Toma, and Marija, daughter of Toma. Read at full size.",
+   "slugs": [
+    "marijan-blazevic",
+    "juraj-georgius-jure-blazevic",
+    "tereza-zubrinic-zubrinic"
+   ],
+   "people": [
+    {
+     "slug": "marijan-blazevic",
+     "kind": "people",
+     "name": "Marijan Blažević"
+    },
+    {
+     "slug": "juraj-georgius-jure-blazevic",
+     "kind": "people",
+     "name": "Juraj / Georgius / Jure \"Geōrgius George\" Blazevic"
+    },
+    {
+     "slug": "tereza-zubrinic-zubrinic",
+     "kind": "people",
+     "name": "Tereza Žubrinić Zubrinic"
+    }
+   ],
+   "captured": "29 November 2026",
+   "note": "notes/neighbour-towns-matching-2026-11-29.md",
+   "noteUrl": "https://github.com/daviddef/TheBlazevic/blob/main/notes/neighbour-towns-matching-2026-11-29.md"
+  },
+  {
+   "id": "krmpote-baptism-1882-04-adalberta-blazevic",
+   "entry": "krmpote-baptism-1882-04-adalberta-blazevic.jpg",
+   "page": "",
+   "title": "Krmpote, 27 April 1882 — Adalberta Katarina Blažević",
+   "film": "Krmpotske Vodice births 1815–1896 (FamilySearch waypoint 9R2Z-FMX, 194 images)",
+   "where": "image 43 of the waypoint's list (ark 3QS7-L99X-PLKN): the entry's row under its column headings",
+   "view": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L99X-PLKN?cc=2040054",
+   "says": "Entry 21: born 24, baptised 27 April 1882, «Adalberta Katarina», first-born daughter of Mijo Blažević and Ruža née Butorac, Polje 136; the father is entered as a pioneer soldier; margin: died in December 1951 (the day is not clear) at Markovac, Našice district. Read at full size.",
+   "slugs": [
+    "mijo-blazevic",
+    "marija-blazevic-3",
+    "adalberta-katarina-blazevic-of-1882"
+   ],
+   "people": [
+    {
+     "slug": "mijo-blazevic",
+     "kind": "people",
+     "name": "Mijo Blažević"
+    },
+    {
+     "slug": "marija-blazevic-3",
+     "kind": "people",
+     "name": "Marija Blažević"
+    },
+    {
+     "slug": "adalberta-katarina-blazevic-of-1882",
+     "kind": "found",
+     "name": "Adalberta Katarina Blažević of 1882"
+    }
+   ],
+   "captured": "29 November 2026",
+   "note": "notes/neighbour-towns-matching-2026-11-29.md",
+   "noteUrl": "https://github.com/daviddef/TheBlazevic/blob/main/notes/neighbour-towns-matching-2026-11-29.md"
+  },
+  {
+   "id": "krmpote-baptism-1885-07-ivka-blazevic",
+   "entry": "krmpote-baptism-1885-07-ivka-blazevic.jpg",
+   "page": "",
+   "title": "Krmpote, 12 July 1885 — Ivka Blažević",
+   "film": "Krmpotske Vodice births 1815–1896 (FamilySearch waypoint 9R2Z-FMX, 194 images)",
+   "where": "image 77 of the waypoint's list (ark 3QS7-L99X-PLZK): the entry's row under its column headings",
+   "view": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L99X-PLZK?cc=2040054",
+   "says": "Entry 35: born 11, baptised 12 July 1885, «Ivka», daughter of Mijo Blažević and Ruža née Butorac, Polje 136. Read at full size.",
+   "slugs": [
+    "mijo-blazevic",
+    "marija-blazevic-3",
+    "ivka-blazevic-of-1885"
+   ],
+   "people": [
+    {
+     "slug": "mijo-blazevic",
+     "kind": "people",
+     "name": "Mijo Blažević"
+    },
+    {
+     "slug": "marija-blazevic-3",
+     "kind": "people",
+     "name": "Marija Blažević"
+    },
+    {
+     "slug": "ivka-blazevic-of-1885",
+     "kind": "found",
+     "name": "Ivka Blažević of 1885"
+    }
+   ],
+   "captured": "29 November 2026",
+   "note": "notes/neighbour-towns-matching-2026-11-29.md",
+   "noteUrl": "https://github.com/daviddef/TheBlazevic/blob/main/notes/neighbour-towns-matching-2026-11-29.md"
+  },
+  {
+   "id": "krmpote-baptism-1887-02-liepa-jelica-blazevic",
+   "entry": "krmpote-baptism-1887-02-liepa-jelica-blazevic.jpg",
+   "page": "",
+   "title": "Krmpote, 13 February 1887 — Liepa Jelica Blažević",
+   "film": "Krmpotske Vodice births 1815–1896 (FamilySearch waypoint 9R2Z-FMX, 194 images)",
+   "where": "image 94 of the waypoint's list (ark 3QSQ-G99X-P2TW): the entry's row under its column headings",
+   "view": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G99X-P2TW?cc=2040054",
+   "says": "Entry 14: born 12, baptised 13 February 1887, «Liepa Jelica», daughter of Mijo Blažević and Ruža née Butorac, Polje 136. Read at full size.",
+   "slugs": [
+    "mijo-blazevic",
+    "marija-blazevic-3",
+    "liepa-jelica-blazevic-of-1887"
+   ],
+   "people": [
+    {
+     "slug": "mijo-blazevic",
+     "kind": "people",
+     "name": "Mijo Blažević"
+    },
+    {
+     "slug": "marija-blazevic-3",
+     "kind": "people",
+     "name": "Marija Blažević"
+    },
+    {
+     "slug": "liepa-jelica-blazevic-of-1887",
+     "kind": "found",
+     "name": "Liepa Jelica Blažević of 1887"
+    }
+   ],
+   "captured": "29 November 2026",
+   "note": "notes/neighbour-towns-matching-2026-11-29.md",
+   "noteUrl": "https://github.com/daviddef/TheBlazevic/blob/main/notes/neighbour-towns-matching-2026-11-29.md"
+  },
+  {
+   "id": "krmpote-baptism-1888-03-filip-blazevic",
+   "entry": "krmpote-baptism-1888-03-filip-blazevic.jpg",
+   "page": "",
+   "title": "Krmpote, 10 March 1888 — Filip Joso Franjo Blažević",
+   "film": "Krmpotske Vodice births 1815–1896 (FamilySearch waypoint 9R2Z-FMX, 194 images)",
+   "where": "image 104 of the waypoint's list (ark 3QS7-899X-PLMD): the entry's row under its column headings",
+   "view": "https://www.familysearch.org/ark:/61903/3:1:3QS7-899X-PLMD?cc=2040054",
+   "says": "Entry 15: born 7, baptised 10 March 1888, «Filip Joso Franjo», son of Mijo Blažević and Ruža née Butorac, Polje 136. Read at full size.",
+   "slugs": [
+    "mijo-blazevic",
+    "marija-blazevic-3",
+    "filip-joso-franjo-blazevic-of-1888"
+   ],
+   "people": [
+    {
+     "slug": "mijo-blazevic",
+     "kind": "people",
+     "name": "Mijo Blažević"
+    },
+    {
+     "slug": "marija-blazevic-3",
+     "kind": "people",
+     "name": "Marija Blažević"
+    },
+    {
+     "slug": "filip-joso-franjo-blazevic-of-1888",
+     "kind": "found",
+     "name": "Filip Joso Franjo Blažević of 1888"
+    }
+   ],
+   "captured": "29 November 2026",
+   "note": "notes/neighbour-towns-matching-2026-11-29.md",
+   "noteUrl": "https://github.com/daviddef/TheBlazevic/blob/main/notes/neighbour-towns-matching-2026-11-29.md"
+  },
+  {
+   "id": "krmpote-baptism-1889-09-nikola-blazevic",
+   "entry": "krmpote-baptism-1889-09-nikola-blazevic.jpg",
+   "page": "",
+   "title": "Krmpote, 8 September 1889 — Nikola Blažević",
+   "film": "Krmpotske Vodice births 1815–1896 (FamilySearch waypoint 9R2Z-FMX, 194 images)",
+   "where": "image 123 of the waypoint's list (ark 3QS7-899X-P2GS): the entry's row under its column headings",
+   "view": "https://www.familysearch.org/ark:/61903/3:1:3QS7-899X-P2GS?cc=2040054",
+   "says": "Entry 54: born 2, baptised 8 September 1889, «Nikola», son of Mijo Blažević and Ruža née Butorac, Polje 136; marked in the margin as dead on 5 February 1890. Read at full size.",
+   "slugs": [
+    "mijo-blazevic",
+    "marija-blazevic-3",
+    "nikola-blazevic-of-1889"
+   ],
+   "people": [
+    {
+     "slug": "mijo-blazevic",
+     "kind": "people",
+     "name": "Mijo Blažević"
+    },
+    {
+     "slug": "marija-blazevic-3",
+     "kind": "people",
+     "name": "Marija Blažević"
+    },
+    {
+     "slug": "nikola-blazevic-of-1889",
+     "kind": "found",
+     "name": "Nikola Blažević of 1889"
+    }
+   ],
+   "captured": "29 November 2026",
+   "note": "notes/neighbour-towns-matching-2026-11-29.md",
+   "noteUrl": "https://github.com/daviddef/TheBlazevic/blob/main/notes/neighbour-towns-matching-2026-11-29.md"
+  },
+  {
+   "id": "krmpote-baptism-1891-07-petar-paval-blazevic",
+   "entry": "krmpote-baptism-1891-07-petar-paval-blazevic.jpg",
+   "page": "",
+   "title": "Krmpote, 4 July 1891 — Petar i Paval Blažević",
+   "film": "Krmpotske Vodice births 1815–1896 (FamilySearch waypoint 9R2Z-FMX, 194 images)",
+   "where": "image 144 of the waypoint's list (ark 3QSQ-G99X-P2GB): the entry's row under its column headings",
+   "view": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G99X-P2GB?cc=2040054",
+   "says": "Entry 37: born 29 June, baptised 4 July 1891, «Petar i Paval», one child, a son of Mijo Blažević and Ruža née Butorac, Polje 136; margin: married 8 December 1912 to Tonka Balen, born 7 January 1895; married again on 5 May 1951 (the surname of Rozalija, the bride, is corrected on the page and is not transcribed); that marriage dissolved by a district court on 2 July 1953; died 4 January 1958 at Zagreb. Read at full size.",
+   "slugs": [
+    "mijo-blazevic",
+    "marija-blazevic-3",
+    "petar-i-paval-blazevic-of-1891"
+   ],
+   "people": [
+    {
+     "slug": "mijo-blazevic",
+     "kind": "people",
+     "name": "Mijo Blažević"
+    },
+    {
+     "slug": "marija-blazevic-3",
+     "kind": "people",
+     "name": "Marija Blažević"
+    },
+    {
+     "slug": "petar-i-paval-blazevic-of-1891",
+     "kind": "found",
+     "name": "Petar i Paval Blažević of 1891"
+    }
+   ],
+   "captured": "29 November 2026",
+   "note": "notes/neighbour-towns-matching-2026-11-29.md",
+   "noteUrl": "https://github.com/daviddef/TheBlazevic/blob/main/notes/neighbour-towns-matching-2026-11-29.md"
+  },
+  {
+   "id": "krmpote-baptism-1893-01-paval-blazevic",
+   "entry": "krmpote-baptism-1893-01-paval-blazevic.jpg",
+   "page": "",
+   "title": "Krmpote, 15 January 1893 — Paval Blažević",
+   "film": "Krmpotske Vodice births 1815–1896 (FamilySearch waypoint 9R2Z-FMX, 194 images)",
+   "where": "image 158 of the waypoint's list (ark 3QS7-L99X-PLSV): the entry's row under its column headings",
+   "view": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L99X-PLSV?cc=2040054",
+   "says": "Entry 3: born 2, baptised 15 January 1893, «Paval», son of Mijo Blažević and Ruža née Butorac, Polje 136; margin: married 6 January 1932 to Anka Butorac, born 29 November 1909; died 22 February 1947 in the hospital at Sušak. Read at full size.",
+   "slugs": [
+    "mijo-blazevic",
+    "marija-blazevic-3",
+    "paval-blazevic-of-1893"
+   ],
+   "people": [
+    {
+     "slug": "mijo-blazevic",
+     "kind": "people",
+     "name": "Mijo Blažević"
+    },
+    {
+     "slug": "marija-blazevic-3",
+     "kind": "people",
+     "name": "Marija Blažević"
+    },
+    {
+     "slug": "paval-blazevic-of-1893",
+     "kind": "found",
+     "name": "Paval Blažević of 1893"
+    }
+   ],
+   "captured": "29 November 2026",
+   "note": "notes/neighbour-towns-matching-2026-11-29.md",
+   "noteUrl": "https://github.com/daviddef/TheBlazevic/blob/main/notes/neighbour-towns-matching-2026-11-29.md"
+  },
+  {
+   "id": "krmpote-baptism-1894-07-jelena-blazevic",
+   "entry": "krmpote-baptism-1894-07-jelena-blazevic.jpg",
+   "page": "",
+   "title": "Krmpote, 14 July 1894 — Jelena Blažević",
+   "film": "Krmpotske Vodice births 1815–1896 (FamilySearch waypoint 9R2Z-FMX, 194 images)",
+   "where": "image 170 of the waypoint's list (ark 3QSQ-G99X-P2N1): the entry's row under its column headings",
+   "view": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G99X-P2N1?cc=2040054",
+   "says": "Entry 31: born 8, baptised 14 July 1894, «Jelena», daughter of Mijo Blažević and Ruža née Butorac, Polje 136; margin: married 15 December 1918 to Franjo, born 2 August 1890; died 23 May 1971 at Zagreb (notice of 11 June 1971). Read at full size.",
+   "slugs": [
+    "jelka-blazevic",
+    "mijo-blazevic",
+    "marija-blazevic-3"
+   ],
+   "people": [
+    {
+     "slug": "jelka-blazevic",
+     "kind": "people",
+     "name": "Jelka Blažević"
+    },
+    {
+     "slug": "mijo-blazevic",
+     "kind": "people",
+     "name": "Mijo Blažević"
+    },
+    {
+     "slug": "marija-blazevic-3",
+     "kind": "people",
+     "name": "Marija Blažević"
+    }
+   ],
+   "captured": "29 November 2026",
+   "note": "notes/neighbour-towns-matching-2026-11-29.md",
+   "noteUrl": "https://github.com/daviddef/TheBlazevic/blob/main/notes/neighbour-towns-matching-2026-11-29.md"
+  },
+  {
+   "id": "krmpote-baptism-1887-09-franica-blazevic",
+   "entry": "krmpote-baptism-1887-09-franica-blazevic.jpg",
+   "page": "",
+   "title": "Krmpote, 18 September 1887 — Franica Blažević",
+   "film": "Krmpotske Vodice births 1815–1896 (FamilySearch waypoint 9R2Z-FMX, 194 images)",
+   "where": "image 100 of the waypoint's list (ark 3QS7-899X-PL9D): the entry's row under its column headings",
+   "view": "https://www.familysearch.org/ark:/61903/3:1:3QS7-899X-PL9D?cc=2040054",
+   "says": "Entry 47: born 12, baptised 18 September 1887, «Franica», daughter of Nikola Blažević and Luca née Tomljanović, Smokvica 114; margin: certificates of baptism and of single status issued on 8 September 1913 for a marriage. Read at full size.",
+   "slugs": [
+    "nikola-blazevic-2",
+    "luce-tomljanovic",
+    "franica-blazevic-of-1887"
+   ],
+   "people": [
+    {
+     "slug": "nikola-blazevic-2",
+     "kind": "people",
+     "name": "Nikola Blažević"
+    },
+    {
+     "slug": "luce-tomljanovic",
+     "kind": "people",
+     "name": "Luce Tomljanovic"
+    },
+    {
+     "slug": "franica-blazevic-of-1887",
+     "kind": "found",
+     "name": "Franica Blažević of 1887"
+    }
+   ],
+   "captured": "29 November 2026",
+   "note": "notes/neighbour-towns-matching-2026-11-29.md",
+   "noteUrl": "https://github.com/daviddef/TheBlazevic/blob/main/notes/neighbour-towns-matching-2026-11-29.md"
+  },
+  {
+   "id": "krmpote-baptism-1890-04-ivan-blazevic",
+   "entry": "krmpote-baptism-1890-04-ivan-blazevic.jpg",
+   "page": "",
+   "title": "Krmpote, 13 April 1890 — Ivan Blažević, Nikola's son",
+   "film": "Krmpotske Vodice births 1815–1896 (FamilySearch waypoint 9R2Z-FMX, 194 images)",
+   "where": "image 131 of the waypoint's list (ark 3QSQ-G99X-P25Z): the entry's row under its column headings",
+   "view": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G99X-P25Z?cc=2040054",
+   "says": "Entry 24: born 11, baptised 13 April 1890, «Ivan», son of Nikola Blažević and Luca née Tomljanović, Smokvica 114; godparents Pave Blažević and Vjekoslava Tomljanović; a side note records that he was adopted by Stipan and Antonija Blažević of Krmpote, by a contract made at Ledenice on 20 May 1907 and approved by the court at Ogulin on 11 March 1911; margin: married 29 April 1917 to Pepa Blažević, born 16 September 1893; died 11 September 1963 at Krmpote. Read at full size.",
+   "slugs": [
+    "nikola-blazevic-2",
+    "luce-tomljanovic",
+    "ivan-blazevic-of-1890"
+   ],
+   "people": [
+    {
+     "slug": "nikola-blazevic-2",
+     "kind": "people",
+     "name": "Nikola Blažević"
+    },
+    {
+     "slug": "luce-tomljanovic",
+     "kind": "people",
+     "name": "Luce Tomljanovic"
+    },
+    {
+     "slug": "ivan-blazevic-of-1890",
+     "kind": "found",
+     "name": "Ivan Blažević of 1890"
+    }
+   ],
+   "captured": "29 November 2026",
+   "note": "notes/neighbour-towns-matching-2026-11-29.md",
+   "noteUrl": "https://github.com/daviddef/TheBlazevic/blob/main/notes/neighbour-towns-matching-2026-11-29.md"
+  },
+  {
+   "id": "krmpote-baptism-1891-12-viktoria-blazevic",
+   "entry": "krmpote-baptism-1891-12-viktoria-blazevic.jpg",
+   "page": "",
+   "title": "Krmpote, 13 December 1891 — Viktoria Blažević",
+   "film": "Krmpotske Vodice births 1815–1896 (FamilySearch waypoint 9R2Z-FMX, 194 images)",
+   "where": "image 146 of the waypoint's list (ark 3QS7-L99X-PL48): the entry's row under its column headings",
+   "view": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L99X-PL48?cc=2040054",
+   "says": "Entry 58: born 12, baptised 13 December 1891, «Viktoria», daughter of Nikola Blažević and Luca née Tomljanović, Smokvica 114. Read at full size.",
+   "slugs": [
+    "nikola-blazevic-2",
+    "luce-tomljanovic",
+    "viktoria-blazevic-of-1891"
+   ],
+   "people": [
+    {
+     "slug": "nikola-blazevic-2",
+     "kind": "people",
+     "name": "Nikola Blažević"
+    },
+    {
+     "slug": "luce-tomljanovic",
+     "kind": "people",
+     "name": "Luce Tomljanovic"
+    },
+    {
+     "slug": "viktoria-blazevic-of-1891",
+     "kind": "found",
+     "name": "Viktoria Blažević of 1891"
+    }
+   ],
+   "captured": "29 November 2026",
+   "note": "notes/neighbour-towns-matching-2026-11-29.md",
+   "noteUrl": "https://github.com/daviddef/TheBlazevic/blob/main/notes/neighbour-towns-matching-2026-11-29.md"
+  },
+  {
+   "id": "krmpote-baptism-1894-08-margarita-blazevic",
+   "entry": "krmpote-baptism-1894-08-margarita-blazevic.jpg",
+   "page": "",
+   "title": "Krmpote, 3 August 1894 — Margarita Blažević",
+   "film": "Krmpotske Vodice births 1815–1896 (FamilySearch waypoint 9R2Z-FMX, 194 images)",
+   "where": "image 170 of the waypoint's list (ark 3QSQ-G99X-P2N1): the entry's row under its column headings",
+   "view": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G99X-P2N1?cc=2040054",
+   "says": "Entry 32: born 2, baptised 3 August 1894, «Margarita», daughter of Nikola Blažević and Luca née Tomljanović, Smokvica 114; margin: died 9 February 1951 in the general hospital at Rijeka. Read at full size.",
+   "slugs": [
+    "nikola-blazevic-2",
+    "luce-tomljanovic",
+    "margarita-blazevic-of-1894"
+   ],
+   "people": [
+    {
+     "slug": "nikola-blazevic-2",
+     "kind": "people",
+     "name": "Nikola Blažević"
+    },
+    {
+     "slug": "luce-tomljanovic",
+     "kind": "people",
+     "name": "Luce Tomljanovic"
+    },
+    {
+     "slug": "margarita-blazevic-of-1894",
+     "kind": "found",
+     "name": "Margarita Blažević of 1894"
+    }
+   ],
+   "captured": "29 November 2026",
+   "note": "notes/neighbour-towns-matching-2026-11-29.md",
+   "noteUrl": "https://github.com/daviddef/TheBlazevic/blob/main/notes/neighbour-towns-matching-2026-11-29.md"
+  },
+  {
+   "id": "krmpote-baptism-1888-09-angjelia-blazevic",
+   "entry": "krmpote-baptism-1888-09-angjelia-blazevic.jpg",
+   "page": "",
+   "title": "Krmpote, 17 September 1888 — Angjelia Blažević",
+   "film": "Krmpotske Vodice births 1815–1896 (FamilySearch waypoint 9R2Z-FMX, 194 images)",
+   "where": "image 111 of the waypoint's list (ark 3QS7-899X-P2BC): the entry's row under its column headings",
+   "view": "https://www.familysearch.org/ark:/61903/3:1:3QS7-899X-P2BC?cc=2040054",
+   "says": "Entry 55: born 16, baptised 17 September 1888, «Angjelia», daughter of Jakov Blažević and Marija née Blažević, Šator 86; margin: died 1 November 1970 at Senj. Read at full size.",
+   "slugs": [
+    "andjelija-blazevic",
+    "jakov-blazevic-2",
+    "marija-6"
+   ],
+   "people": [
+    {
+     "slug": "andjelija-blazevic",
+     "kind": "people",
+     "name": "Andjelija Blažević"
+    },
+    {
+     "slug": "jakov-blazevic-2",
+     "kind": "people",
+     "name": "Jakov Blažević"
+    },
+    {
+     "slug": "marija-6",
+     "kind": "people",
+     "name": "Marija"
+    }
+   ],
+   "captured": "29 November 2026",
+   "note": "notes/neighbour-towns-matching-2026-11-29.md",
+   "noteUrl": "https://github.com/daviddef/TheBlazevic/blob/main/notes/neighbour-towns-matching-2026-11-29.md"
+  },
+  {
+   "id": "krmpote-baptism-1889-12-vjekoslava-blazevic",
+   "entry": "krmpote-baptism-1889-12-vjekoslava-blazevic.jpg",
+   "page": "",
+   "title": "Krmpote, 9 December 1889 — Vjekoslava Blažević",
+   "film": "Krmpotske Vodice births 1815–1896 (FamilySearch waypoint 9R2Z-FMX, 194 images)",
+   "where": "image 125 of the waypoint's list (ark 3QSQ-G99X-P2LB): the entry's row under its column headings",
+   "view": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G99X-P2LB?cc=2040054",
+   "says": "Entry 70: born and baptised 9 December 1889, «Vjekoslava», daughter of Jakov Blažević and Marija née Blažević, Šator 86; margin: died 26 April 1962 at Rijeka. Read at full size.",
+   "slugs": [
+    "jakov-blazevic-2",
+    "marija-6",
+    "vjekoslava-blazevic-of-1889"
+   ],
+   "people": [
+    {
+     "slug": "jakov-blazevic-2",
+     "kind": "people",
+     "name": "Jakov Blažević"
+    },
+    {
+     "slug": "marija-6",
+     "kind": "people",
+     "name": "Marija"
+    },
+    {
+     "slug": "vjekoslava-blazevic-of-1889",
+     "kind": "found",
+     "name": "Vjekoslava Blažević of 1889"
+    }
+   ],
+   "captured": "29 November 2026",
+   "note": "notes/neighbour-towns-matching-2026-11-29.md",
+   "noteUrl": "https://github.com/daviddef/TheBlazevic/blob/main/notes/neighbour-towns-matching-2026-11-29.md"
+  },
+  {
+   "id": "krmpote-baptism-1891-09-andrija-vladimir-blazevic",
+   "entry": "krmpote-baptism-1891-09-andrija-vladimir-blazevic.jpg",
+   "page": "",
+   "title": "Krmpote, 17 September 1891 — Andrija Vladimir Blažević",
+   "film": "Krmpotske Vodice births 1815–1896 (FamilySearch waypoint 9R2Z-FMX, 194 images)",
+   "where": "image 145 of the waypoint's list (ark 3QS7-899X-P2YW): the entry's row under its column headings",
+   "view": "https://www.familysearch.org/ark:/61903/3:1:3QS7-899X-P2YW?cc=2040054",
+   "says": "Entry 47: born 14, baptised 17 September 1891, «Andrija Vladimir», son of Jakov Blažević and Marija née Blažević, Šator 86. Read at full size.",
+   "slugs": [
+    "jakov-blazevic-2",
+    "marija-6",
+    "andrija-vladimir-blazevic-of-1891"
+   ],
+   "people": [
+    {
+     "slug": "jakov-blazevic-2",
+     "kind": "people",
+     "name": "Jakov Blažević"
+    },
+    {
+     "slug": "marija-6",
+     "kind": "people",
+     "name": "Marija"
+    },
+    {
+     "slug": "andrija-vladimir-blazevic-of-1891",
+     "kind": "found",
+     "name": "Andrija Vladimir Blažević of 1891"
+    }
+   ],
+   "captured": "29 November 2026",
+   "note": "notes/neighbour-towns-matching-2026-11-29.md",
+   "noteUrl": "https://github.com/daviddef/TheBlazevic/blob/main/notes/neighbour-towns-matching-2026-11-29.md"
+  },
+  {
+   "id": "krmpote-baptism-1894-09-josip-blazevic",
+   "entry": "krmpote-baptism-1894-09-josip-blazevic.jpg",
+   "page": "",
+   "title": "Krmpote, 2 September 1894 — Josip Blažević, Jakov's son",
+   "film": "Krmpotske Vodice births 1815–1896 (FamilySearch waypoint 9R2Z-FMX, 194 images)",
+   "where": "image 170 of the waypoint's list (ark 3QSQ-G99X-P2N1): the entry's row under its column headings",
+   "view": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G99X-P2N1?cc=2040054",
+   "says": "Entry 36: born 31 August, baptised 2 September 1894, «Josip», son of Jakov Blažević and Marija née Blažević, Šator 86. Read at full size.",
+   "slugs": [
+    "jakov-blazevic-2",
+    "marija-6",
+    "josip-blazevic-of-1894"
+   ],
+   "people": [
+    {
+     "slug": "jakov-blazevic-2",
+     "kind": "people",
+     "name": "Jakov Blažević"
+    },
+    {
+     "slug": "marija-6",
+     "kind": "people",
+     "name": "Marija"
+    },
+    {
+     "slug": "josip-blazevic-of-1894",
+     "kind": "found",
+     "name": "Josip Blažević of 1894"
+    }
+   ],
+   "captured": "29 November 2026",
+   "note": "notes/neighbour-towns-matching-2026-11-29.md",
+   "noteUrl": "https://github.com/daviddef/TheBlazevic/blob/main/notes/neighbour-towns-matching-2026-11-29.md"
+  },
+  {
+   "id": "krmpote-baptism-1895-11-andrija-krisogon-blazevic",
+   "entry": "krmpote-baptism-1895-11-andrija-krisogon-blazevic.jpg",
+   "page": "",
+   "title": "Krmpote, 24 November 1895 — Andrija Jakov Krisogon Blažević",
+   "film": "Krmpotske Vodice births 1815–1896 (FamilySearch waypoint 9R2Z-FMX, 194 images)",
+   "where": "image 183 of the waypoint's list (ark 3QSQ-G99X-P2N4): the entry's row under its column headings",
+   "view": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G99X-P2N4?cc=2040054",
+   "says": "Entry 66: born and baptised 24 November 1895, «Andrija Jakov Krisogon», son of Jakov Blažević and Marija née Blažević, Šator 86; marked in the margin as dead on 6 March 1896. Read at full size.",
+   "slugs": [
+    "jakov-blazevic-2",
+    "marija-6",
+    "andrija-jakov-krisogon-blazevic-of-1895"
+   ],
+   "people": [
+    {
+     "slug": "jakov-blazevic-2",
+     "kind": "people",
+     "name": "Jakov Blažević"
+    },
+    {
+     "slug": "marija-6",
+     "kind": "people",
+     "name": "Marija"
+    },
+    {
+     "slug": "andrija-jakov-krisogon-blazevic-of-1895",
+     "kind": "found",
+     "name": "Andrija Jakov Krisogon Blažević of 1895"
+    }
+   ],
+   "captured": "29 November 2026",
+   "note": "notes/neighbour-towns-matching-2026-11-29.md",
+   "noteUrl": "https://github.com/daviddef/TheBlazevic/blob/main/notes/neighbour-towns-matching-2026-11-29.md"
+  },
+  {
+   "id": "krmpote-baptism-1889-11-kata-blazevic",
+   "entry": "krmpote-baptism-1889-11-kata-blazevic.jpg",
+   "page": "",
+   "title": "Krmpote, 17 November 1889 — Kata Blažević, Franjo's daughter",
+   "film": "Krmpotske Vodice births 1815–1896 (FamilySearch waypoint 9R2Z-FMX, 194 images)",
+   "where": "image 125 of the waypoint's list (ark 3QSQ-G99X-P2LB): the entry's row under its column headings",
+   "view": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G99X-P2LB?cc=2040054",
+   "says": "Entry 68: born 15, baptised 17 November 1889, «Kata», daughter of Franjo Blažević and Tonka née Blažević, Staroselo 64; margin: married at Senj on 25 February 1906 to Nikola Šojat; died 7 April 1968 at Senj. Read at full size.",
+   "slugs": [
+    "kata-blazevic",
+    "franjo-blazevic",
+    "tonka"
+   ],
+   "people": [
+    {
+     "slug": "kata-blazevic",
+     "kind": "people",
+     "name": "Kata Blažević"
+    },
+    {
+     "slug": "franjo-blazevic",
+     "kind": "people",
+     "name": "Franjo Blažević"
+    },
+    {
+     "slug": "tonka",
+     "kind": "people",
+     "name": "Tonka"
+    }
+   ],
+   "captured": "29 November 2026",
+   "note": "notes/neighbour-towns-matching-2026-11-29.md",
+   "noteUrl": "https://github.com/daviddef/TheBlazevic/blob/main/notes/neighbour-towns-matching-2026-11-29.md"
+  },
+  {
+   "id": "krmpote-baptism-1892-11-anton-blazevic",
+   "entry": "krmpote-baptism-1892-11-anton-blazevic.jpg",
+   "page": "",
+   "title": "Krmpote, 13 November 1892 — Anton Blažević, Franjo's son",
+   "film": "Krmpotske Vodice births 1815–1896 (FamilySearch waypoint 9R2Z-FMX, 194 images)",
+   "where": "image 156 of the waypoint's list (ark 3QS7-L99X-PLWG): the entry's row under its column headings",
+   "view": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L99X-PLWG?cc=2040054",
+   "says": "Entry 68: born 12, baptised 13 November 1892, «Anton», son of Franjo Blažević and Tonka née Blažević, Staroselo 64; marked in the margin as dead on 21 February 1893. Read at full size.",
+   "slugs": [
+    "franjo-blazevic",
+    "tonka",
+    "anton-blazevic-of-1892"
+   ],
+   "people": [
+    {
+     "slug": "franjo-blazevic",
+     "kind": "people",
+     "name": "Franjo Blažević"
+    },
+    {
+     "slug": "tonka",
+     "kind": "people",
+     "name": "Tonka"
+    },
+    {
+     "slug": "anton-blazevic-of-1892",
+     "kind": "found",
+     "name": "Anton Blažević of 1892"
+    }
+   ],
+   "captured": "29 November 2026",
+   "note": "notes/neighbour-towns-matching-2026-11-29.md",
+   "noteUrl": "https://github.com/daviddef/TheBlazevic/blob/main/notes/neighbour-towns-matching-2026-11-29.md"
+  },
+  {
+   "id": "krmpote-baptism-1879-02-ivka-blazevic",
+   "entry": "krmpote-baptism-1879-02-ivka-blazevic.jpg",
+   "page": "",
+   "title": "Krmpote, 9 February 1879 — Ivka Blažević, Anton's daughter",
+   "film": "Krmpotske Vodice births 1815–1896 (FamilySearch waypoint 9R2Z-FMX, 194 images)",
+   "where": "image 8 of the waypoint's list (ark 3QS7-899X-PLXL): the entry's row under its column headings",
+   "view": "https://www.familysearch.org/ark:/61903/3:1:3QS7-899X-PLXL?cc=2040054",
+   "says": "Entry 4: born 8, baptised 9 February 1879, «Ivka», daughter of Anton Blažević, a municipal guard, and Ana née Blažević, Staroselo 64; the page is torn. Read at full size.",
+   "slugs": [
+    "anton-blazevic-3",
+    "ana-5",
+    "ivka-blazevic-of-1879"
+   ],
+   "people": [
+    {
+     "slug": "anton-blazevic-3",
+     "kind": "people",
+     "name": "Anton Blažević"
+    },
+    {
+     "slug": "ana-5",
+     "kind": "people",
+     "name": "Ana"
+    },
+    {
+     "slug": "ivka-blazevic-of-1879",
+     "kind": "found",
+     "name": "Ivka Blažević of 1879"
+    }
+   ],
+   "captured": "29 November 2026",
+   "note": "notes/neighbour-towns-matching-2026-11-29.md",
+   "noteUrl": "https://github.com/daviddef/TheBlazevic/blob/main/notes/neighbour-towns-matching-2026-11-29.md"
+  },
+  {
+   "id": "krmpote-baptism-1880-12-ana-blazevic",
+   "entry": "krmpote-baptism-1880-12-ana-blazevic.jpg",
+   "page": "",
+   "title": "Krmpote, 31 December 1880 — Ana Blažević, Anton's daughter",
+   "film": "Krmpotske Vodice births 1815–1896 (FamilySearch waypoint 9R2Z-FMX, 194 images)",
+   "where": "image 29 of the waypoint's list (ark 3QSQ-G99X-PLQ7): the entry's row under its column headings",
+   "view": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G99X-PLQ7?cc=2040054",
+   "says": "Entry 62: born 28, baptised 31 December 1880, «Ana», daughter of Anton Blažević, a municipal guard, and Ana née Blažević, Staroselo 64; margin: died 15 October 1948 at Senj. Read at full size.",
+   "slugs": [
+    "anton-blazevic-3",
+    "ana-5",
+    "ana-blazevic-of-1880"
+   ],
+   "people": [
+    {
+     "slug": "anton-blazevic-3",
+     "kind": "people",
+     "name": "Anton Blažević"
+    },
+    {
+     "slug": "ana-5",
+     "kind": "people",
+     "name": "Ana"
+    },
+    {
+     "slug": "ana-blazevic-of-1880",
+     "kind": "found",
+     "name": "Ana Blažević of 1880"
+    }
+   ],
+   "captured": "29 November 2026",
+   "note": "notes/neighbour-towns-matching-2026-11-29.md",
+   "noteUrl": "https://github.com/daviddef/TheBlazevic/blob/main/notes/neighbour-towns-matching-2026-11-29.md"
+  },
+  {
+   "id": "krmpote-baptism-1883-01-marija-blazevic",
+   "entry": "krmpote-baptism-1883-01-marija-blazevic.jpg",
+   "page": "",
+   "title": "Krmpote, 31 January 1883 — Marija Blažević, Anton's daughter",
+   "film": "Krmpotske Vodice births 1815–1896 (FamilySearch waypoint 9R2Z-FMX, 194 images)",
+   "where": "image 49 of the waypoint's list (ark 3QSQ-G99X-PLHD): the entry's row under its column headings",
+   "view": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G99X-PLHD?cc=2040054",
+   "says": "Entry 9: born 27, baptised 31 January 1883, «Marija», daughter of Anton Blažević, a municipal guard, and Ana née Blažević, Staroselo 64; margin: a certificate was issued on 30 June 1901. Read at full size.",
+   "slugs": [
+    "marija-blazevic-12",
+    "anton-blazevic-3",
+    "ana-5"
+   ],
+   "people": [
+    {
+     "slug": "marija-blazevic-12",
+     "kind": "people",
+     "name": "Marija Blažević"
+    },
+    {
+     "slug": "anton-blazevic-3",
+     "kind": "people",
+     "name": "Anton Blažević"
+    },
+    {
+     "slug": "ana-5",
+     "kind": "people",
+     "name": "Ana"
+    }
+   ],
+   "captured": "29 November 2026",
+   "note": "notes/neighbour-towns-matching-2026-11-29.md",
+   "noteUrl": "https://github.com/daviddef/TheBlazevic/blob/main/notes/neighbour-towns-matching-2026-11-29.md"
+  },
+  {
+   "id": "krmpote-baptism-1884-03-tonka-blazevic-anton",
+   "entry": "krmpote-baptism-1884-03-tonka-blazevic-anton.jpg",
+   "page": "",
+   "title": "Krmpote, 1 March 1884 — Tonka Blažević, Anton's daughter",
+   "film": "Krmpotske Vodice births 1815–1896 (FamilySearch waypoint 9R2Z-FMX, 194 images)",
+   "where": "image 62 of the waypoint's list (ark 3QSQ-G99X-PL3J): the entry's row under its column headings",
+   "view": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G99X-PL3J?cc=2040054",
+   "says": "Entry 14: born 28 February, baptised 1 March 1884, «Tonka», daughter of Anton Blažević and Ana née Vukelić, Staroselo 64. Read at full size.",
+   "slugs": [
+    "anton-blazevic-3",
+    "ana-5",
+    "tonka-blazevic-of-1884"
+   ],
+   "people": [
+    {
+     "slug": "anton-blazevic-3",
+     "kind": "people",
+     "name": "Anton Blažević"
+    },
+    {
+     "slug": "ana-5",
+     "kind": "people",
+     "name": "Ana"
+    },
+    {
+     "slug": "tonka-blazevic-of-1884",
+     "kind": "found",
+     "name": "Tonka Blažević of 1884"
+    }
+   ],
+   "captured": "29 November 2026",
+   "note": "notes/neighbour-towns-matching-2026-11-29.md",
+   "noteUrl": "https://github.com/daviddef/TheBlazevic/blob/main/notes/neighbour-towns-matching-2026-11-29.md"
+  },
+  {
+   "id": "krmpote-birth-1886-06-blazevic-stillborn",
+   "entry": "krmpote-birth-1886-06-blazevic-stillborn.jpg",
+   "page": "",
+   "title": "Krmpote, 18 June 1886 — A stillborn son of Anton and Ana",
+   "film": "Krmpotske Vodice births 1815–1896 (FamilySearch waypoint 9R2Z-FMX, 194 images)",
+   "where": "image 86 of the waypoint's list (ark 3QS7-899X-PLHD): the entry's row under its column headings",
+   "view": "https://www.familysearch.org/ark:/61903/3:1:3QS7-899X-PLHD?cc=2040054",
+   "says": "Entry 30: a boy stillborn on 18 June 1886, son of Anton Blažević and Ana, Staroselo 64. Read at full size.",
+   "slugs": [
+    "anton-blazevic-3",
+    "ana-5"
+   ],
+   "people": [
+    {
+     "slug": "anton-blazevic-3",
+     "kind": "people",
+     "name": "Anton Blažević"
+    },
+    {
+     "slug": "ana-5",
+     "kind": "people",
+     "name": "Ana"
+    }
+   ],
+   "captured": "29 November 2026",
+   "note": "notes/neighbour-towns-matching-2026-11-29.md",
+   "noteUrl": "https://github.com/daviddef/TheBlazevic/blob/main/notes/neighbour-towns-matching-2026-11-29.md"
+  },
+  {
+   "id": "krmpote-baptism-1881-04-juraj-blazevic",
+   "entry": "krmpote-baptism-1881-04-juraj-blazevic.jpg",
+   "page": "",
+   "title": "Krmpote, 24 April 1881 — Juraj Blažević, Ivan's son",
+   "film": "Krmpotske Vodice births 1815–1896 (FamilySearch waypoint 9R2Z-FMX, 194 images)",
+   "where": "image 32 of the waypoint's list (ark 3QSQ-G99X-PL9Q): the entry's row under its column headings",
+   "view": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G99X-PL9Q?cc=2040054",
+   "says": "Entry 20: born 20, baptised 24 April 1881, «Juraj», first-born son of Ivan Blažević and Marija née Tomljanović, Smokvica 114; margin: married at Brinje on 17 May 1913. Read at full size.",
+   "slugs": [
+    "juraj-blazevic-of-1881"
+   ],
+   "people": [
+    {
+     "slug": "juraj-blazevic-of-1881",
+     "kind": "found",
+     "name": "Juraj Blažević of 1881"
+    }
+   ],
+   "captured": "29 November 2026",
+   "note": "notes/neighbour-towns-matching-2026-11-29.md",
+   "noteUrl": "https://github.com/daviddef/TheBlazevic/blob/main/notes/neighbour-towns-matching-2026-11-29.md"
+  },
+  {
+   "id": "krmpote-baptism-1884-01-marija-amalija-blazevic",
+   "entry": "krmpote-baptism-1884-01-marija-amalija-blazevic.jpg",
+   "page": "",
+   "title": "Krmpote, 30 January 1884 — Marija Amalija Blažević",
+   "film": "Krmpotske Vodice births 1815–1896 (FamilySearch waypoint 9R2Z-FMX, 194 images)",
+   "where": "image 61 of the waypoint's list (ark 3QS7-L99X-PL63): the entry's row under its column headings",
+   "view": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L99X-PL63?cc=2040054",
+   "says": "Entry 10: born 28, baptised 30 January 1884, «Marija Amalija», daughter of Ivan Blažević and Marija née Tomljanović, Smokvica 114; the father is entered as a financial guard. Read at full size.",
+   "slugs": [
+    "marija-amalija-blazevic-of-1884"
+   ],
+   "people": [
+    {
+     "slug": "marija-amalija-blazevic-of-1884",
+     "kind": "found",
+     "name": "Marija Amalija Blažević of 1884"
+    }
+   ],
+   "captured": "29 November 2026",
+   "note": "notes/neighbour-towns-matching-2026-11-29.md",
+   "noteUrl": "https://github.com/daviddef/TheBlazevic/blob/main/notes/neighbour-towns-matching-2026-11-29.md"
+  },
+  {
+   "id": "sveti-juraj-baptism-1878-01-antona-babic",
+   "entry": "sveti-juraj-baptism-1878-01-antona-babic.jpg",
+   "page": "",
+   "title": "Sveti Juraj, 14 January 1878 — «Antona» Babić",
+   "film": "Sveti Juraj (Jurjevo) births 1870–1888 (FamilySearch waypoint 9R2Z-L23, 191 images)",
+   "where": "image 92 of the waypoint's list (ark 3QS7-899X-PZ4P): the entry's row under its column headings",
+   "view": "https://www.familysearch.org/ark:/61903/3:1:3QS7-899X-PZ4P?cc=2040054",
+   "says": "Entry 2: born 13, baptised 14 January 1878, «Antona», a legitimate child of Ivan Babić and Kate née Vukelić, Sveti Juraj 29; the father is entered as a sailor. Read at full size.",
+   "slugs": [
+    "ivan-babic",
+    "kate-vukelic",
+    "antona-babic-of-1878"
+   ],
+   "people": [
+    {
+     "slug": "ivan-babic",
+     "kind": "people",
+     "name": "Ivan Babic"
+    },
+    {
+     "slug": "kate-vukelic",
+     "kind": "people",
+     "name": "Kate Vukelic"
+    },
+    {
+     "slug": "antona-babic-of-1878",
+     "kind": "found",
+     "name": "Antona Babić of 1878"
+    }
+   ],
+   "captured": "29 November 2026",
+   "note": "notes/neighbour-towns-matching-2026-11-29.md",
+   "noteUrl": "https://github.com/daviddef/TheBlazevic/blob/main/notes/neighbour-towns-matching-2026-11-29.md"
+  },
+  {
+   "id": "sveti-juraj-baptism-1879-02-matia-babic",
+   "entry": "sveti-juraj-baptism-1879-02-matia-babic.jpg",
+   "page": "",
+   "title": "Sveti Juraj, 13 February 1879 — Matia Babić",
+   "film": "Sveti Juraj (Jurjevo) births 1870–1888 (FamilySearch waypoint 9R2Z-L23, 191 images)",
+   "where": "image 102 of the waypoint's list (ark 3QSQ-G99X-PCGB): the entry's row under its column headings",
+   "view": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G99X-PCGB?cc=2040054",
+   "says": "Entry 8: born 12, baptised 13 February 1879, «Matia», a daughter of Ivan Babić and Kate née Vukelić, Sveti Juraj 29. Read at full size.",
+   "slugs": [
+    "ivan-babic",
+    "kate-vukelic",
+    "matia-babic-of-1879"
+   ],
+   "people": [
+    {
+     "slug": "ivan-babic",
+     "kind": "people",
+     "name": "Ivan Babic"
+    },
+    {
+     "slug": "kate-vukelic",
+     "kind": "people",
+     "name": "Kate Vukelic"
+    },
+    {
+     "slug": "matia-babic-of-1879",
+     "kind": "found",
+     "name": "Matia Babić of 1879"
+    }
+   ],
+   "captured": "29 November 2026",
+   "note": "notes/neighbour-towns-matching-2026-11-29.md",
+   "noteUrl": "https://github.com/daviddef/TheBlazevic/blob/main/notes/neighbour-towns-matching-2026-11-29.md"
+  },
+  {
+   "id": "sveti-juraj-baptism-1880-04-jure-babic",
+   "entry": "sveti-juraj-baptism-1880-04-jure-babic.jpg",
+   "page": "",
+   "title": "Sveti Juraj, 12 April 1880 — Jure Babić",
+   "film": "Sveti Juraj (Jurjevo) births 1870–1888 (FamilySearch waypoint 9R2Z-L23, 191 images)",
+   "where": "image 113 of the waypoint's list (ark 3QS7-L99X-PC1X): the entry's row under its column headings",
+   "view": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L99X-PC1X?cc=2040054",
+   "says": "Entry 39: born 11, baptised 12 April 1880, «Jure», son of Ivan Babić and Kate née Vukelić, Sveti Juraj 29; marked in the margin as dead on 21 July 1880. Read at full size.",
+   "slugs": [
+    "ivan-babic",
+    "kate-vukelic",
+    "jure-babic-of-1880"
+   ],
+   "people": [
+    {
+     "slug": "ivan-babic",
+     "kind": "people",
+     "name": "Ivan Babic"
+    },
+    {
+     "slug": "kate-vukelic",
+     "kind": "people",
+     "name": "Kate Vukelic"
+    },
+    {
+     "slug": "jure-babic-of-1880",
+     "kind": "found",
+     "name": "Jure Babić of 1880"
+    }
+   ],
+   "captured": "29 November 2026",
+   "note": "notes/neighbour-towns-matching-2026-11-29.md",
+   "noteUrl": "https://github.com/daviddef/TheBlazevic/blob/main/notes/neighbour-towns-matching-2026-11-29.md"
+  },
+  {
+   "id": "sveti-juraj-baptism-1881-05-ivanja-babic",
+   "entry": "sveti-juraj-baptism-1881-05-ivanja-babic.jpg",
+   "page": "",
+   "title": "Sveti Juraj, 17 May 1881 — Ivanja Babić",
+   "film": "Sveti Juraj (Jurjevo) births 1870–1888 (FamilySearch waypoint 9R2Z-L23, 191 images)",
+   "where": "image 124 of the waypoint's list (ark 3QS7-899X-PZMR): the entry's row under its column headings",
+   "view": "https://www.familysearch.org/ark:/61903/3:1:3QS7-899X-PZMR?cc=2040054",
+   "says": "Entry 34: born 16, baptised 17 May 1881, «Ivanja», daughter of Ivan Babić and Kate née Vukelić, Sveti Juraj 29. Read at full size.",
+   "slugs": [
+    "ivan-babic",
+    "kate-vukelic",
+    "ivanja-babic-of-1881"
+   ],
+   "people": [
+    {
+     "slug": "ivan-babic",
+     "kind": "people",
+     "name": "Ivan Babic"
+    },
+    {
+     "slug": "kate-vukelic",
+     "kind": "people",
+     "name": "Kate Vukelic"
+    },
+    {
+     "slug": "ivanja-babic-of-1881",
+     "kind": "found",
+     "name": "Ivanja Babić of 1881"
+    }
+   ],
+   "captured": "29 November 2026",
+   "note": "notes/neighbour-towns-matching-2026-11-29.md",
+   "noteUrl": "https://github.com/daviddef/TheBlazevic/blob/main/notes/neighbour-towns-matching-2026-11-29.md"
+  },
+  {
+   "id": "senjska-draga-baptism-1883-02-ivan-babic",
+   "entry": "senjska-draga-baptism-1883-02-ivan-babic.jpg",
+   "page": "",
+   "title": "Senjska Draga, 25 February 1883 — Ivan Babić, born at Draga",
+   "film": "Senjska Draga births 1858–1900 (FamilySearch waypoint 9RKB-W3G, 194 images)",
+   "where": "image 123 of the waypoint's list (ark 939V-52SM-XN): the entry's row under its column headings",
+   "view": "https://www.familysearch.org/ark:/61903/3:1:939V-52SM-XN?cc=2040054",
+   "says": "Entry 3: born 19, baptised 25 February 1883, «Ivan», son of Ivan Babić and Kate née Vukelić, born at Draga while the parents belong to Sveti Juraj parish. Read at full size.",
+   "slugs": [
+    "ivan-babic",
+    "kate-vukelic",
+    "ivan-babic-of-1883"
+   ],
+   "people": [
+    {
+     "slug": "ivan-babic",
+     "kind": "people",
+     "name": "Ivan Babic"
+    },
+    {
+     "slug": "kate-vukelic",
+     "kind": "people",
+     "name": "Kate Vukelic"
+    },
+    {
+     "slug": "ivan-babic-of-1883",
+     "kind": "found",
+     "name": "Ivan Babić of 1883"
+    }
+   ],
+   "captured": "29 November 2026",
+   "note": "notes/neighbour-towns-matching-2026-11-29.md",
+   "noteUrl": "https://github.com/daviddef/TheBlazevic/blob/main/notes/neighbour-towns-matching-2026-11-29.md"
+  },
+  {
+   "id": "senjska-draga-baptism-1885-11-nikola-babic",
+   "entry": "senjska-draga-baptism-1885-11-nikola-babic.jpg",
+   "page": "",
+   "title": "Senjska Draga, 17 November 1885 — Nikola Babić",
+   "film": "Senjska Draga births 1858–1900 (FamilySearch waypoint 9RKB-W3G, 194 images)",
+   "where": "image 134 of the waypoint's list (ark 939V-52SM-SY): the entry's row under its column headings",
+   "view": "https://www.familysearch.org/ark:/61903/3:1:939V-52SM-SY?cc=2040054",
+   "says": "Entry 28: born 16, baptised 17 November 1885, «Nikola», son of Ivan Babić, a forester of Sveti Juraj parish, house 29, and Kata née Vukelić. Read at full size.",
+   "slugs": [
+    "ivan-babic",
+    "kate-vukelic",
+    "nikola-babic-of-1885"
+   ],
+   "people": [
+    {
+     "slug": "ivan-babic",
+     "kind": "people",
+     "name": "Ivan Babic"
+    },
+    {
+     "slug": "kate-vukelic",
+     "kind": "people",
+     "name": "Kate Vukelic"
+    },
+    {
+     "slug": "nikola-babic-of-1885",
+     "kind": "found",
+     "name": "Nikola Babić of 1885"
+    }
+   ],
+   "captured": "29 November 2026",
+   "note": "notes/neighbour-towns-matching-2026-11-29.md",
+   "noteUrl": "https://github.com/daviddef/TheBlazevic/blob/main/notes/neighbour-towns-matching-2026-11-29.md"
+  },
+  {
+   "id": "sveti-juraj-baptism-1887-11-romana-babic",
+   "entry": "sveti-juraj-baptism-1887-11-romana-babic.jpg",
+   "page": "",
+   "title": "Sveti Juraj, 5 November 1887 — Romana Babić",
+   "film": "Sveti Juraj (Jurjevo) births 1870–1888 (FamilySearch waypoint 9R2Z-L23, 191 images)",
+   "where": "image 187 of the waypoint's list (ark 3QS7-L99X-PCJC): the entry's row under its column headings",
+   "view": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L99X-PCJC?cc=2040054",
+   "says": "Born 3, baptised 5 November 1887, «Romana», daughter of Ivan Babić and Kate née Vukelić; margin: married 18 November 1909 to Vaclav Zalesky, and a second time in 1932, at Senj, to Ivan Rožić, born at Rijeka in 1896. Read at full size.",
+   "slugs": [
+    "ivan-babic",
+    "kate-vukelic",
+    "romana-babic-of-1887"
+   ],
+   "people": [
+    {
+     "slug": "ivan-babic",
+     "kind": "people",
+     "name": "Ivan Babic"
+    },
+    {
+     "slug": "kate-vukelic",
+     "kind": "people",
+     "name": "Kate Vukelic"
+    },
+    {
+     "slug": "romana-babic-of-1887",
+     "kind": "found",
+     "name": "Romana Babić of 1887"
+    }
+   ],
+   "captured": "29 November 2026",
+   "note": "notes/neighbour-towns-matching-2026-11-29.md",
+   "noteUrl": "https://github.com/daviddef/TheBlazevic/blob/main/notes/neighbour-towns-matching-2026-11-29.md"
+  },
+  {
+   "id": "senjska-draga-baptism-1891-03-josip-babic",
+   "entry": "senjska-draga-baptism-1891-03-josip-babic.jpg",
+   "page": "",
+   "title": "Senjska Draga, 19 March 1891 — Josip Babić",
+   "film": "Senjska Draga births 1858–1900 (FamilySearch waypoint 9RKB-W3G, 194 images)",
+   "where": "image 156 of the waypoint's list (ark 939V-52SM-ST): the entry's row under its column headings",
+   "view": "https://www.familysearch.org/ark:/61903/3:1:939V-52SM-ST?cc=2040054",
+   "says": "Entry 9: born 16, baptised 19 March 1891, «Josip», son of Ivan Babić and Kate née Vukelić. Read at full size.",
+   "slugs": [
+    "ivan-babic",
+    "kate-vukelic",
+    "josip-babic-of-1891"
+   ],
+   "people": [
+    {
+     "slug": "ivan-babic",
+     "kind": "people",
+     "name": "Ivan Babic"
+    },
+    {
+     "slug": "kate-vukelic",
+     "kind": "people",
+     "name": "Kate Vukelic"
+    },
+    {
+     "slug": "josip-babic-of-1891",
+     "kind": "found",
+     "name": "Josip Babić of 1891"
+    }
+   ],
+   "captured": "29 November 2026",
+   "note": "notes/neighbour-towns-matching-2026-11-29.md",
+   "noteUrl": "https://github.com/daviddef/TheBlazevic/blob/main/notes/neighbour-towns-matching-2026-11-29.md"
+  },
+  {
+   "id": "senj-baptism-1889-07-jakov-babic",
+   "entry": "senj-baptism-1889-07-jakov-babic.jpg",
+   "page": "",
+   "title": "Senj, 15 July 1889 — Jakov Babić",
+   "film": "Senj births 1878–1894 (FamilySearch waypoint 9R2D-JWL, 269 images)",
+   "where": "image 184 of the waypoint's list (ark 3QSQ-G99X-1QDS): the entry's row under its column headings",
+   "view": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G99X-1QDS?cc=2040054",
+   "says": "Entry 51: born 6, baptised 15 July 1889 at Senj, by permission and in danger of death, «Jakov», son of Ivan Babić, a forester, and Kate née Vukelić, of Sveti Križ near Senj 10. Read at full size.",
+   "slugs": [
+    "jacov-babic",
+    "ivan-babic",
+    "kate-vukelic"
+   ],
+   "people": [
+    {
+     "slug": "jacov-babic",
+     "kind": "people",
+     "name": "Jacov Babic"
+    },
+    {
+     "slug": "ivan-babic",
+     "kind": "people",
+     "name": "Ivan Babic"
+    },
+    {
+     "slug": "kate-vukelic",
+     "kind": "people",
+     "name": "Kate Vukelic"
+    }
+   ],
+   "captured": "29 November 2026",
+   "note": "notes/neighbour-towns-matching-2026-11-29.md",
+   "noteUrl": "https://github.com/daviddef/TheBlazevic/blob/main/notes/neighbour-towns-matching-2026-11-29.md"
+  },
+  {
+   "id": "senj-marriage-1912-babic-blazevic",
+   "entry": "senj-marriage-1912-babic-blazevic.jpg",
+   "page": "",
+   "title": "Senj, 1 December 1912 — Gjuro Babić and Antonija Blažević",
+   "film": "Senj marriages 1859–1920 (FamilySearch waypoint 9R2D-N3F, 376 images)",
+   "where": "image 327 of the waypoint's list (ark 3QSQ-G99X-17PB): the entry's row under its column headings",
+   "view": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G99X-17PB?cc=2040054",
+   "says": "Entry 25: married 1 December 1912: «Babić Gjuro», a supervisor at a rice works in Rijeka («nadglednik u tvornici oriža na Rieci»), born 16 April 1890, of Senj, and «Antonija Blažević», a worker in the tobacco factory, born 25 October 1884, of Sveti Jakov Krmpote; his parents the late Ivan Babić, formerly a salt porter at the Senj customs house, and Karlina née Skofa; hers the late Toma and Tereza Blažević, Smokvica 114; witnesses Andrija Babić, also a supervisor at the rice works, and Ambroz Rivosechi, a wine merchant. Read at full size.",
+   "slugs": [
+    "ginro-babic",
+    "antonija-blazevic-2",
+    "ivan-babic",
+    "karelina-skota",
+    "toma-tomislav-blazevic",
+    "tereza-pecanic"
+   ],
+   "people": [
+    {
+     "slug": "ginro-babic",
+     "kind": "people",
+     "name": "Ginro Babic"
+    },
+    {
+     "slug": "antonija-blazevic-2",
+     "kind": "people",
+     "name": "Antonija \"Tonka\" Blažević"
+    },
+    {
+     "slug": "ivan-babic",
+     "kind": "people",
+     "name": "Ivan Babic"
+    },
+    {
+     "slug": "karelina-skota",
+     "kind": "people",
+     "name": "Karelina Skota"
+    },
+    {
+     "slug": "toma-tomislav-blazevic",
+     "kind": "people",
+     "name": "Toma Tomislav Blazevic"
+    },
+    {
+     "slug": "tereza-pecanic",
+     "kind": "people",
+     "name": "Tereza Pećanić"
+    }
+   ],
+   "captured": "29 November 2026",
+   "note": "notes/neighbour-towns-matching-2026-11-29.md",
+   "noteUrl": "https://github.com/daviddef/TheBlazevic/blob/main/notes/neighbour-towns-matching-2026-11-29.md"
+  },
+  {
+   "id": "selce-baptism-1815-08-mathias-papic",
+   "entry": "selce-baptism-1815-08-mathias-papic.jpg",
+   "page": "",
+   "title": "Selce, 3 August 1815 — Mathias Papich",
+   "film": "Selce births 1778–1861 (FamilySearch waypoint 9R2M-BZF, 294 images)",
+   "where": "image 71 of the waypoint's list (ark 3QS7-L99C-59D8-V): the entry",
+   "view": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L99C-59D8-V?cc=2040054",
+   "says": "Baptised 3 August 1815, «Mathias», son of Vincentius and Maria «Papich aliter Loncsarich»; the entry gives that surname to the couple and no maiden name for Maria. Read at full size.",
+   "slugs": [
+    "mathiam-papic-papa",
+    "vincentu-papic-papa",
+    "maria-loncarich"
+   ],
+   "people": [
+    {
+     "slug": "mathiam-papic-papa",
+     "kind": "people",
+     "name": "Mathiam Papić (Papa)"
+    },
+    {
+     "slug": "vincentu-papic-papa",
+     "kind": "people",
+     "name": "Vincentü Papić (Papa)"
+    },
+    {
+     "slug": "maria-loncarich",
+     "kind": "people",
+     "name": "Maria Loncarich"
+    }
+   ],
+   "captured": "29 November 2026",
+   "note": "notes/neighbour-towns-matching-2026-11-29.md",
+   "noteUrl": "https://github.com/daviddef/TheBlazevic/blob/main/notes/neighbour-towns-matching-2026-11-29.md"
+  },
+  {
+   "id": "selce-baptism-1816-07-stephanus-papic",
+   "entry": "selce-baptism-1816-07-stephanus-papic.jpg",
+   "page": "",
+   "title": "Selce, 16 July 1816 — Stephanus Papich",
+   "film": "Selce births 1778–1861 (FamilySearch waypoint 9R2M-BZF, 294 images)",
+   "where": "image 133 of the waypoint's list (ark 3QS7-L99C-59DH-1): the entry's row under its column headings",
+   "view": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L99C-59DH-1?cc=2040054",
+   "says": "Born 16 July 1816, house 69, «Stephanus», son of Joannes Papich, son of Stephanus, and Francisca née Tomich. Read at full size.",
+   "slugs": [
+    "stephanus-papic-papa",
+    "joanes-papich-papic-papa",
+    "francisca-tomich"
+   ],
+   "people": [
+    {
+     "slug": "stephanus-papic-papa",
+     "kind": "people",
+     "name": "Stephanus Papić (Papa)"
+    },
+    {
+     "slug": "joanes-papich-papic-papa",
+     "kind": "people",
+     "name": "Joanes Papich Papić (Papa)"
+    },
+    {
+     "slug": "francisca-tomich",
+     "kind": "people",
+     "name": "Francisca Tomich"
+    }
+   ],
+   "captured": "29 November 2026",
+   "note": "notes/neighbour-towns-matching-2026-11-29.md",
+   "noteUrl": "https://github.com/daviddef/TheBlazevic/blob/main/notes/neighbour-towns-matching-2026-11-29.md"
+  },
+  {
+   "id": "selce-baptism-1819-09-paulus-papic",
+   "entry": "selce-baptism-1819-09-paulus-papic.jpg",
+   "page": "",
+   "title": "Selce, 24 September 1819 — Paulus Papich",
+   "film": "Selce births 1778–1861 (FamilySearch waypoint 9R2M-BZF, 294 images)",
+   "where": "image 138 of the waypoint's list (ark 3QS7-899C-596G-D): the entry's row under its column headings",
+   "view": "https://www.familysearch.org/ark:/61903/3:1:3QS7-899C-596G-D?cc=2040054",
+   "says": "Born 24 September 1819, house 82, «Paulus», son of Paulus Papich, son of Joannes, and Catharina née Brozovich. Read at full size.",
+   "slugs": [
+    "paulus-papic-of-1819"
+   ],
+   "people": [
+    {
+     "slug": "paulus-papic-of-1819",
+     "kind": "found",
+     "name": "Paulus Papić of 1819"
+    }
+   ],
+   "captured": "29 November 2026",
+   "note": "notes/neighbour-towns-matching-2026-11-29.md",
+   "noteUrl": "https://github.com/daviddef/TheBlazevic/blob/main/notes/neighbour-towns-matching-2026-11-29.md"
+  },
+  {
+   "id": "selce-baptism-1819-11-francisca-papic",
+   "entry": "selce-baptism-1819-11-francisca-papic.jpg",
+   "page": "",
+   "title": "Selce, 15 November 1819 — Francisca Papich",
+   "film": "Selce births 1778–1861 (FamilySearch waypoint 9R2M-BZF, 294 images)",
+   "where": "image 139 of the waypoint's list (ark 3QS7-899C-5966-7): the entry's row under its column headings",
+   "view": "https://www.familysearch.org/ark:/61903/3:1:3QS7-899C-5966-7?cc=2040054",
+   "says": "Born 15 November 1819, house 69, «Francisca», daughter of Joannes Papich and Francisca née Tomich. Read at full size.",
+   "slugs": [
+    "joanes-papich-papic-papa",
+    "francisca-tomich",
+    "francisca-papic-of-1819"
+   ],
+   "people": [
+    {
+     "slug": "joanes-papich-papic-papa",
+     "kind": "people",
+     "name": "Joanes Papich Papić (Papa)"
+    },
+    {
+     "slug": "francisca-tomich",
+     "kind": "people",
+     "name": "Francisca Tomich"
+    },
+    {
+     "slug": "francisca-papic-of-1819",
+     "kind": "found",
+     "name": "Francisca Papić of 1819"
+    }
+   ],
+   "captured": "29 November 2026",
+   "note": "notes/neighbour-towns-matching-2026-11-29.md",
+   "noteUrl": "https://github.com/daviddef/TheBlazevic/blob/main/notes/neighbour-towns-matching-2026-11-29.md"
+  },
+  {
+   "id": "selce-baptism-1822-04-catharina-papic",
+   "entry": "selce-baptism-1822-04-catharina-papic.jpg",
+   "page": "",
+   "title": "Selce, 24 April 1822 — Catharina Papich",
+   "film": "Selce births 1778–1861 (FamilySearch waypoint 9R2M-BZF, 294 images)",
+   "where": "image 146 of the waypoint's list (ark 3QS7-899C-596Y-Q): the entry's row under its column headings",
+   "view": "https://www.familysearch.org/ark:/61903/3:1:3QS7-899C-596Y-Q?cc=2040054",
+   "says": "Born 24 April 1822, house 82, «Catharina», daughter of Paulus Papich and Catharina, daughter of Joannes and Helena Brozovich. Read at full size.",
+   "slugs": [
+    "catharina-papic-of-1822"
+   ],
+   "people": [
+    {
+     "slug": "catharina-papic-of-1822",
+     "kind": "found",
+     "name": "Catharina Papić of 1822"
+    }
+   ],
+   "captured": "29 November 2026",
+   "note": "notes/neighbour-towns-matching-2026-11-29.md",
+   "noteUrl": "https://github.com/daviddef/TheBlazevic/blob/main/notes/neighbour-towns-matching-2026-11-29.md"
+  },
+  {
+   "id": "selce-baptism-1822-09-angelus-papic",
+   "entry": "selce-baptism-1822-09-angelus-papic.jpg",
+   "page": "",
+   "title": "Selce, 1 September 1822 — Angelus Papich",
+   "film": "Selce births 1778–1861 (FamilySearch waypoint 9R2M-BZF, 294 images)",
+   "where": "image 147 of the waypoint's list (ark 3QS7-L99C-59DH-R): the entry's row under its column headings",
+   "view": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L99C-59DH-R?cc=2040054",
+   "says": "Born 1 September 1822, house 73, «Angelus», son of Josephus Papich, son of Georgius, and Catharina, daughter of Antonius and Catharina Karsul. Read at full size.",
+   "slugs": [
+    "josip-josephus-perla-papic-papa",
+    "catharina-karshuil",
+    "angelus-papic-of-1822"
+   ],
+   "people": [
+    {
+     "slug": "josip-josephus-perla-papic-papa",
+     "kind": "people",
+     "name": "Josip Josephus Perla Papić (Papa)"
+    },
+    {
+     "slug": "catharina-karshuil",
+     "kind": "people",
+     "name": "Catharina Karshuil"
+    },
+    {
+     "slug": "angelus-papic-of-1822",
+     "kind": "found",
+     "name": "Angelus Papić of 1822"
+    }
+   ],
+   "captured": "29 November 2026",
+   "note": "notes/neighbour-towns-matching-2026-11-29.md",
+   "noteUrl": "https://github.com/daviddef/TheBlazevic/blob/main/notes/neighbour-towns-matching-2026-11-29.md"
+  },
+  {
+   "id": "selce-baptism-1822-10-joannes-papic",
+   "entry": "selce-baptism-1822-10-joannes-papic.jpg",
+   "page": "",
+   "title": "Selce, 3 October 1822 — Joannes Papich",
+   "film": "Selce births 1778–1861 (FamilySearch waypoint 9R2M-BZF, 294 images)",
+   "where": "image 147 of the waypoint's list (ark 3QS7-L99C-59DH-R): the entry's row under its column headings",
+   "view": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L99C-59DH-R?cc=2040054",
+   "says": "Born 3 October 1822, house 69, «Joannes», son of Joannes Papich and Francisca, daughter of Georgius and Catharina Tomich. Read at full size.",
+   "slugs": [
+    "joanes-papich-papic-papa",
+    "francisca-tomich",
+    "joannes-papic-of-1822"
+   ],
+   "people": [
+    {
+     "slug": "joanes-papich-papic-papa",
+     "kind": "people",
+     "name": "Joanes Papich Papić (Papa)"
+    },
+    {
+     "slug": "francisca-tomich",
+     "kind": "people",
+     "name": "Francisca Tomich"
+    },
+    {
+     "slug": "joannes-papic-of-1822",
+     "kind": "found",
+     "name": "Joannes Papić of 1822"
+    }
+   ],
+   "captured": "29 November 2026",
+   "note": "notes/neighbour-towns-matching-2026-11-29.md",
+   "noteUrl": "https://github.com/daviddef/TheBlazevic/blob/main/notes/neighbour-towns-matching-2026-11-29.md"
+  },
+  {
+   "id": "selce-baptism-1825-07-georgius-papic",
+   "entry": "selce-baptism-1825-07-georgius-papic.jpg",
+   "page": "",
+   "title": "Selce, 17 July 1825 — Georgius Papich",
+   "film": "Selce births 1778–1861 (FamilySearch waypoint 9R2M-BZF, 294 images)",
+   "where": "image 155 of the waypoint's list (ark 3QS7-L99C-59D4-F): the entry's row under its column headings",
+   "view": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L99C-59D4-F?cc=2040054",
+   "says": "Born 17 July 1825, house 69, «Georgius», son of Joannes Papich and Francisca née Tomich. Read at full size.",
+   "slugs": [
+    "joanes-papich-papic-papa",
+    "francisca-tomich",
+    "georgius-papic-of-1825"
+   ],
+   "people": [
+    {
+     "slug": "joanes-papich-papic-papa",
+     "kind": "people",
+     "name": "Joanes Papich Papić (Papa)"
+    },
+    {
+     "slug": "francisca-tomich",
+     "kind": "people",
+     "name": "Francisca Tomich"
+    },
+    {
+     "slug": "georgius-papic-of-1825",
+     "kind": "found",
+     "name": "Georgius Papić of 1825"
+    }
+   ],
+   "captured": "29 November 2026",
+   "note": "notes/neighbour-towns-matching-2026-11-29.md",
+   "noteUrl": "https://github.com/daviddef/TheBlazevic/blob/main/notes/neighbour-towns-matching-2026-11-29.md"
+  },
+  {
+   "id": "selce-baptism-1825-08-clara-papic",
+   "entry": "selce-baptism-1825-08-clara-papic.jpg",
+   "page": "",
+   "title": "Selce, 8 August 1825 — Clara Papich",
+   "film": "Selce births 1778–1861 (FamilySearch waypoint 9R2M-BZF, 294 images)",
+   "where": "image 155 of the waypoint's list (ark 3QS7-L99C-59D4-F): the entry's row under its column headings",
+   "view": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L99C-59D4-F?cc=2040054",
+   "says": "Born 8 August 1825, house 73, «Clara», daughter of Josephus Papich «Perla», son of Georgius, and Catharina, daughter of Antonius and Matthaea Karsul. Read at full size.",
+   "slugs": [
+    "josip-josephus-perla-papic-papa",
+    "catharina-karshuil",
+    "clara-papic-of-1825"
+   ],
+   "people": [
+    {
+     "slug": "josip-josephus-perla-papic-papa",
+     "kind": "people",
+     "name": "Josip Josephus Perla Papić (Papa)"
+    },
+    {
+     "slug": "catharina-karshuil",
+     "kind": "people",
+     "name": "Catharina Karshuil"
+    },
+    {
+     "slug": "clara-papic-of-1825",
+     "kind": "found",
+     "name": "Clara Papić of 1825"
+    }
+   ],
+   "captured": "29 November 2026",
+   "note": "notes/neighbour-towns-matching-2026-11-29.md",
+   "noteUrl": "https://github.com/daviddef/TheBlazevic/blob/main/notes/neighbour-towns-matching-2026-11-29.md"
+  },
+  {
+   "id": "selce-baptism-1834-09-maria-papic",
+   "entry": "selce-baptism-1834-09-maria-papic.jpg",
+   "page": "",
+   "title": "Selce, 7 September 1834 — Maria Papich",
+   "film": "Selce births 1778–1861 (FamilySearch waypoint 9R2M-BZF, 294 images)",
+   "where": "image 177 of the waypoint's list (ark 3QSQ-G99C-596Q-F): the entry's row under its column headings",
+   "view": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G99C-596Q-F?cc=2040054",
+   "says": "Born 7 September 1834, house 130, «Maria», daughter of Georgius and Catharina «Papich aliter Loncsarich». Read at full size.",
+   "slugs": [
+    "maria-papic-of-1834"
+   ],
+   "people": [
+    {
+     "slug": "maria-papic-of-1834",
+     "kind": "found",
+     "name": "Maria Papić of 1834"
+    }
+   ],
+   "captured": "29 November 2026",
+   "note": "notes/neighbour-towns-matching-2026-11-29.md",
+   "noteUrl": "https://github.com/daviddef/TheBlazevic/blob/main/notes/neighbour-towns-matching-2026-11-29.md"
+  },
+  {
+   "id": "selce-baptism-1834-12-nicolaus-papic",
+   "entry": "selce-baptism-1834-12-nicolaus-papic.jpg",
+   "page": "",
+   "title": "Selce, 6 December 1834 — Nicolaus Papich",
+   "film": "Selce births 1778–1861 (FamilySearch waypoint 9R2M-BZF, 294 images)",
+   "where": "image 178 of the waypoint's list (ark 3QS7-L99C-59D3-8): the entry's row under its column headings",
+   "view": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L99C-59D3-8?cc=2040054",
+   "says": "Born 6 December 1834, house 73, «Nicolaus», son of Josephus and Catharina Papich. Read at full size.",
+   "slugs": [
+    "josip-josephus-perla-papic-papa",
+    "catharina-karshuil",
+    "nicolaus-papic-of-1834"
+   ],
+   "people": [
+    {
+     "slug": "josip-josephus-perla-papic-papa",
+     "kind": "people",
+     "name": "Josip Josephus Perla Papić (Papa)"
+    },
+    {
+     "slug": "catharina-karshuil",
+     "kind": "people",
+     "name": "Catharina Karshuil"
+    },
+    {
+     "slug": "nicolaus-papic-of-1834",
+     "kind": "found",
+     "name": "Nicolaus Papić of 1834"
+    }
+   ],
+   "captured": "29 November 2026",
+   "note": "notes/neighbour-towns-matching-2026-11-29.md",
+   "noteUrl": "https://github.com/daviddef/TheBlazevic/blob/main/notes/neighbour-towns-matching-2026-11-29.md"
+  },
+  {
+   "id": "selce-baptism-1836-12-catharina-papic",
+   "entry": "selce-baptism-1836-12-catharina-papic.jpg",
+   "page": "",
+   "title": "Selce, 9 December 1836 — Catharina Papich",
+   "film": "Selce births 1778–1861 (FamilySearch waypoint 9R2M-BZF, 294 images)",
+   "where": "image 183 of the waypoint's list (ark 3QS7-L99C-59D7-P): the entry's row under its column headings",
+   "view": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L99C-59D7-P?cc=2040054",
+   "says": "Born 9 December 1836, house 130, «Catharina», daughter of Georgius Papich, son of the late Joannes, and Catharina, daughter of Petrus Brozovich. Read at full size.",
+   "slugs": [
+    "georgium-papic-papa-2",
+    "catherine-brozovich",
+    "catharina-papic-of-1836"
+   ],
+   "people": [
+    {
+     "slug": "georgium-papic-papa-2",
+     "kind": "people",
+     "name": "Georgium Papić (Papa)"
+    },
+    {
+     "slug": "catherine-brozovich",
+     "kind": "people",
+     "name": "Catherine Brozovich"
+    },
+    {
+     "slug": "catharina-papic-of-1836",
+     "kind": "found",
+     "name": "Catharina Papić of 1836"
+    }
+   ],
+   "captured": "29 November 2026",
+   "note": "notes/neighbour-towns-matching-2026-11-29.md",
+   "noteUrl": "https://github.com/daviddef/TheBlazevic/blob/main/notes/neighbour-towns-matching-2026-11-29.md"
+  },
+  {
+   "id": "selce-baptism-1837-05-anna-ruxich",
+   "entry": "selce-baptism-1837-05-anna-ruxich.jpg",
+   "page": "",
+   "title": "Selce, 21 May 1837 — Anna Ruxich",
+   "film": "Selce births 1778–1861 (FamilySearch waypoint 9R2M-BZF, 294 images)",
+   "where": "image 184 of the waypoint's list (ark 3QS7-L99C-59D3-2): the entry's row under its column headings",
+   "view": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L99C-59D3-2?cc=2040054",
+   "says": "21 May 1837, house 78, «Annam», legitimate daughter of Vincentius Ruxich, called Loncsarich, son of Nicolaus, and Maria Papich, daughter of Joannes. Read at full size.",
+   "slugs": [
+    "annam-parich",
+    "vincentu-parich",
+    "mari-papich-papic-papa"
+   ],
+   "people": [
+    {
+     "slug": "annam-parich",
+     "kind": "people",
+     "name": "Annam Parich"
+    },
+    {
+     "slug": "vincentu-parich",
+     "kind": "people",
+     "name": "Vincentü Parich"
+    },
+    {
+     "slug": "mari-papich-papic-papa",
+     "kind": "people",
+     "name": "Mariæ Papich Papić (Papa)"
+    }
+   ],
+   "captured": "29 November 2026",
+   "note": "notes/neighbour-towns-matching-2026-11-29.md",
+   "noteUrl": "https://github.com/daviddef/TheBlazevic/blob/main/notes/neighbour-towns-matching-2026-11-29.md"
+  },
+  {
+   "id": "selce-baptism-1837-08-maria-papic",
+   "entry": "selce-baptism-1837-08-maria-papic.jpg",
+   "page": "",
+   "title": "Selce, 17 August 1837 — Maria Papich",
+   "film": "Selce births 1778–1861 (FamilySearch waypoint 9R2M-BZF, 294 images)",
+   "where": "image 184 of the waypoint's list (ark 3QS7-L99C-59D3-2): the entry's row under its column headings",
+   "view": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L99C-59D3-2?cc=2040054",
+   "says": "Baptised 17 August 1837, «Maria», daughter of Joannes Papich, called Loncsarich, son of Joannes and Anna, and Margarita, daughter of Joannes and Margarita Brozovich. Read at full size.",
+   "slugs": [
+    "joannes-papic-papa-3",
+    "margarita-brozovich",
+    "maria-papic-of-1837"
+   ],
+   "people": [
+    {
+     "slug": "joannes-papic-papa-3",
+     "kind": "people",
+     "name": "Joannes Papić (Papa)"
+    },
+    {
+     "slug": "margarita-brozovich",
+     "kind": "people",
+     "name": "Margarita Brozovich"
+    },
+    {
+     "slug": "maria-papic-of-1837",
+     "kind": "found",
+     "name": "Maria Papić of 1837"
+    }
+   ],
+   "captured": "29 November 2026",
+   "note": "notes/neighbour-towns-matching-2026-11-29.md",
+   "noteUrl": "https://github.com/daviddef/TheBlazevic/blob/main/notes/neighbour-towns-matching-2026-11-29.md"
+  },
+  {
+   "id": "selce-baptism-1838-08-petrus-papic",
+   "entry": "selce-baptism-1838-08-petrus-papic.jpg",
+   "page": "",
+   "title": "Selce, 16 August 1838 — Petrus Rocus Papich Loncsarich",
+   "film": "Selce births 1778–1861 (FamilySearch waypoint 9R2M-BZF, 294 images)",
+   "where": "image 187 of the waypoint's list (ark 3QS7-L99C-59DQ-N): the entry's row under its column headings",
+   "view": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L99C-59DQ-N?cc=2040054",
+   "says": "Born 16 August 1838, house 71, «Petrus Rocus», son of Antonius Papich Loncsarich, son of Joannes and Anna, and Ursula Ruxich, daughter of Cosmas and the late Catharina. Read at full size.",
+   "slugs": [
+    "petrum-papich-loncsarich",
+    "antonu-papich-loncsarich"
+   ],
+   "people": [
+    {
+     "slug": "petrum-papich-loncsarich",
+     "kind": "people",
+     "name": "Petrum Papich Loncsarich"
+    },
+    {
+     "slug": "antonu-papich-loncsarich",
+     "kind": "people",
+     "name": "Antonü Papich Loncsarich"
+    }
+   ],
+   "captured": "29 November 2026",
+   "note": "notes/neighbour-towns-matching-2026-11-29.md",
+   "noteUrl": "https://github.com/daviddef/TheBlazevic/blob/main/notes/neighbour-towns-matching-2026-11-29.md"
+  },
+  {
+   "id": "selce-baptism-1838-09-franciscus-papic",
+   "entry": "selce-baptism-1838-09-franciscus-papic.jpg",
+   "page": "",
+   "title": "Selce, 23 September 1838 — Franciscus Papich",
+   "film": "Selce births 1778–1861 (FamilySearch waypoint 9R2M-BZF, 294 images)",
+   "where": "image 187 of the waypoint's list (ark 3QS7-L99C-59DQ-N): the entry's row under its column headings",
+   "view": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L99C-59DQ-N?cc=2040054",
+   "says": "Born 23 September 1838, house 82, «Franciscus», son of Joannes, son of Paulus and Catharina, and Lucia, daughter of the late Marcus Ruxich. Read at full size.",
+   "slugs": [
+    "franciscum-papic-papa",
+    "joannis-papic-papa-2"
+   ],
+   "people": [
+    {
+     "slug": "franciscum-papic-papa",
+     "kind": "people",
+     "name": "Franciscum Papić (Papa)"
+    },
+    {
+     "slug": "joannis-papic-papa-2",
+     "kind": "people",
+     "name": "Joannis Papić (Papa)"
+    }
+   ],
+   "captured": "29 November 2026",
+   "note": "notes/neighbour-towns-matching-2026-11-29.md",
+   "noteUrl": "https://github.com/daviddef/TheBlazevic/blob/main/notes/neighbour-towns-matching-2026-11-29.md"
+  },
+  {
+   "id": "selce-baptism-1838-11-andreas-papic",
+   "entry": "selce-baptism-1838-11-andreas-papic.jpg",
+   "page": "",
+   "title": "Selce, 26 November 1838 — Andreas Papich",
+   "film": "Selce births 1778–1861 (FamilySearch waypoint 9R2M-BZF, 294 images)",
+   "where": "image 188 of the waypoint's list (ark 3QS7-899C-596X-Q): the entry's row under its column headings",
+   "view": "https://www.familysearch.org/ark:/61903/3:1:3QS7-899C-596X-Q?cc=2040054",
+   "says": "Born 26 November 1838, house 130, «Andreas», son of Georgius, son of the late Joannes, and Catharina, daughter of Petrus and Margarita Brozovich. Read at full size.",
+   "slugs": [
+    "georgium-papic-papa-2",
+    "catherine-brozovich",
+    "andreas-papic-of-1838"
+   ],
+   "people": [
+    {
+     "slug": "georgium-papic-papa-2",
+     "kind": "people",
+     "name": "Georgium Papić (Papa)"
+    },
+    {
+     "slug": "catherine-brozovich",
+     "kind": "people",
+     "name": "Catherine Brozovich"
+    },
+    {
+     "slug": "andreas-papic-of-1838",
+     "kind": "found",
+     "name": "Andreas Papić of 1838"
+    }
+   ],
+   "captured": "29 November 2026",
+   "note": "notes/neighbour-towns-matching-2026-11-29.md",
+   "noteUrl": "https://github.com/daviddef/TheBlazevic/blob/main/notes/neighbour-towns-matching-2026-11-29.md"
+  },
+  {
+   "id": "selce-baptism-1838-12-maria-papic",
+   "entry": "selce-baptism-1838-12-maria-papic.jpg",
+   "page": "",
+   "title": "Selce, 24 December 1838 — Maria Papich",
+   "film": "Selce births 1778–1861 (FamilySearch waypoint 9R2M-BZF, 294 images)",
+   "where": "image 189 of the waypoint's list (ark 3QS7-899C-5962-4): the entry's row under its column headings",
+   "view": "https://www.familysearch.org/ark:/61903/3:1:3QS7-899C-5962-4?cc=2040054",
+   "says": "Born 24 December 1838, «Maria», daughter of Mathias Papich, son of the late Vincentius and Maria, and Maria, daughter of the late Carolus and Helena Jellicsich. Read at full size.",
+   "slugs": [
+    "mariam-papic-papa",
+    "mathi-papic-papa",
+    "mari"
+   ],
+   "people": [
+    {
+     "slug": "mariam-papic-papa",
+     "kind": "people",
+     "name": "Mariam Papić (Papa)"
+    },
+    {
+     "slug": "mathi-papic-papa",
+     "kind": "people",
+     "name": "Mathiæ Papić (Papa)"
+    },
+    {
+     "slug": "mari",
+     "kind": "people",
+     "name": "Mariæ"
+    }
+   ],
+   "captured": "29 November 2026",
+   "note": "notes/neighbour-towns-matching-2026-11-29.md",
+   "noteUrl": "https://github.com/daviddef/TheBlazevic/blob/main/notes/neighbour-towns-matching-2026-11-29.md"
+  },
+  {
+   "id": "selce-baptism-1839-07-jacobus-papic",
+   "entry": "selce-baptism-1839-07-jacobus-papic.jpg",
+   "page": "",
+   "title": "Selce, 20 July 1839 — Jacobus Papich",
+   "film": "Selce births 1778–1861 (FamilySearch waypoint 9R2M-BZF, 294 images)",
+   "where": "image 190 of the waypoint's list (ark 3QSQ-G99C-5963-Z): the entry's row under its column headings",
+   "view": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G99C-5963-Z?cc=2040054",
+   "says": "Born 20 July 1839, «Jacobus», son of Ignatius, son of Joannes, and Margarita, daughter of Georgius and Helena Gersko. Read at full size.",
+   "slugs": [
+    "jacobum-papic-papa",
+    "ignatu-papic-papa",
+    "margarit"
+   ],
+   "people": [
+    {
+     "slug": "jacobum-papic-papa",
+     "kind": "people",
+     "name": "Jacobum Papić (Papa)"
+    },
+    {
+     "slug": "ignatu-papic-papa",
+     "kind": "people",
+     "name": "Ignatü Papić (Papa)"
+    },
+    {
+     "slug": "margarit",
+     "kind": "people",
+     "name": "Margaritæ"
+    }
+   ],
+   "captured": "29 November 2026",
+   "note": "notes/neighbour-towns-matching-2026-11-29.md",
+   "noteUrl": "https://github.com/daviddef/TheBlazevic/blob/main/notes/neighbour-towns-matching-2026-11-29.md"
+  },
+  {
+   "id": "selce-baptism-1839-10-maria-papic",
+   "entry": "selce-baptism-1839-10-maria-papic.jpg",
+   "page": "",
+   "title": "Selce, 17 October 1839 — Maria Papich, Joannes's daughter",
+   "film": "Selce births 1778–1861 (FamilySearch waypoint 9R2M-BZF, 294 images)",
+   "where": "image 191 of the waypoint's list (ark 3QS7-899C-596W-Z): the entry's row under its column headings",
+   "view": "https://www.familysearch.org/ark:/61903/3:1:3QS7-899C-596W-Z?cc=2040054",
+   "says": "Born 17 October 1839, house 71, «Maria», daughter of Joannes, son of Joannes and Anna, and Margarita Brozovich. Read at full size.",
+   "slugs": [
+    "mariam-papic-papa-2",
+    "joannis-papic-papa-3"
+   ],
+   "people": [
+    {
+     "slug": "mariam-papic-papa-2",
+     "kind": "people",
+     "name": "Mariam Papić (Papa)"
+    },
+    {
+     "slug": "joannis-papic-papa-3",
+     "kind": "people",
+     "name": "Joannis Papić (Papa)"
+    }
+   ],
+   "captured": "29 November 2026",
+   "note": "notes/neighbour-towns-matching-2026-11-29.md",
+   "noteUrl": "https://github.com/daviddef/TheBlazevic/blob/main/notes/neighbour-towns-matching-2026-11-29.md"
+  },
+  {
+   "id": "selce-baptism-1840-09-joannes-papic",
+   "entry": "selce-baptism-1840-09-joannes-papic.jpg",
+   "page": "",
+   "title": "Selce, 30 September 1840 — Joannes Papich",
+   "film": "Selce births 1778–1861 (FamilySearch waypoint 9R2M-BZF, 294 images)",
+   "where": "image 194 of the waypoint's list (ark 3QSQ-G99C-5964-8): the entry's row under its column headings",
+   "view": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G99C-5964-8?cc=2040054",
+   "says": "Born 30 September 1840, house 71, «Joannes», son of Antonius and Ursula Ruxich. Read at full size.",
+   "slugs": [
+    "joannem-papic-papa",
+    "antonu-papic-papa",
+    "ursul-ruxich"
+   ],
+   "people": [
+    {
+     "slug": "joannem-papic-papa",
+     "kind": "people",
+     "name": "Joannem Papić (Papa)"
+    },
+    {
+     "slug": "antonu-papic-papa",
+     "kind": "people",
+     "name": "Antonü \"Antonium\" Papić (Papa)"
+    },
+    {
+     "slug": "ursul-ruxich",
+     "kind": "people",
+     "name": "Ursulæ Ruxich"
+    }
+   ],
+   "captured": "29 November 2026",
+   "note": "notes/neighbour-towns-matching-2026-11-29.md",
+   "noteUrl": "https://github.com/daviddef/TheBlazevic/blob/main/notes/neighbour-towns-matching-2026-11-29.md"
+  },
+  {
+   "id": "selce-baptism-1841-10-magdalena-loncsarich",
+   "entry": "selce-baptism-1841-10-magdalena-loncsarich.jpg",
+   "page": "",
+   "title": "Selce, 26 October 1841 — Magdalena Loncsarich",
+   "film": "Selce births 1778–1861 (FamilySearch waypoint 9R2M-BZF, 294 images)",
+   "where": "image 198 of the waypoint's list (ark 3QSQ-G99C-596S-H): the entry's row under its column headings",
+   "view": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G99C-596S-H?cc=2040054",
+   "says": "Baptised 26 October 1841, «Magdalena», daughter of Mathias Loncsarich, son of Georgius and the late Magdalena, and Francisca Papich, daughter of the late Joannes and Francisca. Read at full size.",
+   "slugs": [
+    "magdalenam-loncsarich",
+    "mathie-loncsarich",
+    "francisc-papic-papa"
+   ],
+   "people": [
+    {
+     "slug": "magdalenam-loncsarich",
+     "kind": "people",
+     "name": "Magdalenam Loncsarich"
+    },
+    {
+     "slug": "mathie-loncsarich",
+     "kind": "people",
+     "name": "Mathie Loncsarich"
+    },
+    {
+     "slug": "francisc-papic-papa",
+     "kind": "people",
+     "name": "Franciscæ Papić (Papa)"
+    }
+   ],
+   "captured": "29 November 2026",
+   "note": "notes/neighbour-towns-matching-2026-11-29.md",
+   "noteUrl": "https://github.com/daviddef/TheBlazevic/blob/main/notes/neighbour-towns-matching-2026-11-29.md"
+  },
+  {
+   "id": "selce-baptism-1842-11-catharina-papic",
+   "entry": "selce-baptism-1842-11-catharina-papic.jpg",
+   "page": "",
+   "title": "Selce, 18 November 1842 — Catharina Papich",
+   "film": "Selce births 1778–1861 (FamilySearch waypoint 9R2M-BZF, 294 images)",
+   "where": "image 202 of the waypoint's list (ark 3QSQ-G99C-5967-6): the entry's row under its column headings",
+   "view": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G99C-5967-6?cc=2040054",
+   "says": "Born 18 November 1842, house 71, «Catharina», daughter of Antonius and Ursula Ruxich. Read at full size.",
+   "slugs": [
+    "antonu-papic-papa",
+    "ursul-ruxich",
+    "catharina-papic-of-1842"
+   ],
+   "people": [
+    {
+     "slug": "antonu-papic-papa",
+     "kind": "people",
+     "name": "Antonü \"Antonium\" Papić (Papa)"
+    },
+    {
+     "slug": "ursul-ruxich",
+     "kind": "people",
+     "name": "Ursulæ Ruxich"
+    },
+    {
+     "slug": "catharina-papic-of-1842",
+     "kind": "found",
+     "name": "Catharina Papić of 1842"
+    }
+   ],
+   "captured": "29 November 2026",
+   "note": "notes/neighbour-towns-matching-2026-11-29.md",
+   "noteUrl": "https://github.com/daviddef/TheBlazevic/blob/main/notes/neighbour-towns-matching-2026-11-29.md"
+  },
+  {
+   "id": "selce-baptism-1842-12-helena-papic",
+   "entry": "selce-baptism-1842-12-helena-papic.jpg",
+   "page": "",
+   "title": "Selce, 21 December 1842 — Helena Papich",
+   "film": "Selce births 1778–1861 (FamilySearch waypoint 9R2M-BZF, 294 images)",
+   "where": "image 202 of the waypoint's list (ark 3QSQ-G99C-5967-6): the entry's row under its column headings",
+   "view": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G99C-5967-6?cc=2040054",
+   "says": "Born 21 December 1842, «Helena», daughter of Mathias Papich and Maria Jellicsich. Read at full size.",
+   "slugs": [
+    "helenam-papic-papa",
+    "mathi-papic-papa",
+    "mari"
+   ],
+   "people": [
+    {
+     "slug": "helenam-papic-papa",
+     "kind": "people",
+     "name": "Helenam Papić (Papa)"
+    },
+    {
+     "slug": "mathi-papic-papa",
+     "kind": "people",
+     "name": "Mathiæ Papić (Papa)"
+    },
+    {
+     "slug": "mari",
+     "kind": "people",
+     "name": "Mariæ"
+    }
+   ],
+   "captured": "29 November 2026",
+   "note": "notes/neighbour-towns-matching-2026-11-29.md",
+   "noteUrl": "https://github.com/daviddef/TheBlazevic/blob/main/notes/neighbour-towns-matching-2026-11-29.md"
+  },
+  {
+   "id": "selce-baptism-1844-08-georgius-papic",
+   "entry": "selce-baptism-1844-08-georgius-papic.jpg",
+   "page": "",
+   "title": "Selce, 30 August 1844 — Georgius Papich, born 1844",
+   "film": "Selce births 1778–1861 (FamilySearch waypoint 9R2M-BZF, 294 images)",
+   "where": "image 207 of the waypoint's list (ark 3QSQ-G99C-5967-J): the entry's row under its column headings",
+   "view": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G99C-5967-J?cc=2040054",
+   "says": "Born 30 August 1844, house 130, «Georgius», son of Georgius, son of the late Joannes and Catharina, and Catharina, daughter of Petrus and the late Margarita. Read at full size.",
+   "slugs": [
+    "georgium-papic-papa",
+    "georgium-papic-papa-2",
+    "catherine-brozovich",
+    "georgu-papic-papa",
+    "catharin-2"
+   ],
+   "people": [
+    {
+     "slug": "georgium-papic-papa",
+     "kind": "people",
+     "name": "Georgium Papić (Papa)"
+    },
+    {
+     "slug": "georgium-papic-papa-2",
+     "kind": "people",
+     "name": "Georgium Papić (Papa)"
+    },
+    {
+     "slug": "catherine-brozovich",
+     "kind": "people",
+     "name": "Catherine Brozovich"
+    },
+    {
+     "slug": "georgu-papic-papa",
+     "kind": "people",
+     "name": "Georgü Papić (Papa)"
+    },
+    {
+     "slug": "catharin-2",
+     "kind": "people",
+     "name": "Catharinæ"
+    }
+   ],
+   "captured": "29 November 2026",
+   "note": "notes/neighbour-towns-matching-2026-11-29.md",
+   "noteUrl": "https://github.com/daviddef/TheBlazevic/blob/main/notes/neighbour-towns-matching-2026-11-29.md"
+  },
+  {
+   "id": "selce-baptism-1845-03-antonius-papic",
+   "entry": "selce-baptism-1845-03-antonius-papic.jpg",
+   "page": "",
+   "title": "Selce, 6 March 1845 — Antonius Papich",
+   "film": "Selce births 1778–1861 (FamilySearch waypoint 9R2M-BZF, 294 images)",
+   "where": "image 210 of the waypoint's list (ark 3QSQ-G99C-59DB-M): the entry's row under its column headings",
+   "view": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G99C-59DB-M?cc=2040054",
+   "says": "Born 6 March 1845, «Antonius», son of Antonius and Ursula, daughter of Cosmas Ruxich. Read at full size.",
+   "slugs": [
+    "antonu-papic-papa",
+    "ursul-ruxich",
+    "antonius-papic-of-1845"
+   ],
+   "people": [
+    {
+     "slug": "antonu-papic-papa",
+     "kind": "people",
+     "name": "Antonü \"Antonium\" Papić (Papa)"
+    },
+    {
+     "slug": "ursul-ruxich",
+     "kind": "people",
+     "name": "Ursulæ Ruxich"
+    },
+    {
+     "slug": "antonius-papic-of-1845",
+     "kind": "found",
+     "name": "Antonius Papić of 1845"
+    }
+   ],
+   "captured": "29 November 2026",
+   "note": "notes/neighbour-towns-matching-2026-11-29.md",
+   "noteUrl": "https://github.com/daviddef/TheBlazevic/blob/main/notes/neighbour-towns-matching-2026-11-29.md"
+  },
+  {
+   "id": "selce-baptism-1847-03-mathia-maria-papic",
+   "entry": "selce-baptism-1847-03-mathia-maria-papic.jpg",
+   "page": "",
+   "title": "Selce, 9 March 1847 — Mathia Maria Papich",
+   "film": "Selce births 1778–1861 (FamilySearch waypoint 9R2M-BZF, 294 images)",
+   "where": "image 218 of the waypoint's list (ark 3QS7-L99C-59DS-Z): the entry's row under its column headings",
+   "view": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L99C-59DS-Z?cc=2040054",
+   "says": "Born 25 February, baptised 9 March 1847, «Mathia-Maria», daughter of Joannes Papich, son of Joannes, a watchman, and Helena née Carich. Read at full size.",
+   "slugs": [
+    "mathia-maria-papic-papa",
+    "joannes-papic-papa",
+    "helena-carich"
+   ],
+   "people": [
+    {
+     "slug": "mathia-maria-papic-papa",
+     "kind": "people",
+     "name": "Mathia Maria Papić (Papa)"
+    },
+    {
+     "slug": "joannes-papic-papa",
+     "kind": "people",
+     "name": "Joannes Papić (Papa)"
+    },
+    {
+     "slug": "helena-carich",
+     "kind": "people",
+     "name": "Helena Carich"
+    }
+   ],
+   "captured": "29 November 2026",
+   "note": "notes/neighbour-towns-matching-2026-11-29.md",
+   "noteUrl": "https://github.com/daviddef/TheBlazevic/blob/main/notes/neighbour-towns-matching-2026-11-29.md"
+  },
+  {
+   "id": "selce-baptism-1851-09-franica-loncaric",
+   "entry": "selce-baptism-1851-09-franica-loncaric.jpg",
+   "page": "",
+   "title": "Selce, 30 September 1851 — Franica Lončarić",
+   "film": "Selce births 1778–1861 (FamilySearch waypoint 9R2M-BZF, 294 images)",
+   "where": "image 223 of the waypoint's list (ark 3QS7-L99C-59DS-D): the entry's row under its column headings",
+   "view": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L99C-59DS-D?cc=2040054",
+   "says": "Born 26, baptised 30 September 1851, Sadi 14, «Franica», daughter of Mate Lončarić «Beli», a sailor, and Franica née Papić. Read at full size.",
+   "slugs": [
+    "franica-loncaric",
+    "mate-loncaric",
+    "franica-papic-papa"
+   ],
+   "people": [
+    {
+     "slug": "franica-loncaric",
+     "kind": "people",
+     "name": "Franica Loncaric"
+    },
+    {
+     "slug": "mate-loncaric",
+     "kind": "people",
+     "name": "Mate Loncaric"
+    },
+    {
+     "slug": "franica-papic-papa",
+     "kind": "people",
+     "name": "Franica Papić (Papa)"
+    }
+   ],
+   "captured": "29 November 2026",
+   "note": "notes/neighbour-towns-matching-2026-11-29.md",
+   "noteUrl": "https://github.com/daviddef/TheBlazevic/blob/main/notes/neighbour-towns-matching-2026-11-29.md"
+  },
+  {
+   "id": "selce-baptism-1851-10-ursa-jellicic",
+   "entry": "selce-baptism-1851-10-ursa-jellicic.jpg",
+   "page": "",
+   "title": "Selce, 25 October 1851 — Ursa Jelličić",
+   "film": "Selce births 1778–1861 (FamilySearch waypoint 9R2M-BZF, 294 images)",
+   "where": "image 223 of the waypoint's list (ark 3QS7-L99C-59DS-D): the entry's row under its column headings",
+   "view": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L99C-59DS-D?cc=2040054",
+   "says": "Born 24, baptised 25 October 1851, Sadi 29, «Ursa», daughter of Jerolim Jelličić and Tereza née Papić. Read at full size.",
+   "slugs": [
+    "ursa-jellicic",
+    "jerolim-jellicic",
+    "tereza-papic-papa"
+   ],
+   "people": [
+    {
+     "slug": "ursa-jellicic",
+     "kind": "people",
+     "name": "Ursa Jellicic"
+    },
+    {
+     "slug": "jerolim-jellicic",
+     "kind": "people",
+     "name": "Jerolim Jellicic"
+    },
+    {
+     "slug": "tereza-papic-papa",
+     "kind": "people",
+     "name": "Tereza Papić (Papa)"
+    }
+   ],
+   "captured": "29 November 2026",
+   "note": "notes/neighbour-towns-matching-2026-11-29.md",
+   "noteUrl": "https://github.com/daviddef/TheBlazevic/blob/main/notes/neighbour-towns-matching-2026-11-29.md"
+  },
+  {
+   "id": "selce-baptism-1853-11-andre-papic",
+   "entry": "selce-baptism-1853-11-andre-papic.jpg",
+   "page": "",
+   "title": "Selce, 21 November 1853 — Andre Papić",
+   "film": "Selce births 1778–1861 (FamilySearch waypoint 9R2M-BZF, 294 images)",
+   "where": "image 225 of the waypoint's list (ark 3QSQ-G99C-59DB-V): the entry's row under its column headings",
+   "view": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G99C-59DB-V?cc=2040054",
+   "says": "Born 21 November 1853, Metlija 52, «Andre», son of Ivan Papić, a trader, and Mare née Brozović; godparents Frane Papić and Luce Brozović. Read at full size.",
+   "slugs": [
+    "andre-papic-papa",
+    "ivan-papic-papa-2",
+    "mare-brozovic"
+   ],
+   "people": [
+    {
+     "slug": "andre-papic-papa",
+     "kind": "people",
+     "name": "Andre Papić (Papa)"
+    },
+    {
+     "slug": "ivan-papic-papa-2",
+     "kind": "people",
+     "name": "Ivan Papić (Papa)"
+    },
+    {
+     "slug": "mare-brozovic",
+     "kind": "people",
+     "name": "Mare Brozovic"
+    }
+   ],
+   "captured": "29 November 2026",
+   "note": "notes/neighbour-towns-matching-2026-11-29.md",
+   "noteUrl": "https://github.com/daviddef/TheBlazevic/blob/main/notes/neighbour-towns-matching-2026-11-29.md"
+  },
+  {
+   "id": "selce-baptism-1856-06-vekoslava-loncaric",
+   "entry": "selce-baptism-1856-06-vekoslava-loncaric.jpg",
+   "page": "",
+   "title": "Selce, 21 June 1856 — Vekoslava Lončarić",
+   "film": "Selce births 1778–1861 (FamilySearch waypoint 9R2M-BZF, 294 images)",
+   "where": "image 227 of the waypoint's list (ark 3QS7-L99C-598T-T): the entry's row under its column headings",
+   "view": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L99C-598T-T?cc=2040054",
+   "says": "Born 20, baptised 21 June 1856, Metlina 14, «Vekoslava», daughter of Mate Lončarić, a sailor, and Franica née Papić. Read at full size.",
+   "slugs": [
+    "mate-loncaric",
+    "franica-papic-papa",
+    "vekoslava-loncaric-of-1856"
+   ],
+   "people": [
+    {
+     "slug": "mate-loncaric",
+     "kind": "people",
+     "name": "Mate Loncaric"
+    },
+    {
+     "slug": "franica-papic-papa",
+     "kind": "people",
+     "name": "Franica Papić (Papa)"
+    },
+    {
+     "slug": "vekoslava-loncaric-of-1856",
+     "kind": "found",
+     "name": "Vekoslava Lončarić of 1856"
+    }
+   ],
+   "captured": "29 November 2026",
+   "note": "notes/neighbour-towns-matching-2026-11-29.md",
+   "noteUrl": "https://github.com/daviddef/TheBlazevic/blob/main/notes/neighbour-towns-matching-2026-11-29.md"
+  },
+  {
+   "id": "novi-baptism-1840-11-mathias-adamich",
+   "entry": "novi-baptism-1840-11-mathias-adamich.jpg",
+   "page": "",
+   "title": "Novi Vinodolski, 3 November 1840 — Mathias Adamich",
+   "film": "Novi Vinodolski births 1804–1852 and other registers (FamilySearch waypoint 9R2M-82L, 573 images)",
+   "where": "image 260 of the waypoint's list (ark 3QSQ-G99C-5SW1): the entry's row under its column headings",
+   "view": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G99C-5SW1?cc=2040054",
+   "says": "Born and baptised 3 November 1840, «Mathias», son of Wolfgangus Adamich, a soldier, and Magdalena née Žubrinić. Read at full size.",
+   "slugs": [
+    "wolfgangus-volfgangus-adamic-adamich",
+    "magdalena-zubrinic-4",
+    "mathias-adamic-of-1840"
+   ],
+   "people": [
+    {
+     "slug": "wolfgangus-volfgangus-adamic-adamich",
+     "kind": "people",
+     "name": "Wolfgangus Volfgangus Adamic Adamich"
+    },
+    {
+     "slug": "magdalena-zubrinic-4",
+     "kind": "people",
+     "name": "Magdalena Žubrinić"
+    },
+    {
+     "slug": "mathias-adamic-of-1840",
+     "kind": "found",
+     "name": "Mathias Adamić of 1840"
+    }
+   ],
+   "captured": "29 November 2026",
+   "note": "notes/neighbour-towns-matching-2026-11-29.md",
+   "noteUrl": "https://github.com/daviddef/TheBlazevic/blob/main/notes/neighbour-towns-matching-2026-11-29.md"
+  },
+  {
+   "id": "novi-baptism-1842-10-julius-kovacina",
+   "entry": "novi-baptism-1842-10-julius-kovacina.jpg",
+   "page": "",
+   "title": "Novi Vinodolski, 31 October 1842 — Julius Kovačina",
+   "film": "Novi Vinodolski births 1804–1852 and other registers (FamilySearch waypoint 9R2M-82L, 573 images)",
+   "where": "image 270 of the waypoint's list (ark 3QS7-899C-5SS6): the entry's row under its column headings",
+   "view": "https://www.familysearch.org/ark:/61903/3:1:3QS7-899C-5SS6?cc=2040054",
+   "says": "Born 30, baptised 31 October 1842, «Julius», son of Thomas Kovačina, of the financial guard, and Maria née Skoda. Read at full size.",
+   "slugs": [
+    "julius-kovacina",
+    "toma-thomas-kovacina-kovacina",
+    "marija-skoda-skovich"
+   ],
+   "people": [
+    {
+     "slug": "julius-kovacina",
+     "kind": "people",
+     "name": "Julius Kovačina"
+    },
+    {
+     "slug": "toma-thomas-kovacina-kovacina",
+     "kind": "people",
+     "name": "Toma Thomas Kovačina Kovacina"
+    },
+    {
+     "slug": "marija-skoda-skovich",
+     "kind": "people",
+     "name": "Marija Skoda Skovich"
+    }
+   ],
+   "captured": "29 November 2026",
+   "note": "notes/neighbour-towns-matching-2026-11-29.md",
+   "noteUrl": "https://github.com/daviddef/TheBlazevic/blob/main/notes/neighbour-towns-matching-2026-11-29.md"
+  },
+  {
+   "id": "novi-baptism-1875-11-elizabeta-pericic",
+   "entry": "novi-baptism-1875-11-elizabeta-pericic.jpg",
+   "page": "",
+   "title": "Novi Vinodolski, 6 November 1875 — Elizabeta Peričić",
+   "film": "Novi Vinodolski births 1875–1900 (FamilySearch waypoint 9R28-YWG, 400 images)",
+   "where": "image 21 of the waypoint's list (ark 3QSQ-G99X-R94P-Q): the entry's row under its column headings",
+   "view": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G99X-R94P-Q?cc=2040054",
+   "says": "6 November 1875, the day of birth, «Elizabeta», daughter of Roko Peričić and Maria Potočnjak; margin: died 5 February 1941. Read at full size.",
+   "slugs": [
+    "elizabeth-3",
+    "roko-pericic",
+    "marija"
+   ],
+   "people": [
+    {
+     "slug": "elizabeth-3",
+     "kind": "people",
+     "name": "Elizabeth"
+    },
+    {
+     "slug": "roko-pericic",
+     "kind": "people",
+     "name": "Roko Pericic"
+    },
+    {
+     "slug": "marija",
+     "kind": "people",
+     "name": "Marija"
+    }
+   ],
+   "captured": "29 November 2026",
+   "note": "notes/neighbour-towns-matching-2026-11-29.md",
+   "noteUrl": "https://github.com/daviddef/TheBlazevic/blob/main/notes/neighbour-towns-matching-2026-11-29.md"
+  },
+  {
+   "id": "novi-baptism-1880-09-venceslav-pericic",
+   "entry": "novi-baptism-1880-09-venceslav-pericic.jpg",
+   "page": "",
+   "title": "Novi Vinodolski, 8 September 1880 — Venceslav Peričić",
+   "film": "Novi Vinodolski births 1875–1900 (FamilySearch waypoint 9R28-YWG, 400 images)",
+   "where": "image 105 of the waypoint's list (ark 3QSQ-G99X-R94F-S): the entry's row under its column headings",
+   "view": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G99X-R94F-S?cc=2040054",
+   "says": "Born 8 September 1880, «Venceslav», son of Roko Peričić, son of Filip, and Maria Potočnjak; margin: died 2 July 1934 in Australia. Read at full size.",
+   "slugs": [
+    "roko-pericic",
+    "marija",
+    "venceslav-pericic-of-1880"
+   ],
+   "people": [
+    {
+     "slug": "roko-pericic",
+     "kind": "people",
+     "name": "Roko Pericic"
+    },
+    {
+     "slug": "marija",
+     "kind": "people",
+     "name": "Marija"
+    },
+    {
+     "slug": "venceslav-pericic-of-1880",
+     "kind": "found",
+     "name": "Venceslav Peričić of 1880"
+    }
+   ],
+   "captured": "29 November 2026",
+   "note": "notes/neighbour-towns-matching-2026-11-29.md",
+   "noteUrl": "https://github.com/daviddef/TheBlazevic/blob/main/notes/neighbour-towns-matching-2026-11-29.md"
+  },
+  {
+   "id": "novi-baptism-1890-01-ivan-anton-bacic",
+   "entry": "novi-baptism-1890-01-ivan-anton-bacic.jpg",
+   "page": "",
+   "title": "Novi Vinodolski, 19 January 1890 — Ivan Anton Bačić",
+   "film": "Novi Vinodolski births 1875–1900 (FamilySearch waypoint 9R28-YWG, 400 images)",
+   "where": "image 249 of the waypoint's list (ark 3QSQ-G99X-R9W5-8): the entry's row under its column headings",
+   "view": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G99X-R9W5-8?cc=2040054",
+   "says": "Born 12, baptised 19 January 1890, «Ivan Anton», son of Franjo Bačić, a corporal of the financial guard, and Roža née Blažević. Read at full size.",
+   "slugs": [
+    "franjo-bacic",
+    "roza-blazevic",
+    "ivan-anton-bacic-of-1890"
+   ],
+   "people": [
+    {
+     "slug": "franjo-bacic",
+     "kind": "people",
+     "name": "Franjo Bacic"
+    },
+    {
+     "slug": "roza-blazevic",
+     "kind": "people",
+     "name": "Roza Blažević"
+    },
+    {
+     "slug": "ivan-anton-bacic-of-1890",
+     "kind": "found",
+     "name": "Ivan Anton Bačić of 1890"
+    }
+   ],
+   "captured": "29 November 2026",
+   "note": "notes/neighbour-towns-matching-2026-11-29.md",
+   "noteUrl": "https://github.com/daviddef/TheBlazevic/blob/main/notes/neighbour-towns-matching-2026-11-29.md"
+  },
+  {
+   "id": "karlobag-baptism-1789-08-maria-gergacs",
+   "entry": "karlobag-baptism-1789-08-maria-gergacs.jpg",
+   "page": "",
+   "title": "Karlobag, August 1789 — Maria Gergacs",
+   "film": "Karlobag births 1691–1804 (FamilySearch waypoint 9RK1-3Y9, 327 images)",
+   "where": "image 250 of the waypoint's list (ark 3QS7-L99C-L99J-1): the entry's row under its column headings",
+   "view": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L99C-L99J-1?cc=2040054",
+   "says": "August 1789, «Maria», born the day before her baptism, daughter of Michael and Lucia Gergacs (a name is struck out before Lucia); chaplain Andreas Basletich; godparents Joannes Kruzich and Caspara, wife of Natalis Germano; no day stands beside the entry, and it follows one of 9 August. Read at full size.",
+   "slugs": [
+    "mariam-gerkacs-gergacs",
+    "michaeli-michaele-gerkacs-gergacs",
+    "lucia-maja-tomljanovic"
+   ],
+   "people": [
+    {
+     "slug": "mariam-gerkacs-gergacs",
+     "kind": "people",
+     "name": "Mariam Gerkacs (Gergacs)"
+    },
+    {
+     "slug": "michaeli-michaele-gerkacs-gergacs",
+     "kind": "people",
+     "name": "Michaeli (Michaele) Gerkacs (Gergacs)"
+    },
+    {
+     "slug": "lucia-maja-tomljanovic",
+     "kind": "people",
+     "name": "Lucia (Maja) Tomljanović"
+    }
+   ],
+   "captured": "29 November 2026",
+   "note": "notes/neighbour-towns-matching-2026-11-29.md",
+   "noteUrl": "https://github.com/daviddef/TheBlazevic/blob/main/notes/neighbour-towns-matching-2026-11-29.md"
   }
  ],
  "bySlug": {
@@ -21990,13 +25086,15 @@
   ],
   "michaeli-michaele-gerkacs-gergacs": [
    "karlobag-marriage-1785",
-   "karlobag-marriage-1809-gergacs-martha"
+   "karlobag-marriage-1809-gergacs-martha",
+   "karlobag-baptism-1789-08-maria-gergacs"
   ],
   "lucia-maja-tomljanovic": [
    "karlobag-marriage-1785",
    "karlobag-death-1809-lucia-maja",
    "karlobag-death-1809-lucia-maja-age",
-   "karlobag-marriage-1809-gergacs-martha"
+   "karlobag-marriage-1809-gergacs-martha",
+   "karlobag-baptism-1789-08-maria-gergacs"
   ],
   "nicolaus-gerkacs": [
    "karlobag-marriage-1785",
@@ -22123,7 +25221,8 @@
   ],
   "mariam-gerkacs-gergacs": [
    "karlobag-death-1834-maria-uroda",
-   "karlobag-baptism-1810-matia-uroda"
+   "karlobag-baptism-1810-matia-uroda",
+   "karlobag-baptism-1789-08-maria-gergacs"
   ],
   "joannis-georgius-georgio-uroda": [
    "karlobag-death-1834-maria-uroda",
@@ -22187,13 +25286,16 @@
    "senj-marriage-1919-kosina-blazevic"
   ],
   "terezija-tereza-blazevic": [
-   "senj-marriage-1913-nagoda-blazevic"
+   "senj-marriage-1913-nagoda-blazevic",
+   "krmpote-baptism-1888-10-terezija-blazevic"
   ],
   "antonija-blazevic": [
-   "senj-marriage-1918-potocnjak-blazevic"
+   "senj-marriage-1918-potocnjak-blazevic",
+   "krmpote-baptism-1884-05-tonka-blazevic"
   ],
   "katica-blazevic": [
-   "senj-marriage-1919-matijevic-blazevic"
+   "senj-marriage-1919-matijevic-blazevic",
+   "krmpote-baptism-1885-10-kata-blazevic"
   ],
   "anka-blazevic": [
    "senj-marriage-1919-kosina-blazevic"
@@ -22214,10 +25316,18 @@
    "senj-marriage-1906-10-dosen-pilepic"
   ],
   "toma-tomislav-blazevic": [
-   "senj-death-1907-toma-blazevic"
+   "senj-death-1907-toma-blazevic",
+   "krmpote-baptism-1880-05-marija-blazevic",
+   "krmpote-baptism-1882-07-ivan-blazevic",
+   "krmpote-baptism-1884-10-tonka-blazevic",
+   "senj-marriage-1912-babic-blazevic"
   ],
   "tereza-pecanic": [
-   "senj-death-1907-toma-blazevic"
+   "senj-death-1907-toma-blazevic",
+   "krmpote-baptism-1880-05-marija-blazevic",
+   "krmpote-baptism-1882-07-ivan-blazevic",
+   "krmpote-baptism-1884-10-tonka-blazevic",
+   "senj-marriage-1912-babic-blazevic"
   ],
   "maria-catharina-oreskovic-oreskovic": [
    "otocac-baptism-1835-maria-oreskovic"
@@ -23726,10 +26836,12 @@
    "senj-marriage-1862-09-bronzini-adamic"
   ],
   "wolfgangus-volfgangus-adamic-adamich": [
-   "senj-marriage-1862-09-bronzini-adamic"
+   "senj-marriage-1862-09-bronzini-adamic",
+   "novi-baptism-1840-11-mathias-adamich"
   ],
   "magdalena-zubrinic-4": [
-   "senj-marriage-1862-09-bronzini-adamic"
+   "senj-marriage-1862-09-bronzini-adamic",
+   "novi-baptism-1840-11-mathias-adamich"
   ],
   "frano-franciscus-grandic": [
    "senj-marriage-1868-06-grandic-basic"
@@ -23878,33 +26990,52 @@
    "senj-marriage-1904-02-desanti-blazevic"
   ],
   "marija-blazevic-11": [
-   "senj-marriage-1904-02-desanti-blazevic"
+   "senj-marriage-1904-02-desanti-blazevic",
+   "krmpote-baptism-1881-02-marija-blazevic"
   ],
   "pavao-pave-blazevic": [
    "senj-marriage-1904-02-desanti-blazevic",
-   "senj-marriage-1906-01-loncaric-blazevic"
+   "senj-marriage-1906-01-loncaric-blazevic",
+   "krmpote-baptism-1881-02-marija-blazevic",
+   "krmpote-baptism-1883-05-marta-blazevic",
+   "krmpote-baptism-1884-12-ivan-blazevic",
+   "krmpote-baptism-1885-12-ivan-blazevic",
+   "krmpote-baptism-1890-01-kata-blazevic",
+   "krmpote-birth-1894-02-blazevic-stillborn"
   ],
   "vincencija-vica-vice-blazevic": [
    "senj-marriage-1904-02-desanti-blazevic",
-   "senj-marriage-1906-01-loncaric-blazevic"
+   "senj-marriage-1906-01-loncaric-blazevic",
+   "krmpote-baptism-1881-02-marija-blazevic",
+   "krmpote-baptism-1883-05-marta-blazevic",
+   "krmpote-baptism-1884-12-ivan-blazevic",
+   "krmpote-baptism-1885-12-ivan-blazevic",
+   "krmpote-baptism-1890-01-kata-blazevic",
+   "krmpote-birth-1894-02-blazevic-stillborn"
   ],
   "paval-loncaric": [
    "senj-marriage-1906-01-loncaric-blazevic"
   ],
   "marta-blazevic-3": [
-   "senj-marriage-1906-01-loncaric-blazevic"
+   "senj-marriage-1906-01-loncaric-blazevic",
+   "krmpote-baptism-1883-05-marta-blazevic"
   ],
   "nikola-sojat": [
    "senj-marriage-1906-02-sojat-blazevic"
   ],
   "kata-blazevic": [
-   "senj-marriage-1906-02-sojat-blazevic"
+   "senj-marriage-1906-02-sojat-blazevic",
+   "krmpote-baptism-1889-11-kata-blazevic"
   ],
   "franjo-blazevic": [
-   "senj-marriage-1906-02-sojat-blazevic"
+   "senj-marriage-1906-02-sojat-blazevic",
+   "krmpote-baptism-1889-11-kata-blazevic",
+   "krmpote-baptism-1892-11-anton-blazevic"
   ],
   "tonka": [
-   "senj-marriage-1906-02-sojat-blazevic"
+   "senj-marriage-1906-02-sojat-blazevic",
+   "krmpote-baptism-1889-11-kata-blazevic",
+   "krmpote-baptism-1892-11-anton-blazevic"
   ],
   "albert-dosen": [
    "senj-marriage-1906-10-dosen-pilepic"
@@ -24011,10 +27142,20 @@
    "senj-marriage-1916-02-juhas-blazevic"
   ],
   "jakov-blazevic-2": [
-   "senj-marriage-1916-02-juhas-blazevic"
+   "senj-marriage-1916-02-juhas-blazevic",
+   "krmpote-baptism-1888-09-angjelia-blazevic",
+   "krmpote-baptism-1889-12-vjekoslava-blazevic",
+   "krmpote-baptism-1891-09-andrija-vladimir-blazevic",
+   "krmpote-baptism-1894-09-josip-blazevic",
+   "krmpote-baptism-1895-11-andrija-krisogon-blazevic"
   ],
   "marija-6": [
-   "senj-marriage-1916-02-juhas-blazevic"
+   "senj-marriage-1916-02-juhas-blazevic",
+   "krmpote-baptism-1888-09-angjelia-blazevic",
+   "krmpote-baptism-1889-12-vjekoslava-blazevic",
+   "krmpote-baptism-1891-09-andrija-vladimir-blazevic",
+   "krmpote-baptism-1894-09-josip-blazevic",
+   "krmpote-baptism-1895-11-andrija-krisogon-blazevic"
   ],
   "ettore-scarpa": [
    "senj-marriage-1916-12-scarpa-boras"
@@ -24500,10 +27641,18 @@
    "krivi-put-baptism-1865-10-anna-blazevic"
   ],
   "nikola-blazevic-2": [
-   "krivi-put-marriage-1886-08-blazevic-tomljanovic"
+   "krivi-put-marriage-1886-08-blazevic-tomljanovic",
+   "krmpote-baptism-1887-09-franica-blazevic",
+   "krmpote-baptism-1890-04-ivan-blazevic",
+   "krmpote-baptism-1891-12-viktoria-blazevic",
+   "krmpote-baptism-1894-08-margarita-blazevic"
   ],
   "luce-tomljanovic": [
-   "krivi-put-marriage-1886-08-blazevic-tomljanovic"
+   "krivi-put-marriage-1886-08-blazevic-tomljanovic",
+   "krmpote-baptism-1887-09-franica-blazevic",
+   "krmpote-baptism-1890-04-ivan-blazevic",
+   "krmpote-baptism-1891-12-viktoria-blazevic",
+   "krmpote-baptism-1894-08-margarita-blazevic"
   ],
   "filip-blazevic": [
    "krivi-put-marriage-1886-08-blazevic-tomljanovic"
@@ -25147,6 +28296,478 @@
   ],
   "joannes-maric": [
    "otocac-baptism-1858-09-joannes-maric"
+  ],
+  "ivan-blazevic-17": [
+   "krmpote-baptism-1884-12-ivan-blazevic"
+  ],
+  "ivan-blazevic-18": [
+   "krmpote-baptism-1885-12-ivan-blazevic"
+  ],
+  "kata-katarina-blazevic": [
+   "krmpote-baptism-1890-01-kata-blazevic"
+  ],
+  "pavao-blazevic": [
+   "krmpote-baptism-1884-05-tonka-blazevic",
+   "krmpote-baptism-1885-10-kata-blazevic",
+   "krmpote-baptism-1888-10-terezija-blazevic",
+   "krmpote-baptism-1890-08-frane-blazevic",
+   "krmpote-baptism-1892-03-josip-blazevic",
+   "krmpote-baptism-1894-02-mate-blazevic",
+   "krmpote-baptism-1896-08-ana-blazevic"
+  ],
+  "marija-tomljanovic": [
+   "krmpote-baptism-1884-05-tonka-blazevic",
+   "krmpote-baptism-1885-10-kata-blazevic",
+   "krmpote-baptism-1888-10-terezija-blazevic",
+   "krmpote-baptism-1890-08-frane-blazevic",
+   "krmpote-baptism-1892-03-josip-blazevic",
+   "krmpote-baptism-1894-02-mate-blazevic",
+   "krmpote-baptism-1896-08-ana-blazevic"
+  ],
+  "franjo-frane-blazevic": [
+   "krmpote-baptism-1890-08-frane-blazevic"
+  ],
+  "josip-blazevic-2": [
+   "krmpote-baptism-1892-03-josip-blazevic"
+  ],
+  "mate-blazevic": [
+   "krmpote-baptism-1894-02-mate-blazevic"
+  ],
+  "ana": [
+   "krmpote-baptism-1896-08-ana-blazevic"
+  ],
+  "ana-blazevic": [
+   "krmpote-baptism-1896-08-ana-blazevic"
+  ],
+  "marija-blazevic-2": [
+   "krmpote-baptism-1880-05-marija-blazevic"
+  ],
+  "ivan-blazevic": [
+   "krmpote-baptism-1882-07-ivan-blazevic"
+  ],
+  "antonija-blazevic-2": [
+   "krmpote-baptism-1884-10-tonka-blazevic",
+   "senj-marriage-1912-babic-blazevic"
+  ],
+  "marijan-blazevic": [
+   "krmpote-baptism-1895-04-marijan-blazevic"
+  ],
+  "juraj-georgius-jure-blazevic": [
+   "krmpote-baptism-1895-04-marijan-blazevic"
+  ],
+  "tereza-zubrinic-zubrinic": [
+   "krmpote-baptism-1895-04-marijan-blazevic"
+  ],
+  "mijo-blazevic": [
+   "krmpote-baptism-1882-04-adalberta-blazevic",
+   "krmpote-baptism-1885-07-ivka-blazevic",
+   "krmpote-baptism-1887-02-liepa-jelica-blazevic",
+   "krmpote-baptism-1888-03-filip-blazevic",
+   "krmpote-baptism-1889-09-nikola-blazevic",
+   "krmpote-baptism-1891-07-petar-paval-blazevic",
+   "krmpote-baptism-1893-01-paval-blazevic",
+   "krmpote-baptism-1894-07-jelena-blazevic"
+  ],
+  "marija-blazevic-3": [
+   "krmpote-baptism-1882-04-adalberta-blazevic",
+   "krmpote-baptism-1885-07-ivka-blazevic",
+   "krmpote-baptism-1887-02-liepa-jelica-blazevic",
+   "krmpote-baptism-1888-03-filip-blazevic",
+   "krmpote-baptism-1889-09-nikola-blazevic",
+   "krmpote-baptism-1891-07-petar-paval-blazevic",
+   "krmpote-baptism-1893-01-paval-blazevic",
+   "krmpote-baptism-1894-07-jelena-blazevic"
+  ],
+  "adalberta-katarina-blazevic-of-1882": [
+   "krmpote-baptism-1882-04-adalberta-blazevic"
+  ],
+  "ivka-blazevic-of-1885": [
+   "krmpote-baptism-1885-07-ivka-blazevic"
+  ],
+  "liepa-jelica-blazevic-of-1887": [
+   "krmpote-baptism-1887-02-liepa-jelica-blazevic"
+  ],
+  "filip-joso-franjo-blazevic-of-1888": [
+   "krmpote-baptism-1888-03-filip-blazevic"
+  ],
+  "nikola-blazevic-of-1889": [
+   "krmpote-baptism-1889-09-nikola-blazevic"
+  ],
+  "petar-i-paval-blazevic-of-1891": [
+   "krmpote-baptism-1891-07-petar-paval-blazevic"
+  ],
+  "paval-blazevic-of-1893": [
+   "krmpote-baptism-1893-01-paval-blazevic"
+  ],
+  "jelka-blazevic": [
+   "krmpote-baptism-1894-07-jelena-blazevic"
+  ],
+  "franica-blazevic-of-1887": [
+   "krmpote-baptism-1887-09-franica-blazevic"
+  ],
+  "ivan-blazevic-of-1890": [
+   "krmpote-baptism-1890-04-ivan-blazevic"
+  ],
+  "viktoria-blazevic-of-1891": [
+   "krmpote-baptism-1891-12-viktoria-blazevic"
+  ],
+  "margarita-blazevic-of-1894": [
+   "krmpote-baptism-1894-08-margarita-blazevic"
+  ],
+  "andjelija-blazevic": [
+   "krmpote-baptism-1888-09-angjelia-blazevic"
+  ],
+  "vjekoslava-blazevic-of-1889": [
+   "krmpote-baptism-1889-12-vjekoslava-blazevic"
+  ],
+  "andrija-vladimir-blazevic-of-1891": [
+   "krmpote-baptism-1891-09-andrija-vladimir-blazevic"
+  ],
+  "josip-blazevic-of-1894": [
+   "krmpote-baptism-1894-09-josip-blazevic"
+  ],
+  "andrija-jakov-krisogon-blazevic-of-1895": [
+   "krmpote-baptism-1895-11-andrija-krisogon-blazevic"
+  ],
+  "anton-blazevic-of-1892": [
+   "krmpote-baptism-1892-11-anton-blazevic"
+  ],
+  "anton-blazevic-3": [
+   "krmpote-baptism-1879-02-ivka-blazevic",
+   "krmpote-baptism-1880-12-ana-blazevic",
+   "krmpote-baptism-1883-01-marija-blazevic",
+   "krmpote-baptism-1884-03-tonka-blazevic-anton",
+   "krmpote-birth-1886-06-blazevic-stillborn"
+  ],
+  "ana-5": [
+   "krmpote-baptism-1879-02-ivka-blazevic",
+   "krmpote-baptism-1880-12-ana-blazevic",
+   "krmpote-baptism-1883-01-marija-blazevic",
+   "krmpote-baptism-1884-03-tonka-blazevic-anton",
+   "krmpote-birth-1886-06-blazevic-stillborn"
+  ],
+  "ivka-blazevic-of-1879": [
+   "krmpote-baptism-1879-02-ivka-blazevic"
+  ],
+  "ana-blazevic-of-1880": [
+   "krmpote-baptism-1880-12-ana-blazevic"
+  ],
+  "marija-blazevic-12": [
+   "krmpote-baptism-1883-01-marija-blazevic"
+  ],
+  "tonka-blazevic-of-1884": [
+   "krmpote-baptism-1884-03-tonka-blazevic-anton"
+  ],
+  "juraj-blazevic-of-1881": [
+   "krmpote-baptism-1881-04-juraj-blazevic"
+  ],
+  "marija-amalija-blazevic-of-1884": [
+   "krmpote-baptism-1884-01-marija-amalija-blazevic"
+  ],
+  "ivan-babic": [
+   "sveti-juraj-baptism-1878-01-antona-babic",
+   "sveti-juraj-baptism-1879-02-matia-babic",
+   "sveti-juraj-baptism-1880-04-jure-babic",
+   "sveti-juraj-baptism-1881-05-ivanja-babic",
+   "senjska-draga-baptism-1883-02-ivan-babic",
+   "senjska-draga-baptism-1885-11-nikola-babic",
+   "sveti-juraj-baptism-1887-11-romana-babic",
+   "senjska-draga-baptism-1891-03-josip-babic",
+   "senj-baptism-1889-07-jakov-babic",
+   "senj-marriage-1912-babic-blazevic"
+  ],
+  "kate-vukelic": [
+   "sveti-juraj-baptism-1878-01-antona-babic",
+   "sveti-juraj-baptism-1879-02-matia-babic",
+   "sveti-juraj-baptism-1880-04-jure-babic",
+   "sveti-juraj-baptism-1881-05-ivanja-babic",
+   "senjska-draga-baptism-1883-02-ivan-babic",
+   "senjska-draga-baptism-1885-11-nikola-babic",
+   "sveti-juraj-baptism-1887-11-romana-babic",
+   "senjska-draga-baptism-1891-03-josip-babic",
+   "senj-baptism-1889-07-jakov-babic"
+  ],
+  "antona-babic-of-1878": [
+   "sveti-juraj-baptism-1878-01-antona-babic"
+  ],
+  "matia-babic-of-1879": [
+   "sveti-juraj-baptism-1879-02-matia-babic"
+  ],
+  "jure-babic-of-1880": [
+   "sveti-juraj-baptism-1880-04-jure-babic"
+  ],
+  "ivanja-babic-of-1881": [
+   "sveti-juraj-baptism-1881-05-ivanja-babic"
+  ],
+  "ivan-babic-of-1883": [
+   "senjska-draga-baptism-1883-02-ivan-babic"
+  ],
+  "nikola-babic-of-1885": [
+   "senjska-draga-baptism-1885-11-nikola-babic"
+  ],
+  "romana-babic-of-1887": [
+   "sveti-juraj-baptism-1887-11-romana-babic"
+  ],
+  "josip-babic-of-1891": [
+   "senjska-draga-baptism-1891-03-josip-babic"
+  ],
+  "jacov-babic": [
+   "senj-baptism-1889-07-jakov-babic"
+  ],
+  "ginro-babic": [
+   "senj-marriage-1912-babic-blazevic"
+  ],
+  "karelina-skota": [
+   "senj-marriage-1912-babic-blazevic"
+  ],
+  "mathiam-papic-papa": [
+   "selce-baptism-1815-08-mathias-papic"
+  ],
+  "vincentu-papic-papa": [
+   "selce-baptism-1815-08-mathias-papic"
+  ],
+  "maria-loncarich": [
+   "selce-baptism-1815-08-mathias-papic"
+  ],
+  "stephanus-papic-papa": [
+   "selce-baptism-1816-07-stephanus-papic"
+  ],
+  "joanes-papich-papic-papa": [
+   "selce-baptism-1816-07-stephanus-papic",
+   "selce-baptism-1819-11-francisca-papic",
+   "selce-baptism-1822-10-joannes-papic",
+   "selce-baptism-1825-07-georgius-papic"
+  ],
+  "francisca-tomich": [
+   "selce-baptism-1816-07-stephanus-papic",
+   "selce-baptism-1819-11-francisca-papic",
+   "selce-baptism-1822-10-joannes-papic",
+   "selce-baptism-1825-07-georgius-papic"
+  ],
+  "paulus-papic-of-1819": [
+   "selce-baptism-1819-09-paulus-papic"
+  ],
+  "francisca-papic-of-1819": [
+   "selce-baptism-1819-11-francisca-papic"
+  ],
+  "catharina-papic-of-1822": [
+   "selce-baptism-1822-04-catharina-papic"
+  ],
+  "josip-josephus-perla-papic-papa": [
+   "selce-baptism-1822-09-angelus-papic",
+   "selce-baptism-1825-08-clara-papic",
+   "selce-baptism-1834-12-nicolaus-papic"
+  ],
+  "catharina-karshuil": [
+   "selce-baptism-1822-09-angelus-papic",
+   "selce-baptism-1825-08-clara-papic",
+   "selce-baptism-1834-12-nicolaus-papic"
+  ],
+  "angelus-papic-of-1822": [
+   "selce-baptism-1822-09-angelus-papic"
+  ],
+  "joannes-papic-of-1822": [
+   "selce-baptism-1822-10-joannes-papic"
+  ],
+  "georgius-papic-of-1825": [
+   "selce-baptism-1825-07-georgius-papic"
+  ],
+  "clara-papic-of-1825": [
+   "selce-baptism-1825-08-clara-papic"
+  ],
+  "maria-papic-of-1834": [
+   "selce-baptism-1834-09-maria-papic"
+  ],
+  "nicolaus-papic-of-1834": [
+   "selce-baptism-1834-12-nicolaus-papic"
+  ],
+  "georgium-papic-papa-2": [
+   "selce-baptism-1836-12-catharina-papic",
+   "selce-baptism-1838-11-andreas-papic",
+   "selce-baptism-1844-08-georgius-papic"
+  ],
+  "catherine-brozovich": [
+   "selce-baptism-1836-12-catharina-papic",
+   "selce-baptism-1838-11-andreas-papic",
+   "selce-baptism-1844-08-georgius-papic"
+  ],
+  "catharina-papic-of-1836": [
+   "selce-baptism-1836-12-catharina-papic"
+  ],
+  "annam-parich": [
+   "selce-baptism-1837-05-anna-ruxich"
+  ],
+  "vincentu-parich": [
+   "selce-baptism-1837-05-anna-ruxich"
+  ],
+  "mari-papich-papic-papa": [
+   "selce-baptism-1837-05-anna-ruxich"
+  ],
+  "joannes-papic-papa-3": [
+   "selce-baptism-1837-08-maria-papic"
+  ],
+  "margarita-brozovich": [
+   "selce-baptism-1837-08-maria-papic"
+  ],
+  "maria-papic-of-1837": [
+   "selce-baptism-1837-08-maria-papic"
+  ],
+  "petrum-papich-loncsarich": [
+   "selce-baptism-1838-08-petrus-papic"
+  ],
+  "antonu-papich-loncsarich": [
+   "selce-baptism-1838-08-petrus-papic"
+  ],
+  "franciscum-papic-papa": [
+   "selce-baptism-1838-09-franciscus-papic"
+  ],
+  "joannis-papic-papa-2": [
+   "selce-baptism-1838-09-franciscus-papic"
+  ],
+  "andreas-papic-of-1838": [
+   "selce-baptism-1838-11-andreas-papic"
+  ],
+  "mariam-papic-papa": [
+   "selce-baptism-1838-12-maria-papic"
+  ],
+  "mathi-papic-papa": [
+   "selce-baptism-1838-12-maria-papic",
+   "selce-baptism-1842-12-helena-papic"
+  ],
+  "mari": [
+   "selce-baptism-1838-12-maria-papic",
+   "selce-baptism-1842-12-helena-papic"
+  ],
+  "jacobum-papic-papa": [
+   "selce-baptism-1839-07-jacobus-papic"
+  ],
+  "ignatu-papic-papa": [
+   "selce-baptism-1839-07-jacobus-papic"
+  ],
+  "margarit": [
+   "selce-baptism-1839-07-jacobus-papic"
+  ],
+  "mariam-papic-papa-2": [
+   "selce-baptism-1839-10-maria-papic"
+  ],
+  "joannis-papic-papa-3": [
+   "selce-baptism-1839-10-maria-papic"
+  ],
+  "joannem-papic-papa": [
+   "selce-baptism-1840-09-joannes-papic"
+  ],
+  "antonu-papic-papa": [
+   "selce-baptism-1840-09-joannes-papic",
+   "selce-baptism-1842-11-catharina-papic",
+   "selce-baptism-1845-03-antonius-papic"
+  ],
+  "ursul-ruxich": [
+   "selce-baptism-1840-09-joannes-papic",
+   "selce-baptism-1842-11-catharina-papic",
+   "selce-baptism-1845-03-antonius-papic"
+  ],
+  "magdalenam-loncsarich": [
+   "selce-baptism-1841-10-magdalena-loncsarich"
+  ],
+  "mathie-loncsarich": [
+   "selce-baptism-1841-10-magdalena-loncsarich"
+  ],
+  "francisc-papic-papa": [
+   "selce-baptism-1841-10-magdalena-loncsarich"
+  ],
+  "catharina-papic-of-1842": [
+   "selce-baptism-1842-11-catharina-papic"
+  ],
+  "helenam-papic-papa": [
+   "selce-baptism-1842-12-helena-papic"
+  ],
+  "georgium-papic-papa": [
+   "selce-baptism-1844-08-georgius-papic"
+  ],
+  "georgu-papic-papa": [
+   "selce-baptism-1844-08-georgius-papic"
+  ],
+  "catharin-2": [
+   "selce-baptism-1844-08-georgius-papic"
+  ],
+  "antonius-papic-of-1845": [
+   "selce-baptism-1845-03-antonius-papic"
+  ],
+  "mathia-maria-papic-papa": [
+   "selce-baptism-1847-03-mathia-maria-papic"
+  ],
+  "joannes-papic-papa": [
+   "selce-baptism-1847-03-mathia-maria-papic"
+  ],
+  "helena-carich": [
+   "selce-baptism-1847-03-mathia-maria-papic"
+  ],
+  "franica-loncaric": [
+   "selce-baptism-1851-09-franica-loncaric"
+  ],
+  "mate-loncaric": [
+   "selce-baptism-1851-09-franica-loncaric",
+   "selce-baptism-1856-06-vekoslava-loncaric"
+  ],
+  "franica-papic-papa": [
+   "selce-baptism-1851-09-franica-loncaric",
+   "selce-baptism-1856-06-vekoslava-loncaric"
+  ],
+  "ursa-jellicic": [
+   "selce-baptism-1851-10-ursa-jellicic"
+  ],
+  "jerolim-jellicic": [
+   "selce-baptism-1851-10-ursa-jellicic"
+  ],
+  "tereza-papic-papa": [
+   "selce-baptism-1851-10-ursa-jellicic"
+  ],
+  "andre-papic-papa": [
+   "selce-baptism-1853-11-andre-papic"
+  ],
+  "ivan-papic-papa-2": [
+   "selce-baptism-1853-11-andre-papic"
+  ],
+  "mare-brozovic": [
+   "selce-baptism-1853-11-andre-papic"
+  ],
+  "vekoslava-loncaric-of-1856": [
+   "selce-baptism-1856-06-vekoslava-loncaric"
+  ],
+  "mathias-adamic-of-1840": [
+   "novi-baptism-1840-11-mathias-adamich"
+  ],
+  "julius-kovacina": [
+   "novi-baptism-1842-10-julius-kovacina"
+  ],
+  "toma-thomas-kovacina-kovacina": [
+   "novi-baptism-1842-10-julius-kovacina"
+  ],
+  "marija-skoda-skovich": [
+   "novi-baptism-1842-10-julius-kovacina"
+  ],
+  "elizabeth-3": [
+   "novi-baptism-1875-11-elizabeta-pericic"
+  ],
+  "roko-pericic": [
+   "novi-baptism-1875-11-elizabeta-pericic",
+   "novi-baptism-1880-09-venceslav-pericic"
+  ],
+  "marija": [
+   "novi-baptism-1875-11-elizabeta-pericic",
+   "novi-baptism-1880-09-venceslav-pericic"
+  ],
+  "venceslav-pericic-of-1880": [
+   "novi-baptism-1880-09-venceslav-pericic"
+  ],
+  "franjo-bacic": [
+   "novi-baptism-1890-01-ivan-anton-bacic"
+  ],
+  "roza-blazevic": [
+   "novi-baptism-1890-01-ivan-anton-bacic"
+  ],
+  "ivan-anton-bacic-of-1890": [
+   "novi-baptism-1890-01-ivan-anton-bacic"
   ]
  }
 }

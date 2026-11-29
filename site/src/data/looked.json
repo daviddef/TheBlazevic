@@ -1,9 +1,9 @@
 {
 "_note": "Built by tools/build_looked.py from the search register, the people records, the Roots & Routes Atlas place data and the Record Atlas surname catalogue; do not edit by hand. Read by site/src/lib/looked.js for the kit's #looked section.",
-"built": "2026-11-28",
-"catalogueBuilt": "2026-11-28",
+"built": "2026-11-29",
+"catalogueBuilt": "2026-11-29",
 "inputs": {
-"site/src/data/searched.json": "5edfdba2d750ac61",
+"site/src/data/searched.json": "9075b0ade0ffd58e",
 "site/src/data/people.json": "78a0a2b91365d3fd",
 "site/src/data/families.json": "73c8a9ff2b7b8892",
 "site/src/data/living.json": "347436be3b469fca",
@@ -12,10 +12,12 @@
 },
 "surnameKey": {
 "antic": "antic",
+"atalic": "attalic",
 "attalic": "attalic",
 "attalich": "attalic",
 "babic": "babic",
 "bacchi": "bacchi",
+"bacic": "bacic",
 "bellobalbic": "belobarbic",
 "belobarbic": "belobarbic",
 "belobaric": "belobarbic",
@@ -24,6 +26,8 @@
 "boras": "boras",
 "boric": "boric",
 "bozicevic": "bozicevic",
+"brozovic": "brozovic",
+"brozovich": "brozovic",
 "butkovic": "butkovic",
 "codron": "codron",
 "gercevic": "gercevic",
@@ -36,6 +40,8 @@
 "kalanj": "kalanj",
 "kosina": "kosina",
 "kostelac": "kostelac",
+"kostelacz": "kostelac",
+"kovacina": "kovacina",
 "kraljich": "kraljich",
 "krmpotic": "krmpotic",
 "laskarin": "laskarin",
@@ -51,6 +57,7 @@
 "papich": "papic",
 "pavelic": "pavelic",
 "pavelich": "pavelic",
+"pericic": "pericic",
 "perpic": "prpic",
 "perpich": "prpic",
 "pilipic": "pilipic",
@@ -62,6 +69,7 @@
 "smojver": "smojver",
 "sojat": "sojat",
 "spalj": "spalj",
+"talic": "attalic",
 "tomljanovic": "tomljanovic",
 "uroda": "uroda",
 "vukelic": "vukelic",
@@ -74,11 +82,13 @@
 "attalic": "Attalić",
 "babic": "Babić",
 "bacchi": "Bacchi",
+"bacic": "Bacic",
 "belobarbic": "Belobarbić",
 "blazevic": "Blažević",
 "boras": "Boras",
 "boric": "Boric",
-"bozicevic": "Božićević",
+"bozicevic": "Božičević",
+"brozovic": "Brozović",
 "butkovic": "Butković",
 "codron": "Codron",
 "gercevic": "Gercević",
@@ -91,6 +101,7 @@
 "kalanj": "Kalanj",
 "kosina": "Kosina",
 "kostelac": "Kostelac",
+"kovacina": "Kovačina",
 "kraljich": "Kraljich",
 "krmpotic": "Krmpotić",
 "laskarin": "Laškarin",
@@ -102,6 +113,7 @@
 "oreskovic": "Orešković",
 "papic": "Papić",
 "pavelic": "Pavelić",
+"pericic": "Pericic",
 "pilipic": "Pilipić",
 "prpic": "Prpić",
 "rivosechi": "Rivosechi",
@@ -119,6 +131,207 @@
 "krmpotevodice": "krmpote"
 },
 "rows": [
+{
+"id": 323,
+"src": "FamilySearch",
+"volume": "Krmpotske Vodice births 1815–1896 (waypoint 9R2Z-FMX): the families' baptisms of 1879–1887 read at the page",
+"years": "1815–1896",
+"span": [
+1815,
+1896
+],
+"what": "Images 8, 24, 29, 30, 32, 43, 45, 49, 55, 61, 62, 65, 70, 71, 77, 80, 81, 86, 87, 88, 94, 100 only. The entries were found through FamilySearch's index of the book, held with a private copy, or beside such an entry, and each was then read…",
+"when": "29 Nov 2026",
+"ord": 20261129,
+"outcome": "yield",
+"surnames": [
+"blazevic"
+],
+"places": [
+"krmpote"
+],
+"href": "https://www.familysearch.org/ark:/61903/3:1:3QS7-899X-PL6S?cc=2040054",
+"volumes": [
+"9R2Z-FMX"
+]
+},
+{
+"id": 324,
+"src": "FamilySearch",
+"volume": "Krmpotske Vodice births 1815–1896 (waypoint 9R2Z-FMX): the families' baptisms of 1888–1896 read at the page",
+"years": "1815–1896",
+"span": [
+1815,
+1896
+],
+"what": "Images 104, 111, 112, 123, 125, 127, 131, 135, 144, 145, 146, 149, 156, 158, 167, 170, 177, 183, 191 only. The entries were found through FamilySearch's index of the book, held with a private copy, or beside such an entry, and each was…",
+"when": "29 Nov 2026",
+"ord": 20261129,
+"outcome": "yield",
+"surnames": [
+"blazevic"
+],
+"places": [
+"krmpote"
+],
+"href": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G99X-P2TJ?cc=2040054",
+"volumes": [
+"9R2Z-FMX"
+]
+},
+{
+"id": 327,
+"src": "FamilySearch",
+"volume": "Senj births 1878–1894 (waypoint 9R2D-JWL): one Babić baptism of 1889 read at the page",
+"years": "1878–1894",
+"span": [
+1878,
+1894
+],
+"what": "Images 184 only. The entries were found through FamilySearch's index of the book, held with a private copy, or beside such an entry, and each was then read on the page at full size. The index is a way to the page and is not cited. The book…",
+"when": "29 Nov 2026",
+"ord": 20261129,
+"outcome": "yield",
+"surnames": [
+"babic",
+"vukelic"
+],
+"places": [
+"senj"
+],
+"href": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G99X-1QDS?cc=2040054",
+"volumes": [
+"9R2D-JWL"
+]
+},
+{
+"id": 328,
+"src": "FamilySearch",
+"volume": "Senj marriages 1859–1920 (waypoint 9R2D-N3F): the Babić–Blažević marriage of 1912 read again at larger size",
+"years": "1859–1920",
+"span": [
+1859,
+1920
+],
+"what": "Images 327 only. The entries were found through FamilySearch's index of the book, held with a private copy, or beside such an entry, and each was then read on the page at full size. The index is a way to the page and is not cited. The book…",
+"when": "29 Nov 2026",
+"ord": 20261129,
+"outcome": "yield",
+"surnames": [
+"babic",
+"blazevic"
+],
+"places": [
+"senj"
+],
+"href": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G99X-17PB?cc=2040054",
+"volumes": [
+"9R2D-N3F"
+]
+},
+{
+"id": 329,
+"src": "FamilySearch",
+"volume": "Selce births 1778–1861 (waypoint 9R2M-BZF): the Papić baptisms of 1815–1838 read at the page",
+"years": "1778–1861",
+"span": [
+1778,
+1861
+],
+"what": "Images 71, 133, 138, 139, 146, 147, 155, 177, 178, 183, 184, 187, 188, 189 only. The entries were found through FamilySearch's index of the book, held with a private copy, or beside such an entry, and each was then read on the page at full…",
+"when": "29 Nov 2026",
+"ord": 20261129,
+"outcome": "yield",
+"surnames": [
+"brozovic",
+"loncaric",
+"papic"
+],
+"places": [
+"selce"
+],
+"href": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L99C-59D8-V?cc=2040054",
+"volumes": [
+"9R2M-BZF"
+]
+},
+{
+"id": 330,
+"src": "FamilySearch",
+"volume": "Selce births 1778–1861 (waypoint 9R2M-BZF): the families' baptisms of 1839–1856 read at the page",
+"years": "1778–1861",
+"span": [
+1778,
+1861
+],
+"what": "Images 190, 191, 194, 198, 202, 207, 210, 218, 223, 225, 227 only. The entries were found through FamilySearch's index of the book, held with a private copy, or beside such an entry, and each was then read on the page at full size. The…",
+"when": "29 Nov 2026",
+"ord": 20261129,
+"outcome": "yield",
+"surnames": [
+"jellicic",
+"loncaric",
+"papic"
+],
+"places": [
+"selce"
+],
+"href": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G99C-5963-Z?cc=2040054",
+"volumes": [
+"9R2M-BZF"
+]
+},
+{
+"id": 331,
+"src": "FamilySearch",
+"volume": "Novi Vinodolski births 1804–1852 and other registers (waypoint 9R2M-82L): two baptisms of 1840 and 1842 read at the page",
+"years": "1804–1852",
+"span": [
+1804,
+1852
+],
+"what": "Images 260, 270 only. The entries were found through FamilySearch's index of the book, held with a private copy, or beside such an entry, and each was then read on the page at full size. The index is a way to the page and is not cited. The…",
+"when": "29 Nov 2026",
+"ord": 20261129,
+"outcome": "yield",
+"surnames": [
+"kovacina",
+"zubrinic"
+],
+"places": [
+"novivinodolski"
+],
+"href": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G99C-5SW1?cc=2040054",
+"volumes": [
+"9R2M-82L"
+]
+},
+{
+"id": 332,
+"src": "FamilySearch",
+"volume": "Novi Vinodolski births 1875–1900 (waypoint 9R28-YWG): three baptisms of 1875–1890 read at the page",
+"years": "1875–1900",
+"span": [
+1875,
+1900
+],
+"what": "Images 21, 105, 249 only. The entries were found through FamilySearch's index of the book, held with a private copy, or beside such an entry, and each was then read on the page at full size. The index is a way to the page and is not cited.…",
+"when": "29 Nov 2026",
+"ord": 20261129,
+"outcome": "yield",
+"surnames": [
+"bacic",
+"blazevic",
+"pericic"
+],
+"places": [
+"novivinodolski"
+],
+"href": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G99X-R94P-Q?cc=2040054",
+"volumes": [
+"9R28-YWG"
+]
+},
 {
 "id": 315,
 "src": "FamilySearch",
@@ -3026,7 +3239,8 @@
 "Xubrenich",
 "Xubrinick",
 "Žubranić",
-"Zubrinich"
+"Zubrinich",
+"Žubrinich"
 ]
 }
 },
@@ -3078,7 +3292,8 @@
 "Xubrenich",
 "Xubrinick",
 "Žubranić",
-"Zubrinich"
+"Zubrinich",
+"Žubrinich"
 ]
 }
 },
@@ -5184,6 +5399,62 @@
 "volumes": [],
 "catalogued": 0
 },
+"novivinodolski": {
+"name": "Novi Vinodolski",
+"atlas": "novivinodolski",
+"volumes": [
+{
+"id": "9RK1-3Y7",
+"t": "Births (Rođeni) 1650-1784 Marriages (Vjenčani) 1674-1786 Deaths (Umrli) 1704-1782 Births (Rođeni) 1784-1804",
+"u": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G99C-L9S4-9?cc=2040054&wc=9RK1-3Y7%3A391644801%2C391936901%2C391936902",
+"f": 1650,
+"to": 1804
+},
+{
+"id": "9R2M-82L",
+"t": "Births (Rođeni) 1804-1852 Marriages (Vjenčani) 1787-1859 Deaths (Umrli) 1784-1815, 1823-1824, 1815-1823",
+"u": "https://www.familysearch.org/ark:/61903/3:1:3QS7-899C-59CP?cc=2040054&wc=9R2M-82L%3A391644801%2C391936901%2C391937101",
+"f": 1784,
+"to": 1859
+},
+{
+"id": "9R29-4W1",
+"t": "Deaths (Umrli) 1823-1859",
+"u": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L99C-R6BS?cc=2040054&wc=9R29-4W1%3A391644801%2C391936901%2C391937301",
+"f": 1823,
+"to": 1859
+},
+{
+"id": "9R28-T3K",
+"t": "Births (Rođeni) 1852-1874",
+"u": "https://www.familysearch.org/ark:/61903/3:1:3QS7-899X-RQDB?cc=2040054&wc=9R28-T3K%3A391644801%2C391936901%2C391937401",
+"f": 1852,
+"to": 1874
+},
+{
+"id": "9R28-YW1",
+"t": "Deaths (Umrli) 1859-1888",
+"u": "https://www.familysearch.org/ark:/61903/3:1:3QS7-899X-R9CS-W?cc=2040054&wc=9R28-YW1%3A391644801%2C391936901%2C391937701",
+"f": 1859,
+"to": 1888
+},
+{
+"id": "9R28-YWG",
+"t": "Births (Rođeni) 1875-1900",
+"u": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L99X-R9QR-B?cc=2040054&wc=9R28-YWG%3A391644801%2C391936901%2C391937601",
+"f": 1875,
+"to": 1900
+},
+{
+"id": "9R2C-82J",
+"t": "Deaths (Umrli) 1888-1899",
+"u": "https://www.familysearch.org/ark:/61903/3:1:3QS7-899X-2334?cc=2040054&wc=9R2C-82J%3A391644801%2C391936901%2C391938001",
+"f": 1888,
+"to": 1899
+}
+],
+"catalogued": 0
+},
 "otocac": {
 "name": "Otočac",
 "atlas": "otocac",
@@ -5910,14 +6181,14 @@
 }
 },
 "stats": {
-"a surname but no place the people records name": 55,
+"a surname but no place the people records name": 57,
 "internal (the archive's own data audits, not a source)": 9,
-"shown on person pages (by tag)": 197,
-"no surname tag": 59,
+"shown on person pages (by tag)": 205,
+"no surname tag": 60,
 "wanted at a place (pending or blocked, no surname): shown to anyone at the place": 3
 },
 "totals": {
-"register": 323,
-"shown": 200
+"register": 334,
+"shown": 208
 }
 }

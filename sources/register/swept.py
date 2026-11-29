@@ -52,10 +52,10 @@ SENJ_MARRIAGES = [
  ("Fridrik Rambošek", "Rambošek", "groom · strojovođa in the financial guard · of Kroměříž, Moravia", "Senj marriages p.315 no.27"),
  ("Ambroz Rivosecchi", "Rivosecchi", "witness · trgovački poslovođa — trade manager", "Senj marriages p.315 no.27"),
  # ---- p.322, 1912 -------------------------------------------------------
- ("Ginro Babić", "Babić", "groom, 1 Dec 1912 · nadglednik u tvornici duhana na Rieci — supervisor at the Rijeka tobacco factory · b. 16 Apr 1890", "Senj marriages p.322 no.25"),
+ ("Ginro Babić", "Babić", "groom, 1 Dec 1912 · «Gjuro», nadglednik u tvornici oriža na Rieci — supervisor at a rice works in Rijeka · b. 16 Apr 1890", "Senj marriages p.322 no.25"),
  ("Ivan Babić", "Babić", "father of the groom · †deceased", "Senj marriages p.322 no.25"),
- ("Karlina Škofa", "Škofa", "mother of the groom", "Senj marriages p.322 no.25"),
- ("Andrija Babić", "Babić", "witness · nadglednik u tvornici duhana na Rieci", "Senj marriages p.322 no.25"),
+ ("Karlina Skofa", "Skofa", "mother of the groom", "Senj marriages p.322 no.25"),
+ ("Andrija Babić", "Babić", "witness · nadglednik u tvornici oriža na Rieci — supervisor at a rice works in Rijeka", "Senj marriages p.322 no.25"),
  ("Ambroz Rivosecchi", "Rivosecchi", "witness · trgovac s vinom — wine merchant", "Senj marriages p.322 no.25"),
  ("Josip Müller", "Müller", "officiating · kapelan", "Senj marriages p.322 no.25"),
  ("Kata Kolaković", "Kolaković", "bride · radnica u tvornici duhana u Senju · of Prozor kod Otočca", "Senj marriages p.322 no.2 (1913)"),
