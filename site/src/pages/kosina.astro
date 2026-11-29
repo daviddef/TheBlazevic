@@ -214,7 +214,7 @@ const descentRows = D.rows.map((r) => {
     more.</p>
     <p><strong>They join this family twice over.</strong> In 1919 <strong>Pavao Kosina</strong>
     married <a href={u("/people/anka-blazevic/")}><strong>Anka Blažević</strong></a>, the daughter
-    of <strong>Juraj Blažević</strong> and <strong>Tereza Žubrinić</strong> —
+    of <a href={u("/people/juraj-georgius-jure-blazevic/")}><strong>Juraj Blažević</strong></a> and <strong>Tereza Žubrinić</strong> —
     <strong>Hedviga's own grandparents</strong>. That makes Anka
     <strong>Hedviga's aunt</strong>, her father's sister, and the five Kosina children of that
     marriage <strong>Hedviga's first cousins</strong>.
@@ -1249,7 +1249,7 @@ const descentRows = D.rows.map((r) => {
     <h2>How this household joins the Blažević line</h2>
     <p class="dek">One marriage carries it, and it is worth drawing rather than
     describing. <strong>Anka Blažević was Ljubomir's sister</strong> — both children of
-    Juraj Blažević and Tereza Žubrinić — so she was <strong>Hedviga's aunt</strong>, and the
+    <a href={u("/people/juraj-georgius-jure-blazevic/")}>Juraj Blažević</a> and Tereza Žubrinić — so she was <strong>Hedviga's aunt</strong>, and the
     five Kosina children below were <strong>Hedviga's first cousins</strong>.
     Three of them did not survive 1943.</p>
     {anka && (
@@ -1277,7 +1277,7 @@ const descentRows = D.rows.map((r) => {
     <p class="lede">On <strong>20 November 1919</strong>, at Senj. She was a
     <a href={u("/senj/")}>tobacco-factory</a> worker, as her sister-in-law
     <a href={u("/people/milka-lucia-papic/")}>Milka</a> was. She was born <strong>7 October 1893</strong>, the daughter
-    of Juraj Blažević and Tereza Žubrinić, and <strong>the sister of Hedviga's father</strong>.</p>
+    of <a href={u("/people/juraj-georgius-jure-blazevic/")}>Juraj Blažević</a> and Tereza Žubrinić, and <strong>the sister of Hedviga's father</strong>.</p>
     <p>Five children followed in the next five years, and then a long gap, and then one more:
     {kids.map((k, i) => (<span>{i ? ", " : ""}<strong>{k.name.replace(" Kosina", "")}</strong>{
       k.living ? "" : ` (${[k.born, k.died].filter(Boolean).join(" – ")})`}</span>))}.</p>

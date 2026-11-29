@@ -1207,6 +1207,42 @@ SETTLED = {
         "resembles Anna Grgurić 1871 [siblings of natalis-grguric]; Anna Prpic 1871 [children of catharina-krmpotic] - a Grgurić of 1871, and a Prpić of 1871 whose mother in the tree is Catharina Krmpotić, against a Perpić baptised at Krivi Put on 20 November 1870 to Joannes Perpić and Lucia nata Perpić (house 135); the year differs and the parents differ, the resemblance is a given name, a surname form and a year. This row is the Krivi Put births reading of 23 Nov 2026, image 135, see notes/krivi-put-joannes-lucia-children-1851-1864-1870.md",
     "Maria Perpić":
         "resembles Maria 1848 [published]; Maria Rosaria Antić 1847; Maria Žubrinić 1848 and 1847; Mathia Maria Papić (Papa) 1847; Maria Kraljich 1848; Maria Tomljanovic 1847 - none is a Perpić, none is baptised at Krivi Put on 7 February 1847, and none has parents Joannes Perpić and Lucia nata Perpić; the resemblance is a given name and a year. This row is the Krivi Put births reading of 22 Nov 2026, image 6, see notes/krivi-put-maria-perpic-1847-joannes-lucia-house-36.md",
+    "Nikola Blažević of 1889":
+        "the tree's Nikola Blažević (nikola-blazevic-8), born 1889 and dead 1890, under Ivan and Ana, agrees in name and in both years: born 2 September 1889, marked dead 5 February 1890. The page names other parents, Mijo Blažević and Ruža née Butorac, so nothing is merged and the question is put to the tree's owner on /corrections/. Nikola Kalanj 1888 is another surname. Settled on the register: the page was read at full size on 29 November 2026.",
+    "Petar i Paval Blažević of 1891":
+        "resembles Petar Kalanj 1890, another surname; this is one child entered with both names, a son or daughter of Mijo Blažević and Ruža née Butorac, Polje 136, born 29 June 1891. Settled on the register: the page was read at full size on 29 November 2026.",
+    "Ivan Blažević of 1890":
+        "resembles Ivan Krmpotić 1890, Ivan Car 1889 and Ivan Perpić 1891, all other surnames; this child was born 11 April 1890 to Nikola Blažević and Luca née Tomljanović of Smokvica. Settled on the register: the page was read at full size on 29 November 2026.",
+    "Josip Blažević of 1894":
+        "the tree's Josip Anton Blažević of 1894 is a son of Ivan and Marija Tomljanović; this child is a son of Jakov Blažević and Marija née Blažević, Šator 86. The other two candidates are Pavelići. The parents are the test and they fail it. Settled on the register: the page was read at full size on 29 November 2026.",
+    "Anton Blažević of 1892":
+        "resembles Anton Kalanj 1893, another surname; this child is a son of Franjo Blažević and Tonka née Blažević. Settled on the register: the page was read at full size on 29 November 2026.",
+    "Tonka Blažević of 1884":
+        "the tree's Antonija «Tonka» Blažević born 25 October 1884 is a daughter of Toma and Tereza Pećanić; this child was born 28 February 1884 to Anton Blažević and Ana née Vukelić. Settled on the register: the page was read at full size on 29 November 2026.",
+    "Marija Amalija Blažević of 1884":
+        "the tree's Marija of 1885 (under Kate, Mrzli Dol) has other parents and the other candidates other surnames; this child was born 28 January 1884 to Ivan Blažević and Marija née Tomljanović. Settled on the register: the page was read at full size on 29 November 2026.",
+    "Ivan Babić of 1883":
+        "the three candidates are Blaževići; this child is a son of Ivan Babić and Kate née Vukelić. Settled on the register: the page was read at full size on 29 November 2026.",
+    "Josip Babić of 1891":
+        "resembles Josip Blažević 1892, Josip Papić 1890 and Josip Glavičić 1891, all other surnames; this child is a son of Ivan Babić and Kate née Vukelić. Settled on the register: the page was read at full size on 29 November 2026.",
+    "Francisca Papić of 1819":
+        "the tree's Francisca born 3 February 1819, wife of Antonius Defranceschi, has no surname or parents; this child of Joannes Papich and Francisca née Tomich was baptised at Selce in November 1819. The days do not agree. Settled on the register: the page was read at full size on 29 November 2026.",
+    "Joannes Papić of 1822":
+        "the four candidates are Žubrinići and a Kalanj; this child is a son of Joannes Papich and Francisca née Tomich of Selce 69. Settled on the register: the page was read at full size on 29 November 2026.",
+    "Georgius Papić of 1825":
+        "resembles Georgius Bellobalbic 1824, another surname; this child is a son of Joannes Papich and Francisca née Tomich of Selce 69. Settled on the register: the page was read at full size on 29 November 2026.",
+    "Maria Papić of 1834":
+        "the tree's «Maria?» of 1835, wife of Josip Joso Blažević, has no surname, place or parents to compare, and the others have other surnames; this child is a daughter of Georgius and Catharina Papich of Selce 130. Settled on the register: the page was read at full size on 29 November 2026.",
+    "Nicolaus Papić of 1834":
+        "the four candidates are Žubrinići and an Attalic; this child is a son of Josephus and Catharina Papich of Selce 73. Settled on the register: the page was read at full size on 29 November 2026.",
+    "Catharina Papić of 1836":
+        "the three candidates are Žubrinići and an Orešković; this child is a daughter of Georgius Papich and Catharina née Brozovich of Selce 130. Settled on the register: the page was read at full size on 29 November 2026.",
+    "Maria Papić of 1837":
+        "the two candidates are Žubrinići; this child is a daughter of Joannes Papich and Margarita née Brozovich of Selce. Settled on the register: the page was read at full size on 29 November 2026.",
+    "Catharina Papić of 1842":
+        "the three candidates are a Kalanj, a Booysen and a Buneta; this child is a daughter of Antonius Papich and Ursula Ruxich of Selce. Settled on the register: the page was read at full size on 29 November 2026.",
+    "Ivan Anton Bačić of 1890":
+        "the three candidates are a Krmpotić, a Car and a Perpić; this child is a son of Franjo Bačić and Roža née Blažević of Novi Vinodolski. Settled on the register: the page was read at full size on 29 November 2026.",
 }
 
 
