@@ -1,8 +1,8 @@
 {
  "note": "Every document this archive has read out, with the citation in the register's own words. Built by tools/readingsdata.py from sources/readings.psv.",
  "counts": {
-  "rows": 1244,
-  "people": 715,
+  "rows": 1259,
+  "people": 718,
   "derived": 239,
   "onDirectLine": 0,
   "indexOnly": 16,
@@ -20,31 +20,31 @@
   ],
   [
    "marriage-of-child",
-   200
+   204
   ],
   [
    "marriage",
-   173
+   175
   ],
   [
    "death",
-   60
+   63
   ],
   [
    "death-of-child",
-   36
+   40
   ],
   [
    "census",
    27
   ],
   [
-   "grave",
-   10
+   "death-of-spouse",
+   11
   ],
   [
-   "death-of-spouse",
-   9
+   "grave",
+   10
   ],
   [
    "birth",
@@ -10477,6 +10477,20 @@
    "ahn": null
   },
   {
+   "kind": "marriage-of-child",
+   "year": "1886",
+   "cite": "Senj marriages 1859–1920 image 206 entry 16 — named as a parent of the bride: 6 September 1886: «Juraj Grandić», labourer, born at Baška and living at Senj, 50, a widower («Udovac»), and «Lucia Blažević», 25, unmarried, of Krivi Put house 9; parents «Frano Grandić» labourer and «Margareta rodj: Barbalić»; «Mijat Blažević» labourer and «Ante rodjena Pavelić»; witnesses Juraj Tomljanović, labourer, and Martin Lenac, mason; READ FROM THE IMAGE; ark 3:1:3QSQ-G99X-17P9",
+   "derived": false,
+   "via": null,
+   "viaName": "",
+   "where": "notes/senj-grandic-papic-2026-11-30.md",
+   "href": "https://github.com/daviddef/TheBlazevic/blob/main/notes/senj-grandic-papic-2026-11-30.md",
+   "indexOnly": false,
+   "slug": "ante-pavelic",
+   "name": "Ante Pavelic",
+   "ahn": null
+  },
+  {
    "kind": "death",
    "year": "1886",
    "cite": "Senj deaths 1859–1907 image 372 entry 30 — «Anton Blažević trgovac», 18 March 1886, aged 51, wife «Franjica Antonia»; READ FROM THE IMAGE; ark 3:1:3QSQ-G99X-1HSD",
@@ -10631,6 +10645,20 @@
    "ahn": null
   },
   {
+   "kind": "marriage-of-child",
+   "year": "1886",
+   "cite": "Senj marriages 1859–1920 image 206 entry 16 — named as a parent of the groom: 6 September 1886: «Juraj Grandić», labourer, born at Baška and living at Senj, 50, a widower («Udovac»), and «Lucia Blažević», 25, unmarried, of Krivi Put house 9; parents «Frano Grandić» labourer and «Margareta rodj: Barbalić»; «Mijat Blažević» labourer and «Ante rodjena Pavelić»; witnesses Juraj Tomljanović, labourer, and Martin Lenac, mason; READ FROM THE IMAGE; ark 3:1:3QSQ-G99X-17P9",
+   "derived": false,
+   "via": null,
+   "viaName": "",
+   "where": "notes/senj-grandic-papic-2026-11-30.md",
+   "href": "https://github.com/daviddef/TheBlazevic/blob/main/notes/senj-grandic-papic-2026-11-30.md",
+   "indexOnly": false,
+   "slug": "frano-franciscus-grandic",
+   "name": "Frano Franciscus Grandic",
+   "ahn": null
+  },
+  {
    "kind": "marriage",
    "year": "1886",
    "cite": "Krivi Put marriages 1871–1894 image 91 entry 14 — 25 July 1886: named as the groom: «Ivan Pavelić», 19, of Mrzli Dol 15, and «Marija Prpić», 21, of Krivi Put 147; parents Jandre Pavelić and Joka née Blažević; Šimun and Marta Prpić; READ FROM THE IMAGE; ark 3:1:3QSQ-G99X-5YQR",
@@ -10729,6 +10757,34 @@
    "ahn": null
   },
   {
+   "kind": "death-of-child",
+   "year": "1886",
+   "cite": "Senj deaths 1859–1907 image 372 entry 28 — named as the mother: 14 March 1886: «Vicenco Grandić», two months old, son of «Juraj Grandić», labourer, and his wife «Johana», Senj; cause «Catarrhus intestinorum»; buried at Sv. Vid on 16 March; READ FROM THE IMAGE; ark 3:1:3QSQ-G99X-1HSD",
+   "derived": false,
+   "via": null,
+   "viaName": "",
+   "where": "notes/senj-grandic-papic-2026-11-30.md",
+   "href": "https://github.com/daviddef/TheBlazevic/blob/main/notes/senj-grandic-papic-2026-11-30.md",
+   "indexOnly": false,
+   "slug": "joanna-basic",
+   "name": "Joanna Basic",
+   "ahn": null
+  },
+  {
+   "kind": "death",
+   "year": "1886",
+   "cite": "Senj deaths 1859–1907 image 373 entry 35 — named as the dead: 26 March 1886: «Johana Grandić», a wife, 37, her husband «Juraj Grandić», labourer, Senj; cause «Rheumatismus articulorum cum vitium cordis», rheumatism of the joints with a defect of the heart; buried at Sv. Vid on 28 March; READ FROM THE IMAGE; ark 3:1:3QS7-L99X-1HQ8",
+   "derived": false,
+   "via": null,
+   "viaName": "",
+   "where": "notes/senj-grandic-papic-2026-11-30.md",
+   "href": "https://github.com/daviddef/TheBlazevic/blob/main/notes/senj-grandic-papic-2026-11-30.md",
+   "indexOnly": false,
+   "slug": "joanna-basic",
+   "name": "Joanna Basic",
+   "ahn": null
+  },
+  {
    "kind": "baptism-of-child",
    "year": "1886",
    "cite": "Senj births 1878–1894 image 140 entry 97 — named as a parent: «Kate», born 27 October 1886, baptised 31 October, daughter of «Joso Spalj», labourer, and «Ana rodj: Prpić», Krivi Put house 152; READ FROM THE IMAGE; ark 3:1:3QSQ-G99X-1QDP",
@@ -10765,6 +10821,48 @@
    "viaName": "",
    "where": "notes/senj-births-1878-1894-person-pages-2026-11-30.md",
    "href": "https://github.com/daviddef/TheBlazevic/blob/main/notes/senj-births-1878-1894-person-pages-2026-11-30.md",
+   "indexOnly": false,
+   "slug": "jure-juraj-georgius-grandic",
+   "name": "Jure Juraj Georgius Grandic",
+   "ahn": null
+  },
+  {
+   "kind": "marriage",
+   "year": "1886",
+   "cite": "Senj marriages 1859–1920 image 206 entry 16 — named as the groom: 6 September 1886: «Juraj Grandić», labourer, born at Baška and living at Senj, 50, a widower («Udovac»), and «Lucia Blažević», 25, unmarried, of Krivi Put house 9; parents «Frano Grandić» labourer and «Margareta rodj: Barbalić»; «Mijat Blažević» labourer and «Ante rodjena Pavelić»; witnesses Juraj Tomljanović, labourer, and Martin Lenac, mason; READ FROM THE IMAGE; ark 3:1:3QSQ-G99X-17P9",
+   "derived": false,
+   "via": null,
+   "viaName": "",
+   "where": "notes/senj-grandic-papic-2026-11-30.md",
+   "href": "https://github.com/daviddef/TheBlazevic/blob/main/notes/senj-grandic-papic-2026-11-30.md",
+   "indexOnly": false,
+   "slug": "jure-juraj-georgius-grandic",
+   "name": "Jure Juraj Georgius Grandic",
+   "ahn": null
+  },
+  {
+   "kind": "death-of-child",
+   "year": "1886",
+   "cite": "Senj deaths 1859–1907 image 372 entry 28 — named as the father: 14 March 1886: «Vicenco Grandić», two months old, son of «Juraj Grandić», labourer, and his wife «Johana», Senj; cause «Catarrhus intestinorum»; buried at Sv. Vid on 16 March; READ FROM THE IMAGE; ark 3:1:3QSQ-G99X-1HSD",
+   "derived": false,
+   "via": null,
+   "viaName": "",
+   "where": "notes/senj-grandic-papic-2026-11-30.md",
+   "href": "https://github.com/daviddef/TheBlazevic/blob/main/notes/senj-grandic-papic-2026-11-30.md",
+   "indexOnly": false,
+   "slug": "jure-juraj-georgius-grandic",
+   "name": "Jure Juraj Georgius Grandic",
+   "ahn": null
+  },
+  {
+   "kind": "death-of-spouse",
+   "year": "1886",
+   "cite": "Senj deaths 1859–1907 image 373 entry 35 — named as her husband: 26 March 1886: «Johana Grandić», a wife, 37, her husband «Juraj Grandić», labourer, Senj; cause «Rheumatismus articulorum cum vitium cordis», rheumatism of the joints with a defect of the heart; buried at Sv. Vid on 28 March; READ FROM THE IMAGE; ark 3:1:3QS7-L99X-1HQ8",
+   "derived": false,
+   "via": null,
+   "viaName": "",
+   "where": "notes/senj-grandic-papic-2026-11-30.md",
+   "href": "https://github.com/daviddef/TheBlazevic/blob/main/notes/senj-grandic-papic-2026-11-30.md",
    "indexOnly": false,
    "slug": "jure-juraj-georgius-grandic",
    "name": "Jure Juraj Georgius Grandic",
@@ -10827,6 +10925,20 @@
    "ahn": null
   },
   {
+   "kind": "marriage",
+   "year": "1886",
+   "cite": "Senj marriages 1859–1920 image 206 entry 16 — named as the bride: 6 September 1886: «Juraj Grandić», labourer, born at Baška and living at Senj, 50, a widower («Udovac»), and «Lucia Blažević», 25, unmarried, of Krivi Put house 9; parents «Frano Grandić» labourer and «Margareta rodj: Barbalić»; «Mijat Blažević» labourer and «Ante rodjena Pavelić»; witnesses Juraj Tomljanović, labourer, and Martin Lenac, mason; READ FROM THE IMAGE; ark 3:1:3QSQ-G99X-17P9",
+   "derived": false,
+   "via": null,
+   "viaName": "",
+   "where": "notes/senj-grandic-papic-2026-11-30.md",
+   "href": "https://github.com/daviddef/TheBlazevic/blob/main/notes/senj-grandic-papic-2026-11-30.md",
+   "indexOnly": false,
+   "slug": "lucia-luce-lucija-blazevic",
+   "name": "Lucia Luce Lucija Blažević",
+   "ahn": null
+  },
+  {
    "kind": "baptism-of-child",
    "year": "1886",
    "cite": "Senj births 1878–1894 image 138 entry 76 — named as a parent: «Viktor», born 27 July 1886, baptised 12 August, son of «Mate Matijević», labourer, and «Luce rodj. Tomljanović», Senj; later notes record the marriage on 12 May 1919 to Katica Blažević, called his cousin («svojom sestričnom»), and the death at Opatija on 13 September 1973; READ FROM THE IMAGE; ark 3:1:3QS7-899X-17QC",
@@ -10852,6 +10964,20 @@
    "indexOnly": false,
    "slug": "mare-sojat",
    "name": "Mare Sojat",
+   "ahn": null
+  },
+  {
+   "kind": "marriage-of-child",
+   "year": "1886",
+   "cite": "Senj marriages 1859–1920 image 206 entry 16 — named as a parent of the groom: 6 September 1886: «Juraj Grandić», labourer, born at Baška and living at Senj, 50, a widower («Udovac»), and «Lucia Blažević», 25, unmarried, of Krivi Put house 9; parents «Frano Grandić» labourer and «Margareta rodj: Barbalić»; «Mijat Blažević» labourer and «Ante rodjena Pavelić»; witnesses Juraj Tomljanović, labourer, and Martin Lenac, mason; READ FROM THE IMAGE; ark 3:1:3QSQ-G99X-17P9",
+   "derived": false,
+   "via": null,
+   "viaName": "",
+   "where": "notes/senj-grandic-papic-2026-11-30.md",
+   "href": "https://github.com/daviddef/TheBlazevic/blob/main/notes/senj-grandic-papic-2026-11-30.md",
+   "indexOnly": false,
+   "slug": "margareta-barbalic",
+   "name": "Margareta Barbalic",
    "ahn": null
   },
   {
@@ -11034,6 +11160,20 @@
    "indexOnly": false,
    "slug": "matia-mathiam-georgiam-uroda",
    "name": "Matia (Mathiam Georgiam) Uroda",
+   "ahn": null
+  },
+  {
+   "kind": "marriage-of-child",
+   "year": "1886",
+   "cite": "Senj marriages 1859–1920 image 206 entry 16 — named as a parent of the bride: 6 September 1886: «Juraj Grandić», labourer, born at Baška and living at Senj, 50, a widower («Udovac»), and «Lucia Blažević», 25, unmarried, of Krivi Put house 9; parents «Frano Grandić» labourer and «Margareta rodj: Barbalić»; «Mijat Blažević» labourer and «Ante rodjena Pavelić»; witnesses Juraj Tomljanović, labourer, and Martin Lenac, mason; READ FROM THE IMAGE; ark 3:1:3QSQ-G99X-17P9",
+   "derived": false,
+   "via": null,
+   "viaName": "",
+   "where": "notes/senj-grandic-papic-2026-11-30.md",
+   "href": "https://github.com/daviddef/TheBlazevic/blob/main/notes/senj-grandic-papic-2026-11-30.md",
+   "indexOnly": false,
+   "slug": "meijat-blazevic",
+   "name": "Meijat Blažević",
    "ahn": null
   },
   {
@@ -14215,6 +14355,20 @@
    "ahn": null
   },
   {
+   "kind": "death-of-child",
+   "year": "1893",
+   "cite": "Senj deaths 1859–1907 image 477 entry 82 — named as the mother: 16 November 1893: «Vincenco Papić», four months old, parents «Stjepan Papić» and «Anka r. Fajdetić», Senj; a long-standing catarrh of the bowel; buried at Sv. Vid on 18 November; READ FROM THE IMAGE; ark 3:1:3QS7-899X-1459",
+   "derived": false,
+   "via": null,
+   "viaName": "",
+   "where": "notes/senj-grandic-papic-2026-11-30.md",
+   "href": "https://github.com/daviddef/TheBlazevic/blob/main/notes/senj-grandic-papic-2026-11-30.md",
+   "indexOnly": false,
+   "slug": "ane-fajdetic",
+   "name": "Ane \"Anica, Ankica\" Fajdetic",
+   "ahn": null
+  },
+  {
    "kind": "baptism-of-child",
    "year": "1893",
    "cite": "Senj births 1878–1894 image 246 entry 30 — named as a parent: «Klotilda Tonica», born 22 May 1893, baptised 28 May, daughter of «Joso Papić», labourer, and «Tonica rodj. Prpić», Senj; READ FROM THE IMAGE; ark 3:1:3QS7-L99X-1Q1Q",
@@ -14537,6 +14691,20 @@
    "ahn": null
   },
   {
+   "kind": "death-of-spouse",
+   "year": "1893",
+   "cite": "Senj deaths 1859–1907 image 477 entry 83 — named as her husband: 23 November 1893: «Vjekoslava pl. Vukelić», her husband «Petar pl. Vukelić», Senj; no age written; cause «Tumor utheri», a tumour of the womb; buried at Sv. Vid on 25 November; READ FROM THE IMAGE; ark 3:1:3QS7-899X-1459",
+   "derived": false,
+   "via": null,
+   "viaName": "",
+   "where": "notes/senj-grandic-papic-2026-11-30.md",
+   "href": "https://github.com/daviddef/TheBlazevic/blob/main/notes/senj-grandic-papic-2026-11-30.md",
+   "indexOnly": false,
+   "slug": "petar-vukelic",
+   "name": "Petar Vukelić",
+   "ahn": null
+  },
+  {
    "kind": "marriage-of-child",
    "year": "1893",
    "cite": "Krivi Put marriages 1871–1894 image 130 entry 13 — 30 July 1893: named as a parent of the groom: «Grga Prpić», 24, of Krivi Put 136, and «Marija Rončević», 19, of Krivi Put 46; parents Petar Prpić and the late Ana née Tomljanović; Josip Rončević and Kata née Krmpotić; READ FROM THE IMAGE; ark 3:1:3QS7-899X-5RWP",
@@ -14607,6 +14775,20 @@
    "ahn": null
   },
   {
+   "kind": "death-of-child",
+   "year": "1893",
+   "cite": "Senj deaths 1859–1907 image 477 entry 82 — named as the father: 16 November 1893: «Vincenco Papić», four months old, parents «Stjepan Papić» and «Anka r. Fajdetić», Senj; a long-standing catarrh of the bowel; buried at Sv. Vid on 18 November; READ FROM THE IMAGE; ark 3:1:3QS7-899X-1459",
+   "derived": false,
+   "via": null,
+   "viaName": "",
+   "where": "notes/senj-grandic-papic-2026-11-30.md",
+   "href": "https://github.com/daviddef/TheBlazevic/blob/main/notes/senj-grandic-papic-2026-11-30.md",
+   "indexOnly": false,
+   "slug": "stjepan-papic",
+   "name": "Stjepan \"Stipe\" Papić",
+   "ahn": null
+  },
+  {
    "kind": "marriage-of-child",
    "year": "1893",
    "cite": "Krivi Put marriages 1871–1894 image 132 entry 24 — 17 September 1893: named as a parent of the groom: «Marko Prpić», 30, of Mrzli Dol 34, and «Mandalena Blažević», 22, of Mrzli Dol 9; parents the late Stjepan Prpić and Lucija née Prpić; Josip Blažević and the late Marija née Blažević; READ FROM THE IMAGE; ark 3:1:3QSQ-G99X-5TP4",
@@ -14660,6 +14842,34 @@
    "indexOnly": false,
    "slug": "vicenco-marijan-papic",
    "name": "Vicenco Marijan Papić",
+   "ahn": null
+  },
+  {
+   "kind": "death",
+   "year": "1893",
+   "cite": "Senj deaths 1859–1907 image 477 entry 82 — named as the dead: 16 November 1893: «Vincenco Papić», four months old, parents «Stjepan Papić» and «Anka r. Fajdetić», Senj; a long-standing catarrh of the bowel; buried at Sv. Vid on 18 November; READ FROM THE IMAGE; ark 3:1:3QS7-899X-1459",
+   "derived": false,
+   "via": null,
+   "viaName": "",
+   "where": "notes/senj-grandic-papic-2026-11-30.md",
+   "href": "https://github.com/daviddef/TheBlazevic/blob/main/notes/senj-grandic-papic-2026-11-30.md",
+   "indexOnly": false,
+   "slug": "vincenco-papic",
+   "name": "Vincenco Papić",
+   "ahn": null
+  },
+  {
+   "kind": "death",
+   "year": "1893",
+   "cite": "Senj deaths 1859–1907 image 477 entry 83 — named as the dead: 23 November 1893: «Vjekoslava pl. Vukelić», her husband «Petar pl. Vukelić», Senj; no age written; cause «Tumor utheri», a tumour of the womb; buried at Sv. Vid on 25 November; READ FROM THE IMAGE; ark 3:1:3QS7-899X-1459",
+   "derived": false,
+   "via": null,
+   "viaName": "",
+   "where": "notes/senj-grandic-papic-2026-11-30.md",
+   "href": "https://github.com/daviddef/TheBlazevic/blob/main/notes/senj-grandic-papic-2026-11-30.md",
+   "indexOnly": false,
+   "slug": "vjekoslava-pulanic",
+   "name": "Vjekoslava \"Lojza\" Pulanic",
    "ahn": null
   },
   {
@@ -23139,6 +23349,17 @@
      "indexOnly": false
     },
     {
+     "kind": "death-of-child",
+     "year": "1893",
+     "cite": "Senj deaths 1859–1907 image 477 entry 82 — named as the father: 16 November 1893: «Vincenco Papić», four months old, parents «Stjepan Papić» and «Anka r. Fajdetić», Senj; a long-standing catarrh of the bowel; buried at Sv. Vid on 18 November; READ FROM THE IMAGE; ark 3:1:3QS7-899X-1459",
+     "derived": false,
+     "via": null,
+     "viaName": "",
+     "where": "notes/senj-grandic-papic-2026-11-30.md",
+     "href": "https://github.com/daviddef/TheBlazevic/blob/main/notes/senj-grandic-papic-2026-11-30.md",
+     "indexOnly": false
+    },
+    {
      "kind": "marriage-of-child",
      "year": "1915",
      "cite": "Senj marriages 1859–1920 image 340 entry 3 — 14 February 1915: named as a parent of the bride: «Lončarić Vjenceslav», mason, born 15 September 1891, and «Papić Božica», born 6 December 1891, tobacco-factory worker; parents Mate Lončarić and Vinka née Lenac; Stipan Papić and Anica née Fajdetić; READ FROM THE IMAGE; ark 3:1:3QS7-L99X-17RT",
@@ -23161,7 +23382,7 @@
      "indexOnly": false
     }
    ],
-   "direct": 7,
+   "direct": 8,
    "derived": 0
   },
   "ane-fajdetic": {
@@ -23225,6 +23446,17 @@
      "indexOnly": false
     },
     {
+     "kind": "death-of-child",
+     "year": "1893",
+     "cite": "Senj deaths 1859–1907 image 477 entry 82 — named as the mother: 16 November 1893: «Vincenco Papić», four months old, parents «Stjepan Papić» and «Anka r. Fajdetić», Senj; a long-standing catarrh of the bowel; buried at Sv. Vid on 18 November; READ FROM THE IMAGE; ark 3:1:3QS7-899X-1459",
+     "derived": false,
+     "via": null,
+     "viaName": "",
+     "where": "notes/senj-grandic-papic-2026-11-30.md",
+     "href": "https://github.com/daviddef/TheBlazevic/blob/main/notes/senj-grandic-papic-2026-11-30.md",
+     "indexOnly": false
+    },
+    {
      "kind": "marriage-of-child",
      "year": "1915",
      "cite": "Senj marriages 1859–1920 image 340 entry 3 — 14 February 1915: named as a parent of the bride: «Lončarić Vjenceslav», mason, born 15 September 1891, and «Papić Božica», born 6 December 1891, tobacco-factory worker; parents Mate Lončarić and Vinka née Lenac; Stipan Papić and Anica née Fajdetić; READ FROM THE IMAGE; ark 3:1:3QS7-L99X-17RT",
@@ -23247,7 +23479,7 @@
      "indexOnly": false
     }
    ],
-   "direct": 7,
+   "direct": 8,
    "derived": 0
   },
   "marija-prpic-2": {
@@ -23482,6 +23714,39 @@
      "indexOnly": false
     },
     {
+     "kind": "marriage",
+     "year": "1886",
+     "cite": "Senj marriages 1859–1920 image 206 entry 16 — named as the groom: 6 September 1886: «Juraj Grandić», labourer, born at Baška and living at Senj, 50, a widower («Udovac»), and «Lucia Blažević», 25, unmarried, of Krivi Put house 9; parents «Frano Grandić» labourer and «Margareta rodj: Barbalić»; «Mijat Blažević» labourer and «Ante rodjena Pavelić»; witnesses Juraj Tomljanović, labourer, and Martin Lenac, mason; READ FROM THE IMAGE; ark 3:1:3QSQ-G99X-17P9",
+     "derived": false,
+     "via": null,
+     "viaName": "",
+     "where": "notes/senj-grandic-papic-2026-11-30.md",
+     "href": "https://github.com/daviddef/TheBlazevic/blob/main/notes/senj-grandic-papic-2026-11-30.md",
+     "indexOnly": false
+    },
+    {
+     "kind": "death-of-child",
+     "year": "1886",
+     "cite": "Senj deaths 1859–1907 image 372 entry 28 — named as the father: 14 March 1886: «Vicenco Grandić», two months old, son of «Juraj Grandić», labourer, and his wife «Johana», Senj; cause «Catarrhus intestinorum»; buried at Sv. Vid on 16 March; READ FROM THE IMAGE; ark 3:1:3QSQ-G99X-1HSD",
+     "derived": false,
+     "via": null,
+     "viaName": "",
+     "where": "notes/senj-grandic-papic-2026-11-30.md",
+     "href": "https://github.com/daviddef/TheBlazevic/blob/main/notes/senj-grandic-papic-2026-11-30.md",
+     "indexOnly": false
+    },
+    {
+     "kind": "death-of-spouse",
+     "year": "1886",
+     "cite": "Senj deaths 1859–1907 image 373 entry 35 — named as her husband: 26 March 1886: «Johana Grandić», a wife, 37, her husband «Juraj Grandić», labourer, Senj; cause «Rheumatismus articulorum cum vitium cordis», rheumatism of the joints with a defect of the heart; buried at Sv. Vid on 28 March; READ FROM THE IMAGE; ark 3:1:3QS7-L99X-1HQ8",
+     "derived": false,
+     "via": null,
+     "viaName": "",
+     "where": "notes/senj-grandic-papic-2026-11-30.md",
+     "href": "https://github.com/daviddef/TheBlazevic/blob/main/notes/senj-grandic-papic-2026-11-30.md",
+     "indexOnly": false
+    },
+    {
      "kind": "baptism-of-child",
      "year": "1887",
      "cite": "Senj births 1878–1894 image 150 entry 53 — 7 August 1887: named as a parent: born 25 July 1887, baptised 7 August 1887, «Ivan Frane», son of Jure Grandić, a road man, and Luce née Blažević, Senj; pencilled over the name: a cross and 28 January 1891; READ FROM THE IMAGE; ark 3:1:3QS7-899X-1QLX",
@@ -23570,7 +23835,7 @@
      "indexOnly": false
     }
    ],
-   "direct": 7,
+   "direct": 10,
    "derived": 5
   },
   "frano-franciscus-grandic": {
@@ -23588,9 +23853,20 @@
      "where": "notes/senj-books-matching-2026-11-27.md",
      "href": "https://github.com/daviddef/TheBlazevic/blob/main/notes/senj-books-matching-2026-11-27.md",
      "indexOnly": false
+    },
+    {
+     "kind": "marriage-of-child",
+     "year": "1886",
+     "cite": "Senj marriages 1859–1920 image 206 entry 16 — named as a parent of the groom: 6 September 1886: «Juraj Grandić», labourer, born at Baška and living at Senj, 50, a widower («Udovac»), and «Lucia Blažević», 25, unmarried, of Krivi Put house 9; parents «Frano Grandić» labourer and «Margareta rodj: Barbalić»; «Mijat Blažević» labourer and «Ante rodjena Pavelić»; witnesses Juraj Tomljanović, labourer, and Martin Lenac, mason; READ FROM THE IMAGE; ark 3:1:3QSQ-G99X-17P9",
+     "derived": false,
+     "via": null,
+     "viaName": "",
+     "where": "notes/senj-grandic-papic-2026-11-30.md",
+     "href": "https://github.com/daviddef/TheBlazevic/blob/main/notes/senj-grandic-papic-2026-11-30.md",
+     "indexOnly": false
     }
    ],
-   "direct": 1,
+   "direct": 2,
    "derived": 0
   },
   "margareta-barbalic": {
@@ -23608,9 +23884,20 @@
      "where": "notes/senj-books-matching-2026-11-27.md",
      "href": "https://github.com/daviddef/TheBlazevic/blob/main/notes/senj-books-matching-2026-11-27.md",
      "indexOnly": false
+    },
+    {
+     "kind": "marriage-of-child",
+     "year": "1886",
+     "cite": "Senj marriages 1859–1920 image 206 entry 16 — named as a parent of the groom: 6 September 1886: «Juraj Grandić», labourer, born at Baška and living at Senj, 50, a widower («Udovac»), and «Lucia Blažević», 25, unmarried, of Krivi Put house 9; parents «Frano Grandić» labourer and «Margareta rodj: Barbalić»; «Mijat Blažević» labourer and «Ante rodjena Pavelić»; witnesses Juraj Tomljanović, labourer, and Martin Lenac, mason; READ FROM THE IMAGE; ark 3:1:3QSQ-G99X-17P9",
+     "derived": false,
+     "via": null,
+     "viaName": "",
+     "where": "notes/senj-grandic-papic-2026-11-30.md",
+     "href": "https://github.com/daviddef/TheBlazevic/blob/main/notes/senj-grandic-papic-2026-11-30.md",
+     "indexOnly": false
     }
    ],
-   "direct": 1,
+   "direct": 2,
    "derived": 0
   },
   "joanna-basic": {
@@ -23660,6 +23947,28 @@
      "viaName": "",
      "where": "notes/senj-births-1878-1894-person-pages-2026-11-30.md",
      "href": "https://github.com/daviddef/TheBlazevic/blob/main/notes/senj-births-1878-1894-person-pages-2026-11-30.md",
+     "indexOnly": false
+    },
+    {
+     "kind": "death-of-child",
+     "year": "1886",
+     "cite": "Senj deaths 1859–1907 image 372 entry 28 — named as the mother: 14 March 1886: «Vicenco Grandić», two months old, son of «Juraj Grandić», labourer, and his wife «Johana», Senj; cause «Catarrhus intestinorum»; buried at Sv. Vid on 16 March; READ FROM THE IMAGE; ark 3:1:3QSQ-G99X-1HSD",
+     "derived": false,
+     "via": null,
+     "viaName": "",
+     "where": "notes/senj-grandic-papic-2026-11-30.md",
+     "href": "https://github.com/daviddef/TheBlazevic/blob/main/notes/senj-grandic-papic-2026-11-30.md",
+     "indexOnly": false
+    },
+    {
+     "kind": "death",
+     "year": "1886",
+     "cite": "Senj deaths 1859–1907 image 373 entry 35 — named as the dead: 26 March 1886: «Johana Grandić», a wife, 37, her husband «Juraj Grandić», labourer, Senj; cause «Rheumatismus articulorum cum vitium cordis», rheumatism of the joints with a defect of the heart; buried at Sv. Vid on 28 March; READ FROM THE IMAGE; ark 3:1:3QS7-L99X-1HQ8",
+     "derived": false,
+     "via": null,
+     "viaName": "",
+     "where": "notes/senj-grandic-papic-2026-11-30.md",
+     "href": "https://github.com/daviddef/TheBlazevic/blob/main/notes/senj-grandic-papic-2026-11-30.md",
      "indexOnly": false
     },
     {
@@ -23718,7 +24027,7 @@
      "indexOnly": false
     }
    ],
-   "direct": 4,
+   "direct": 6,
    "derived": 5
   },
   "toma-tomljanovic": {
@@ -25673,6 +25982,17 @@
      "indexOnly": false
     },
     {
+     "kind": "death-of-spouse",
+     "year": "1893",
+     "cite": "Senj deaths 1859–1907 image 477 entry 83 — named as her husband: 23 November 1893: «Vjekoslava pl. Vukelić», her husband «Petar pl. Vukelić», Senj; no age written; cause «Tumor utheri», a tumour of the womb; buried at Sv. Vid on 25 November; READ FROM THE IMAGE; ark 3:1:3QS7-899X-1459",
+     "derived": false,
+     "via": null,
+     "viaName": "",
+     "where": "notes/senj-grandic-papic-2026-11-30.md",
+     "href": "https://github.com/daviddef/TheBlazevic/blob/main/notes/senj-grandic-papic-2026-11-30.md",
+     "indexOnly": false
+    },
+    {
      "kind": "marriage-of-child",
      "year": "1907",
      "cite": "Senj marriages 1859–1920 image 299 entry 30, 4 November 1907: the groom Zvonimir Vukelić, his parents «Vukelić pl. Petar gostioničar, i † Vjekoslava Pulanić», the bride Milka Papić; READ FROM THE IMAGE; ark 3:1:3QS7-L99X-175J",
@@ -25717,7 +26037,7 @@
      "indexOnly": false
     }
    ],
-   "direct": 8,
+   "direct": 9,
    "derived": 2
   },
   "vjekoslava-pulanic": {
@@ -25792,6 +26112,17 @@
      "indexOnly": false
     },
     {
+     "kind": "death",
+     "year": "1893",
+     "cite": "Senj deaths 1859–1907 image 477 entry 83 — named as the dead: 23 November 1893: «Vjekoslava pl. Vukelić», her husband «Petar pl. Vukelić», Senj; no age written; cause «Tumor utheri», a tumour of the womb; buried at Sv. Vid on 25 November; READ FROM THE IMAGE; ark 3:1:3QS7-899X-1459",
+     "derived": false,
+     "via": null,
+     "viaName": "",
+     "where": "notes/senj-grandic-papic-2026-11-30.md",
+     "href": "https://github.com/daviddef/TheBlazevic/blob/main/notes/senj-grandic-papic-2026-11-30.md",
+     "indexOnly": false
+    },
+    {
      "kind": "marriage-of-child",
      "year": "1907",
      "cite": "Senj marriages 1859–1920 image 299 entry 30, 4 November 1907: the groom Zvonimir Vukelić, his parents «Vukelić pl. Petar gostioničar, i † Vjekoslava Pulanić», the bride Milka Papić; READ FROM THE IMAGE; ark 3:1:3QS7-L99X-175J",
@@ -25836,7 +26167,7 @@
      "indexOnly": false
     }
    ],
-   "direct": 8,
+   "direct": 9,
    "derived": 2
   },
   "melchior-drnjevic": {
@@ -37160,6 +37491,17 @@
    "ahn": null,
    "rows": [
     {
+     "kind": "marriage",
+     "year": "1886",
+     "cite": "Senj marriages 1859–1920 image 206 entry 16 — named as the bride: 6 September 1886: «Juraj Grandić», labourer, born at Baška and living at Senj, 50, a widower («Udovac»), and «Lucia Blažević», 25, unmarried, of Krivi Put house 9; parents «Frano Grandić» labourer and «Margareta rodj: Barbalić»; «Mijat Blažević» labourer and «Ante rodjena Pavelić»; witnesses Juraj Tomljanović, labourer, and Martin Lenac, mason; READ FROM THE IMAGE; ark 3:1:3QSQ-G99X-17P9",
+     "derived": false,
+     "via": null,
+     "viaName": "",
+     "where": "notes/senj-grandic-papic-2026-11-30.md",
+     "href": "https://github.com/daviddef/TheBlazevic/blob/main/notes/senj-grandic-papic-2026-11-30.md",
+     "indexOnly": false
+    },
+    {
      "kind": "baptism-of-child",
      "year": "1887",
      "cite": "Senj births 1878–1894 image 150 entry 53 — 7 August 1887: named as a parent: born 25 July 1887, baptised 7 August 1887, «Ivan Frane», son of Jure Grandić, a road man, and Luce née Blažević, Senj; pencilled over the name: a cross and 28 January 1891; READ FROM THE IMAGE; ark 3:1:3QS7-899X-1QLX",
@@ -37193,7 +37535,7 @@
      "indexOnly": false
     }
    ],
-   "direct": 3,
+   "direct": 4,
    "derived": 0
   },
   "ivan-blazevic-3": {
@@ -38472,6 +38814,66 @@
      "viaName": "",
      "where": "notes/senj-births-1878-1894-person-pages-2026-11-30.md",
      "href": "https://github.com/daviddef/TheBlazevic/blob/main/notes/senj-births-1878-1894-person-pages-2026-11-30.md",
+     "indexOnly": false
+    }
+   ],
+   "direct": 1,
+   "derived": 0
+  },
+  "meijat-blazevic": {
+   "slug": "meijat-blazevic",
+   "name": "Meijat Blažević",
+   "ahn": null,
+   "rows": [
+    {
+     "kind": "marriage-of-child",
+     "year": "1886",
+     "cite": "Senj marriages 1859–1920 image 206 entry 16 — named as a parent of the bride: 6 September 1886: «Juraj Grandić», labourer, born at Baška and living at Senj, 50, a widower («Udovac»), and «Lucia Blažević», 25, unmarried, of Krivi Put house 9; parents «Frano Grandić» labourer and «Margareta rodj: Barbalić»; «Mijat Blažević» labourer and «Ante rodjena Pavelić»; witnesses Juraj Tomljanović, labourer, and Martin Lenac, mason; READ FROM THE IMAGE; ark 3:1:3QSQ-G99X-17P9",
+     "derived": false,
+     "via": null,
+     "viaName": "",
+     "where": "notes/senj-grandic-papic-2026-11-30.md",
+     "href": "https://github.com/daviddef/TheBlazevic/blob/main/notes/senj-grandic-papic-2026-11-30.md",
+     "indexOnly": false
+    }
+   ],
+   "direct": 1,
+   "derived": 0
+  },
+  "ante-pavelic": {
+   "slug": "ante-pavelic",
+   "name": "Ante Pavelic",
+   "ahn": null,
+   "rows": [
+    {
+     "kind": "marriage-of-child",
+     "year": "1886",
+     "cite": "Senj marriages 1859–1920 image 206 entry 16 — named as a parent of the bride: 6 September 1886: «Juraj Grandić», labourer, born at Baška and living at Senj, 50, a widower («Udovac»), and «Lucia Blažević», 25, unmarried, of Krivi Put house 9; parents «Frano Grandić» labourer and «Margareta rodj: Barbalić»; «Mijat Blažević» labourer and «Ante rodjena Pavelić»; witnesses Juraj Tomljanović, labourer, and Martin Lenac, mason; READ FROM THE IMAGE; ark 3:1:3QSQ-G99X-17P9",
+     "derived": false,
+     "via": null,
+     "viaName": "",
+     "where": "notes/senj-grandic-papic-2026-11-30.md",
+     "href": "https://github.com/daviddef/TheBlazevic/blob/main/notes/senj-grandic-papic-2026-11-30.md",
+     "indexOnly": false
+    }
+   ],
+   "direct": 1,
+   "derived": 0
+  },
+  "vincenco-papic": {
+   "slug": "vincenco-papic",
+   "name": "Vincenco Papić",
+   "ahn": null,
+   "rows": [
+    {
+     "kind": "death",
+     "year": "1893",
+     "cite": "Senj deaths 1859–1907 image 477 entry 82 — named as the dead: 16 November 1893: «Vincenco Papić», four months old, parents «Stjepan Papić» and «Anka r. Fajdetić», Senj; a long-standing catarrh of the bowel; buried at Sv. Vid on 18 November; READ FROM THE IMAGE; ark 3:1:3QS7-899X-1459",
+     "derived": false,
+     "via": null,
+     "viaName": "",
+     "where": "notes/senj-grandic-papic-2026-11-30.md",
+     "href": "https://github.com/daviddef/TheBlazevic/blob/main/notes/senj-grandic-papic-2026-11-30.md",
      "indexOnly": false
     }
    ],

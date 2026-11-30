@@ -71,7 +71,8 @@ Nothing is added to the tree. Each is listed as found, with the parents' pages.
   carries them: image 45 entry 30 (josip-prpic and josip-prpic-6), image 249 entry
   48 (vicenco-marijan-papic and vincenco-papic) and image 255 entry 6
   (josip-anton-blazevic and joso-blazevic-3). Whether each pair is one person is for
-  the tree owner.
+  the tree owner. The death of the 1893 Papić infant has since been read
+  (notes/senj-grandic-papic-2026-11-30.md).
 - Image 224 entry 80 against ivan-perpic-2: the register has the mother «Stana
   rodjena Prpić» at Krivi Put 164; the tree has Ruža Prpić, house 136, and a year
   only. Not attached.
@@ -96,6 +97,5 @@ Nothing is added to the tree. Each is listed as found, with the parents' pages.
   of birth, earlier than the baptism written.
 - The register enters image 245 entry 26 as «Marijan», a son; the tree has Marijam,
   a daughter.
-- The tree has one Jure Grandić, born 1836, with a child by Johana née Bašić
-  baptised in January 1886 and one by Lucija née Blažević baptised in July 1887.
-  Nothing is changed.
+- Settled later the same day: the one Jure Grandić of the tree is one man, widowed in March 1886 and married
+  again that September (notes/senj-grandic-papic-2026-11-30.md).
