@@ -29,6 +29,9 @@ the same set of results.
 | Josip | bapt. **1890** | 18 MAR 1890 | index gives no day |
 | Božica Tonka | born **9 Dec 1891**, bapt. 13 Dec | 9 DEC 1891 | agrees to the day |
 
+*30 November 2026:* Anica and Božica have now been read from the images (Senj births 1878–1894, images 165 and 226).
+Anica was born 25 May and baptised **3 June** 1888: the index date of 3 July is one month late.
+
 ## The disagreement
 
 **Milka Lucia Papić is ahnentafel 3** — Hedviga's mother, and after Hedviga the

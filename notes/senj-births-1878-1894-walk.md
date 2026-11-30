@@ -82,7 +82,7 @@ The matching was done by a script on names and dates, using the Atlas's spelling
 | [Ana Babić](/people/ana-babic/) | 194 / 13 | 10 February 1890 | Ana; Tone Babić; Tereza rodj Prpić | one parent |
 | [Mate Blažević](/people/mate-blazevic-3/) | 194 / 15 | 19 February 1890 | Mate; Ivan Blažević; Marija rod Tomljanović | both parents |
 | [Ginro Babic](/people/ginro-babic/) | 197 / 35 | 16 April 1890 | Juraj; Karolina Škofa | full date; given name differs |
-| [Francika Biljan](/people/francika-biljan/) | 200 / 55 | 8 July 1890 | Francika Johana; Luce udova Biljan rodj: Kalnar | full date |
+| [Francika Biljan](/people/francika-biljan/) | 200 / 55 | 8 July 1890 | Francika Johana; Luce udova Biljan rodj: Malnar | full date |
 | [Kate Prpic](/people/kate-prpic-2/) | 204 / 86 | 1 November 1890 | Kate; Stipan Prpić; Luce rodj. Šojat | both parents |
 | [Ana Kermpotic](/people/ana-kermpotic/) | 219 / 50 | 8 July 1891 | Ana; Jakov Krmpotić; Lucija rodj: Prpić | both parents |
 | [Antonius Joannes "Antun" Kosina](/people/antonius-joannes-kosina/) | 221 / 63 | 13 May 1891 | Antonius, / Joannes; Martinus Kosina; Angelica Boras | full date |

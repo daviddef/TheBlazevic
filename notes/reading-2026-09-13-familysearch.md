@@ -76,7 +76,8 @@ which is the same pattern the 1885 baptisms showed.
              domicilium Senj · R.K. · b. 1883, 13/1 · neoženjen
     Bride    Milka Papić, radnica u tvornici duhana         tobacco-factory worker
              domicilium Senj · R.K. · b. 1886, 9/10 · neudana
-    Groom's parents   Vukelić pl. Petar, gostioničar, i †Vjekoslava Putnik(?), R.k.
+    Groom's parents   Vukelić pl. Petar, gostioničar, i †Vjekoslava Pulanić, R.k.
+                      (surname misread on 13 September; read again 30 November 2026)
     Bride's parents   Joso Papić, gostioničar, i Tonka rodj. Prpić
     Witnesses         Koloman pl. Vukelić, meštar u tvornici duhana, R.k.
                       Franjo Olivieri, trgovac
