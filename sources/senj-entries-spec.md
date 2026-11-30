@@ -72,3 +72,30 @@ target, cover, blank or second exposure). Until then the search-register row say
 - Entry numbers run on from image to image (the scribe's numbers continue; an irregular number is zoomed, copied and noted, never renumbered).
 - Born/baptised dates run on in order within a page; an out-of-order date is zoomed and noted.
 - No cell holds a guess. No `?`.
+
+## Senj births 1878–1894 (`9R2D-JWL`): the Croatian printed table (added 30 November 2026)
+
+Same table file shape, same columns, same rules. One opening carries about eight entries under these printed headings, left to right:
+
+| printed heading | column |
+|---|---|
+| Broj tekući | `entry` (without the stop: `9`) |
+| kad se je rodio / kad je kršćen | `born` / `baptised` (ISO) |
+| Krštenik: ime mu | `child` |
+| je li zakonit ili nezakonit | `legit`, as written (`zakonit`, `zakonita`, `nezakonit`…) |
+| Roditeljima ime, prezime, stališ njihov | `parents` (the whole cell), then `father`, `mother` (as written, with `rodj.` and the maiden name), `occupation` |
+| vjera jim | `religion`, as written (`rim. kat.`) |
+| mjesto gdje stanuju i pod kojim kućnim brojem | `house` |
+| Ime, prezime, vjera i stališ njegovih kumova | `godparents` |
+| Ime, prezime, služba onoga koj ga je krstio | `baptiser` |
+| Opazke | `obs` |
+
+- **Margins and pencil.** Everything written beside an entry goes into `obs`: the Opazke column, pencil or later-hand writing under the child's name or in the
+  parents' cell (a cross and a date, `pozakonjen`, a legitimating father, a marriage or death note), slips pasted over the page. Mark each with `[later hand]`
+  when it is, and say where it stands (`under the name:`, `parents cell:`, `slip:`). Copy long notes in full: they are the most useful part of this book.
+- A legitimating father written into a row is copied into `obs`, not into `father` (the `father` cell holds what the entry itself gave at baptism).
+- **Living people.** The children here were born 1878–1894. A later note may name somebody born after about 1940 (a grandchild, an applicant for a certificate).
+  Do not copy such a name: write `[name not copied]` and say why in `note`.
+- A year heading written across the table (`Godina 1879`) is noted on the ledger line. Entry numbers start again each year.
+- The last openings of the book are in another hand and may repeat or restart a year: read them as they stand, copy the numbers and dates written, and say in
+  `note` if an entry looks like one already seen earlier in the book. Do not drop it.
