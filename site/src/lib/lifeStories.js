@@ -117,12 +117,12 @@ Both her father and her godfather are *trhonoše* — men who carried other peop
 **Date:** **4 *studenoga* (November) 1907**, Senj.
 **Groom:** Zvonimir M. Vukelić, *gostioničarski pomoćnik* — innkeeper's assistant. Born 13 January 1883. Bachelor.
 **Bride:** Milka Papić, ***radnica u tvornici duhana*** — a worker in the tobacco factory. Born 9 October 1886. Unmarried.
-**His parents:** Vukelić *pl.* Petar, *gostioničar* — innkeeper — and **† Vjekoslava**, surname read as Putnić (possibly Putinić — not settled). **The dagger stands before Vjekoslava, not before Petar:** it is the *mother* who was dead in 1907.
+**His parents:** Vukelić *pl.* Petar, *gostioničar* — innkeeper — and **† Vjekoslava Pulanić**. **The dagger stands before Vjekoslava, not before Petar:** it is the *mother* who was dead in 1907.
 **Her parents:** Joso Papić, *gostioničar*, and Tonka *rođ.* Prpić.
 **Witnesses:** Koloman *pl.* Vukelić, ***meštar u tvornici duhana*** — **master** in the tobacco factory, not a broker — and Franjo Olivieri, *trgovac*, merchant.
 **Banns:** married by **episcopal dispensation**, with the banns read once — on **3 November**, the day before the wedding — instead of the usual three times.
 
-**Read again at full resolution, 13 September 2026 — and three things on this table changed.** The copy held in the tree is **960 pixels** wide; the same opening was fetched from FamilySearch at **5,812 × 4,273** (image 299, 3:1:3QS7-L99X-175J). This page had Petar Vukelić *marked deceased* and his wife as **Vica**. The register reads “Vukelić pl. Petar gostioničar, i † Vjekoslava Putnić” — the cross belongs to **Vjekoslava**, and her name is not Vica. And Koloman was called a *broker* here; the word is ***meštar***, master — a grade this archive already maps on [the factory ladder](${u("/work/")}).
+**Read again at full resolution, 13 September 2026 — and three things on this table changed.** The copy held in the tree is **960 pixels** wide; the same opening was fetched from FamilySearch at **5,812 × 4,273** (image 299, 3:1:3QS7-L99X-175J). This page had Petar Vukelić *marked deceased* and his wife as **Vica**. The register reads “Vukelić pl. Petar gostioničar, i † Vjekoslava Pulanić” — the cross belongs to **Vjekoslava**, and her name is not Vica. (Her surname was misread here on 13 September and corrected on 30 November.) And Koloman was called a *broker* here; the word is ***meštar***, master — a grade this archive already maps on [the factory ladder](${u("/work/")}).
 
 **What did not change:** both Vukelić men carry *pl.*, Milka is already a tobacco-factory worker in 1907, and her birth is written “1886, 9/10” — which her 1920 entry repeats as “9/X”, thirteen years apart in two different hands. [What changed →](${u("/corrections/")})
 

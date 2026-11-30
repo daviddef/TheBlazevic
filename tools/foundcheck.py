@@ -43,6 +43,17 @@ FOUND = os.path.join(ROOT, "sources", "found.psv")
 # Rows that have been looked at by a person and settled. A found.psv row is
 # listed here with the reason it is NOT the tree person it resembles.
 SETTLED = {
+    # 30 November 2026, children of couples in the tree, read in the Senj births 1878-94.
+    "Ivan Petar Krmpotić born Senj May 1892":
+        "the candidates are a Pavelić, a Kalanj and a Perpić; this child is a son of Anton Krmpotić and Marija née Perpić. Settled on the register: the page was read at full size on 30 November 2026",
+    "Ivan Glavičić born Senj December 1893":
+        "the candidates carry other surnames; this child is a son of Blaž Glavičić and Roža née Babić. Settled on the register: the page was read at full size on 30 November 2026",
+    "Josip Grandić born Senj March 1879":
+        "the candidates are a Prpić born 1880; this child is a son of Juraj Grandić and Johana née Bašić. Settled on the register: the page was read at full size on 30 November 2026",
+    "Stjepan Ljudevit Matijević born Senj August 1888":
+        "the candidate is a Žubrinić; this child is a son of Mate Matijević and Luce née Tomljanović. Settled on the register: the page was read at full size on 30 November 2026",
+    "Antonija Julijana Matijević born Senj January 1894":
+        "the candidates are women named Pavelić; this child is a daughter of Mate Matijević and Lucija née Tomljanović. Settled on the register: the page was read at full size on 30 November 2026",
     # 28 November 2026, children read in the Otočac birth books.
     "Barbara Babić of 1844":
         "resembles Barbara Gerčević born November 1845, a different surname and parents",

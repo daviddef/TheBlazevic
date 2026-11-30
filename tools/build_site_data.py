@@ -315,6 +315,15 @@ def redacted_notes(p):
     return notes
 
 
+# The tree titles one source after the person who holds the DNA-linked tree it came from. The source is cited; the
+# person is not named (David, 30 November 2026).
+DNA_OWNER = re.compile(r"^.+? DNA(?= —)")
+
+
+def unnamed(source):
+    return DNA_OWNER.sub("DNA-linked family tree", source) if isinstance(source, str) else source
+
+
 def person(p, ahn=None):
     b, d = born(p), died(p)
     bur, chr_ = ev(p, "burial") or {}, ev(p, "christening") or ev(p, "baptism") or {}
@@ -331,7 +340,7 @@ def person(p, ahn=None):
             for o in occs if (o.get("detail") or o.get("place"))
         ],
         "byear": year(b.get("date", "")), "dyear": year(d.get("date", "")),
-        "sources": p["sources"][:6],
+        "sources": [unnamed(x) for x in p["sources"][:6]],
         "notes": redacted_notes(p),
         "events": [
             {"kind": e["kind"], "date": e.get("date", ""), "place": e.get("place", ""),
