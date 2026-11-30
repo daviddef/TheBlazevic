@@ -4,58 +4,2961 @@
  "first": 1,
  "last": 269,
  "images": {
+  "1": {
+   "kind": "slate",
+   "entries": 0,
+   "first": null,
+   "last": null,
+   "pages": "",
+   "note": "Film number slate 2100016",
+   "passes": [
+    "1"
+   ]
+  },
+  "2": {
+   "kind": "blank",
+   "entries": 0,
+   "first": null,
+   "last": null,
+   "pages": "",
+   "note": "Blank film frame",
+   "passes": [
+    "1"
+   ]
+  },
+  "3": {
+   "kind": "target",
+   "entries": 0,
+   "first": null,
+   "last": null,
+   "pages": "",
+   "note": "Resolution target",
+   "passes": [
+    "1"
+   ]
+  },
+  "4": {
+   "kind": "slate",
+   "entries": 0,
+   "first": null,
+   "last": null,
+   "pages": "",
+   "note": "Start card, roll 122, Hrvatski državni arhiv",
+   "passes": [
+    "1"
+   ]
+  },
+  "5": {
+   "kind": "slate",
+   "entries": 0,
+   "first": null,
+   "last": null,
+   "pages": "",
+   "note": "Title card: Hrvatski državni arhiv, filmed 23 October 1996; župa Senj, matična knjiga rođenih 1878-1894, item 1",
+   "passes": [
+    "1"
+   ]
+  },
+  "6": {
+   "kind": "target",
+   "entries": 0,
+   "first": null,
+   "last": null,
+   "pages": "",
+   "note": "Resolution target",
+   "passes": [
+    "1"
+   ]
+  },
+  "7": {
+   "kind": "cover",
+   "entries": 0,
+   "first": null,
+   "last": null,
+   "pages": "",
+   "note": "Cover label: Matica krštenih župe grada Senj od godine 1878. do godine 1894. Svezak VI.; archive label Povijesni arhiv Rijeka 275 (K4) 499",
+   "passes": [
+    "1"
+   ]
+  },
+  "8": {
+   "kind": "endpaper",
+   "entries": 0,
+   "first": null,
+   "last": null,
+   "pages": "",
+   "note": "Inside cover with the archive's label: matična knjiga rođenih 1878-1894, Senj, inv. br. VI.(499)",
+   "passes": [
+    "1"
+   ]
+  },
+  "9": {
+   "kind": "entries",
+   "entries": 8,
+   "first": 1,
+   "last": 8,
+   "pages": "1",
+   "note": "printed Str. 1 at top left; entries 1-8; entry 1 born December 1877, entry 3 born December 1877; entries 4 and 5 are twins",
+   "passes": [
+    "1"
+   ]
+  },
+  "10": {
+   "kind": "entries",
+   "entries": 8,
+   "first": 9,
+   "last": 16,
+   "pages": "2",
+   "note": "printed Str. 2; entries 9-16",
+   "passes": [
+    "1"
+   ]
+  },
+  "11": {
+   "kind": "entries",
+   "entries": 8,
+   "first": 17,
+   "last": 24,
+   "pages": "3",
+   "note": "printed Str. 3; entries 17-24",
+   "passes": [
+    "1"
+   ]
+  },
+  "12": {
+   "kind": "entries",
+   "entries": 7,
+   "first": 25,
+   "last": 31,
+   "pages": "4",
+   "note": "printed Str. 4; entries 25-31",
+   "passes": [
+    "1"
+   ]
+  },
+  "13": {
+   "kind": "entries",
+   "entries": 6,
+   "first": 32,
+   "last": 37,
+   "pages": "5",
+   "note": "printed Str. 5; entries 32-37",
+   "passes": [
+    "1"
+   ]
+  },
+  "14": {
+   "kind": "entries",
+   "entries": 7,
+   "first": 38,
+   "last": 44,
+   "pages": "6",
+   "note": "printed Str. 6; entries 38-44; typed-in later registrar notes of 1950 and 1961 beside entries 38 and 39",
+   "passes": [
+    "1"
+   ]
+  },
+  "15": {
+   "kind": "entries",
+   "entries": 7,
+   "first": 45,
+   "last": 51,
+   "pages": "7",
+   "note": "printed Str. 7; entries 45-51; round office stamp and later registrar notes of 1921, 1965 and 1966 in Opazke",
+   "passes": [
+    "1"
+   ]
+  },
+  "16": {
+   "kind": "entries",
+   "entries": 5,
+   "first": 52,
+   "last": 56,
+   "pages": "8",
+   "note": "printed Str. 8; entries 52-56; later registrar death notes of 1959 and 1971",
+   "passes": [
+    "1"
+   ]
+  },
+  "17": {
+   "kind": "entries",
+   "entries": 7,
+   "first": 57,
+   "last": 63,
+   "pages": "9",
+   "note": "printed Str. 9; entries 57-63; 60 and 61 are twins in one cell block; a strip of the following leaf covers the right edge of the Opazke column",
+   "passes": [
+    "1"
+   ]
+  },
+  "18": {
+   "kind": "entries",
+   "entries": 6,
+   "first": 64,
+   "last": 69,
+   "pages": "10",
+   "note": "a loose strip covers the head of the left page, so the page number is hidden there; pencil 10 at the foot of the right page; entries 64-69; 64 and 65 are twins",
+   "passes": [
+    "1"
+   ]
+  },
+  "19": {
+   "kind": "entries",
+   "entries": 6,
+   "first": 70,
+   "last": 75,
+   "pages": "11",
+   "note": "printed Str. 11; entries 70-75; pencil 11 at the foot of the right page",
+   "passes": [
+    "1"
+   ]
+  },
+  "20": {
+   "kind": "entries",
+   "entries": 6,
+   "first": 76,
+   "last": 81,
+   "pages": "12",
+   "note": "printed Str. 12; entries 76-81; several month words struck through and rewritten; later registrar death note of 1962 beside entry 81",
+   "passes": [
+    "1"
+   ]
+  },
+  "21": {
+   "kind": "entries",
+   "entries": 6,
+   "first": 82,
+   "last": 87,
+   "pages": "13",
+   "note": "printed Str. 13; entries 82-87; a legitimation note of 1886 written across entry 86",
+   "passes": [
+    "1"
+   ]
+  },
+  "22": {
+   "kind": "entries",
+   "entries": 5,
+   "first": 88,
+   "last": 1,
+   "pages": "14",
+   "note": "printed Str. 14; entries 88-91 of 1878, then the heading Godina (left page) 1879. (right page) written across the table, then entry 1 of 1879; later notes of 1914, 1926, 1932, 1956 and 1968; round parish office stamp",
+   "passes": [
+    "1"
+   ]
+  },
+  "23": {
+   "kind": "entries",
+   "entries": 7,
+   "first": 2,
+   "last": 8,
+   "pages": "15",
+   "note": "printed Str. 15; entries 2-8 of 1879; entries 2 and 3 born December 1878; later registrar death note of 1959 and a pencil war-death note of 1914",
+   "passes": [
+    "1"
+   ]
+  },
+  "24": {
+   "kind": "entries",
+   "entries": 6,
+   "first": 9,
+   "last": 14,
+   "pages": "16",
+   "note": "printed Str. 16; entries 9-14 of 1879; later notes of 1901, 1953 and 1954",
+   "passes": [
+    "1"
+   ]
+  },
   "25": {
+   "kind": "entries",
+   "entries": 7,
+   "first": 15,
+   "last": 21,
+   "pages": "17",
+   "note": "printed Str. 17; entries 15-21 of 1879; pencil 17 at foot of right page",
    "passes": [
     "1"
    ]
   },
   "26": {
+   "kind": "entries",
+   "entries": 5,
+   "first": 22,
+   "last": 26,
+   "pages": "18",
+   "note": "printed Str. 18; entries 22-26 of 1879; pencil 18 at foot of right page",
    "passes": [
     "1"
    ]
   },
   "27": {
+   "kind": "entries",
+   "entries": 5,
+   "first": 27,
+   "last": 31,
+   "pages": "19",
+   "note": "printed Str. 19; entries 27-31 of 1879; pencil 19 at foot of right page; ink blots beside entry 27",
    "passes": [
     "1"
    ]
   },
   "28": {
+   "kind": "entries",
+   "entries": 6,
+   "first": 32,
+   "last": 37,
+   "pages": "20",
+   "note": "printed Str. 20; entries 32-37 of 1879; pencil 20 at foot of right page",
    "passes": [
     "1"
    ]
   },
   "29": {
+   "kind": "entries",
+   "entries": 6,
+   "first": 38,
+   "last": 43,
+   "pages": "21",
+   "note": "printed Str. 21; entries 38-43 of 1879; pencil 21 at foot of right page",
    "passes": [
     "1"
    ]
   },
   "30": {
+   "kind": "entries",
+   "entries": 6,
+   "first": 44,
+   "last": 49,
+   "pages": "22",
+   "note": "printed Str. 22; entries 44-49 of 1879; pencil 22 at foot of right page; right page edge lies over a leaf carrying a pasted slip (not part of this opening)",
    "passes": [
     "1"
    ]
   },
   "31": {
+   "kind": "entries",
+   "entries": 7,
+   "first": 50,
+   "last": 56,
+   "pages": "23",
+   "note": "printed Str. 23; entries 50-56 of 1879; pencil 23 at foot of right page; pencil calculation 1958 / 1879 / 79 at head of left page; pasted slip over the Opazke and baptiser cells of entry 52, lifted on image 32",
    "passes": [
     "1"
    ]
   },
   "32": {
+   "kind": "second-exposure",
+   "entries": 0,
+   "first": null,
+   "last": null,
+   "pages": "23",
+   "note": "Second photograph of the opening on image 31 (printed Str. 23, entries 50-56 of 1879) with the pasted slip turned aside; no new entries. The baptiser and the 1890 correction note of entry 52 read here are entered in the row for image 31 entry 52.",
    "passes": [
     "1"
-   ],
-   "note": "second exposure of Str. 23 (same opening as image 31), not new entries"
+   ]
   },
   "33": {
+   "kind": "entries",
+   "entries": 6,
+   "first": 57,
+   "last": 62,
+   "pages": "24",
+   "note": "printed Str. 24; entries 57-62 of 1879; pencil 24 at foot of right page; the edge of the previous leaf (entries 50-56) shows at the left",
+   "passes": [
+    "1"
+   ]
+  },
+  "34": {
+   "kind": "entries",
+   "entries": 7,
+   "first": 63,
+   "last": 69,
+   "pages": "25",
+   "note": "printed Str. 25; entries 63-69 of 1879; pencil 25 at foot of right page",
+   "passes": [
+    "1"
+   ]
+  },
+  "35": {
+   "kind": "entries",
+   "entries": 7,
+   "first": 70,
+   "last": 76,
+   "pages": "26",
+   "note": "printed Str. 26; entries 70-76 of 1879; pencil 26 at foot of right page",
+   "passes": [
+    "1"
+   ]
+  },
+  "36": {
+   "kind": "entries",
+   "entries": 6,
+   "first": 77,
+   "last": 82,
+   "pages": "27",
+   "note": "printed Str. 27; entries 77-82 of 1879; pencil 27 at foot of right page",
+   "passes": [
+    "1"
+   ]
+  },
+  "37": {
+   "kind": "entries",
+   "entries": 6,
+   "first": 83,
+   "last": 88,
+   "pages": "28",
+   "note": "printed Str. 28; entries 83-88 of 1879; pencil 28 at foot of right page",
+   "passes": [
+    "1"
+   ]
+  },
+  "38": {
+   "kind": "entries",
+   "entries": 6,
+   "first": 89,
+   "last": 94,
+   "pages": "29",
+   "note": "printed Str. 29; entries 89-94 of 1879; pencil 29 at foot of right page",
+   "passes": [
+    "1"
+   ]
+  },
+  "39": {
+   "kind": "entries",
+   "entries": 6,
+   "first": 95,
+   "last": 100,
+   "pages": "30",
+   "note": "printed Str. 30; entries 95-100 of 1879; pencil 30 at foot of right page",
+   "passes": [
+    "1"
+   ]
+  },
+  "40": {
+   "kind": "entries",
+   "entries": 5,
+   "first": 101,
+   "last": 105,
+   "pages": "31",
+   "note": "printed Str. 31; entries 101-105 of 1879; pencil 31 at foot of right page; one merged Opazke cell beside 101-102",
+   "passes": [
+    "1"
+   ]
+  },
+  "41": {
+   "kind": "entries",
+   "entries": 6,
+   "first": 1,
+   "last": 6,
+   "pages": "32",
+   "note": "printed Str. 32; heading Godina 1880. written across the table; entries 1-6 of 1880; pencil 32 at foot of right page",
+   "passes": [
+    "1"
+   ]
+  },
+  "42": {
+   "kind": "entries",
+   "entries": 6,
+   "first": 7,
+   "last": 12,
+   "pages": "33",
+   "note": "printed Str. 33; entries 7-12 of 1880; pencil 33 at foot of right page",
+   "passes": [
+    "1"
+   ]
+  },
+  "43": {
+   "kind": "entries",
+   "entries": 6,
+   "first": 13,
+   "last": 18,
+   "pages": "34",
+   "note": "printed Str. 34; entries 13-18 of 1880; pencil 34 at foot of right page",
+   "passes": [
+    "1"
+   ]
+  },
+  "44": {
+   "kind": "entries",
+   "entries": 6,
+   "first": 19,
+   "last": 24,
+   "pages": "35",
+   "note": "printed Str. 35; entries 19-24 of 1880; pencil mark at foot of right page",
+   "passes": [
+    "1"
+   ]
+  },
+  "45": {
+   "kind": "entries",
+   "entries": 8,
+   "first": 25,
+   "last": 32,
+   "pages": "36",
+   "note": "printed Str. 36; entries 25-32 of 1880; pencil 36 at foot of right page",
+   "passes": [
+    "1"
+   ]
+  },
+  "46": {
+   "kind": "entries",
+   "entries": 6,
+   "first": 33,
+   "last": 38,
+   "pages": "37",
+   "note": "printed Str. 37; entries 33-38 of 1880; pencil 37 at foot of right page",
+   "passes": [
+    "1"
+   ]
+  },
+  "47": {
+   "kind": "entries",
+   "entries": 6,
+   "first": 39,
+   "last": 44,
+   "pages": "38",
+   "note": "printed Str. 38; entries 39-44 of 1880; pencil 38 at foot of right page",
+   "passes": [
+    "1"
+   ]
+  },
+  "48": {
+   "kind": "entries",
+   "entries": 7,
+   "first": 45,
+   "last": 51,
+   "pages": "39",
+   "note": "printed Str. 39; entries 45-51 of 1880; pencil 39 at foot of right page",
+   "passes": [
+    "1"
+   ]
+  },
+  "49": {
+   "kind": "entries",
+   "entries": 7,
+   "first": 52,
+   "last": 58,
+   "pages": "40",
+   "note": "printed Str. 40; entries 52-58 of 1880; pencil 40 at foot of right page",
+   "passes": [
+    "1"
+   ]
+  },
+  "50": {
+   "kind": "entries",
+   "entries": 6,
+   "first": 59,
+   "last": 64,
+   "pages": "41",
+   "note": "printed Str. 41; entries 59-64 of 1880; pencil 41 at foot of right page",
+   "passes": [
+    "1"
+   ]
+  },
+  "51": {
+   "kind": "entries",
+   "entries": 6,
+   "first": 65,
+   "last": 70,
+   "pages": "42",
+   "note": "printed Str. 42; entries 65-70 of 1880; pencil 42 at foot of right page",
+   "passes": [
+    "1"
+   ]
+  },
+  "52": {
+   "kind": "entries",
+   "entries": 7,
+   "first": 71,
+   "last": 77,
+   "pages": "43",
+   "note": "printed Str. 43; entries 71-77 of 1880; pencil 43 at foot of right page",
+   "passes": [
+    "1"
+   ]
+  },
+  "53": {
+   "kind": "entries",
+   "entries": 7,
+   "first": 78,
+   "last": 84,
+   "pages": "44",
+   "note": "printed Str. 44; entries 78-84 of 1880; pencil 44 at foot of right page; Opazke column empty",
+   "passes": [
+    "1"
+   ]
+  },
+  "54": {
+   "kind": "entries",
+   "entries": 6,
+   "first": 85,
+   "last": 90,
+   "pages": "45",
+   "note": "Printed table, page headed Str. 45; entries 85-90 of 1880; pencil 45 at foot of right page.",
+   "passes": [
+    "1"
+   ]
+  },
+  "55": {
+   "kind": "entries",
+   "entries": 6,
+   "first": 91,
+   "last": 96,
+   "pages": "46",
+   "note": "Page headed Str. 46; entries 91-96 of 1880; pencil 46 at foot of right page.",
+   "passes": [
+    "1"
+   ]
+  },
+  "56": {
+   "kind": "entries",
+   "entries": 6,
+   "first": 97,
+   "last": 5,
+   "pages": "47",
+   "note": "Page headed Str. 47; last entry of 1880 (97), then entries 1-5 of 1881 under the heading Godina / 1881. Between 97 and 1 a line written across the table (not a numbered entry): Djete imenom »Valeria Maria« kći Šime Benzije i Kleofine rodj. Sučić / kršteno u župi »Starigradskoj« - / medju spisi god. 1880. br. 79. Pencil 47 at foot of right page.",
+   "passes": [
+    "1"
+   ]
+  },
+  "57": {
+   "kind": "entries",
+   "entries": 7,
+   "first": 6,
+   "last": 12,
+   "pages": "48",
+   "note": "Page headed Str. 48; entries 6-12 of 1881; a later slip pasted over the Opazke cell of entry 9; pencil 48 at foot of right page.",
+   "passes": [
+    "1"
+   ]
+  },
+  "58": {
+   "kind": "second-exposure",
+   "entries": 0,
+   "first": null,
+   "last": null,
+   "pages": "48",
+   "note": "Second exposure of the opening of image 57 (Str. 48, entries 6-12 of 1881) with the pasted slip turned aside; it uncovers a 1925 second-marriage note in the Opazke cell of entry 9, copied into that row under image 57. No new entries.",
+   "passes": [
+    "1"
+   ]
+  },
+  "59": {
+   "kind": "entries",
+   "entries": 7,
+   "first": 13,
+   "last": 19,
+   "pages": "48",
+   "note": "Page headed Str. 48 again (the opening of images 57-58 is also headed 48); entries 13-19 of 1881; pencil 49 at foot of right page.",
+   "passes": [
+    "1"
+   ]
+  },
+  "60": {
+   "kind": "entries",
+   "entries": 6,
+   "first": 20,
+   "last": 25,
+   "pages": "49",
+   "note": "Page headed Str. 49; entries 20-25 of 1881; pencil 50 at foot of right page.",
+   "passes": [
+    "1"
+   ]
+  },
+  "61": {
+   "kind": "entries",
+   "entries": 7,
+   "first": 26,
+   "last": 32,
+   "pages": "50",
+   "note": "Page headed Str. 50; entries 26-32 of 1881; a later slip pasted over the Opazke cell of entry 31; pencil 51 at foot of right page.",
+   "passes": [
+    "1"
+   ]
+  },
+  "62": {
+   "kind": "second-exposure",
+   "entries": 0,
+   "first": null,
+   "last": null,
+   "pages": "50",
+   "note": "Second exposure of the opening of image 61 (Str. 50, entries 26-32 of 1881) with the pasted slip turned aside; it uncovers a note naming the parents of the father Vinko Scarpa in the Opazke cell of entry 31, copied into that row under image 61. No new entries.",
+   "passes": [
+    "1"
+   ]
+  },
+  "63": {
+   "kind": "entries",
+   "entries": 6,
+   "first": 33,
+   "last": 38,
+   "pages": "51",
+   "note": "Str. 51 (pencil 52 at the foot of the right page); entries 33-38 of 1881.",
+   "passes": [
+    "1"
+   ]
+  },
+  "64": {
+   "kind": "entries",
+   "entries": 6,
+   "first": 39,
+   "last": 44,
+   "pages": "52",
+   "note": "Str. 52 (pencil 53 at the foot of the right page); entries 39-44 of 1881. A pasted slip covers the baptiser and Opazke cells of entry 39; image 65 shows them.",
+   "passes": [
+    "1"
+   ]
+  },
+  "65": {
+   "kind": "second-exposure",
+   "entries": 0,
+   "first": null,
+   "last": null,
+   "pages": "52",
+   "note": "Second exposure of the opening of image 64 (Str. 52, entries 39-44 of 1881) with the pasted slip turned aside; it shows the baptiser and the Opazke notes of entry 39, copied into that row under image 64. No new entries.",
+   "passes": [
+    "1"
+   ]
+  },
+  "66": {
+   "kind": "entries",
+   "entries": 7,
+   "first": 45,
+   "last": 51,
+   "pages": "53",
+   "note": "Str. 53 (pencil 54 at the foot of the right page); entries 45-51 of 1881.",
+   "passes": [
+    "1"
+   ]
+  },
+  "67": {
+   "kind": "entries",
+   "entries": 6,
+   "first": 52,
+   "last": 57,
+   "pages": "54",
+   "note": "Str. 54 (pencil foot number at the bottom of the right page, partly formed); entries 52-57 of 1881.",
+   "passes": [
+    "1"
+   ]
+  },
+  "68": {
+   "kind": "entries",
+   "entries": 7,
+   "first": 58,
+   "last": 64,
+   "pages": "55",
+   "note": "Str. 55 (pencil 56 at the foot of the right page); entries 58-64 of 1881.",
+   "passes": [
+    "1"
+   ]
+  },
+  "69": {
+   "kind": "entries",
+   "entries": 6,
+   "first": 65,
+   "last": 70,
+   "pages": "56",
+   "note": "Str. 56 (pencil 57 at the foot of the right page); entries 65-70 of 1881.",
    "passes": [
     "1"
    ]
   },
   "70": {
+   "kind": "entries",
+   "entries": 7,
+   "first": 71,
+   "last": 77,
+   "pages": "57",
+   "note": "Str. 57 (pencil 58 at right foot); entries 71-77 of 1881; baptiser Mirko Babić on all seven",
    "passes": [
     "1"
    ]
   },
   "71": {
+   "kind": "entries",
+   "entries": 7,
+   "first": 78,
+   "last": 84,
+   "pages": "58",
+   "note": "Str. 58 (pencil 59 at right foot); entries 78-84 of 1881; entry 79 born August, entries 80-84 born October with month written under the days",
+   "passes": [
+    "1"
+   ]
+  },
+  "72": {
+   "kind": "entries",
+   "entries": 7,
+   "first": 85,
+   "last": 91,
+   "pages": "59",
+   "note": "Str. number reads 50 at first sight, taken as 59 with a faint tail on the second figure (pencil 60 at right foot); entries 85-91 of 1881",
+   "passes": [
+    "1"
+   ]
+  },
+  "73": {
+   "kind": "entries",
+   "entries": 6,
+   "first": 92,
+   "last": 97,
+   "pages": "60",
+   "note": "Str. 60 (pencil 61 at right foot); entries 92-97 of 1881, the last of the year baptised 31 December",
+   "passes": [
+    "1"
+   ]
+  },
+  "74": {
+   "kind": "entries",
+   "entries": 7,
+   "first": 1,
+   "last": 7,
+   "pages": "61",
+   "note": "Str. 61 (pencil 62 at right foot); year heading Godina 1882 written across the first row; numbering restarts at 1; entries 1-7 of 1882, six of them born in 1881",
+   "passes": [
+    "1"
+   ]
+  },
+  "75": {
+   "kind": "entries",
+   "entries": 7,
+   "first": 8,
+   "last": 14,
+   "pages": "62",
+   "note": "Str. 62 (pencil 63 at right foot); entries 8-14 of 1882",
+   "passes": [
+    "1"
+   ]
+  },
+  "76": {
+   "kind": "entries",
+   "entries": 7,
+   "first": 15,
+   "last": 21,
+   "pages": "63",
+   "note": "Str. 63 (pencil 64 at right foot); entries 15-21 of 1882",
+   "passes": [
+    "1"
+   ]
+  },
+  "77": {
+   "kind": "entries",
+   "entries": 6,
+   "first": 22,
+   "last": 27,
+   "pages": "64",
+   "note": "Str. 64; entries 22-27 of 1882; entry 27 carries a long legitimation note across the foot of the left page and an acknowledgement of paternity in Opazke",
+   "passes": [
+    "1"
+   ]
+  },
+  "78": {
+   "kind": "entries",
+   "entries": 7,
+   "first": 28,
+   "last": 34,
+   "pages": "65",
+   "note": "Str. 65 (pencil 66 at right foot); entries 28-34 of 1882",
+   "passes": [
+    "1"
+   ]
+  },
+  "79": {
+   "kind": "entries",
+   "entries": 7,
+   "first": 35,
+   "last": 41,
+   "pages": "66",
+   "note": "Str. 66 (pencil 67 at right foot); entries 35-41 of 1882",
+   "passes": [
+    "1"
+   ]
+  },
+  "80": {
+   "kind": "entries",
+   "entries": 7,
+   "first": 42,
+   "last": 48,
+   "pages": "67",
+   "note": "Str. 67 (pencil 68 at right foot); entries 42-48 of 1882; 47 and 48 are twins in one table row",
+   "passes": [
+    "1"
+   ]
+  },
+  "81": {
+   "kind": "entries",
+   "entries": 6,
+   "first": 49,
+   "last": 54,
+   "pages": "68",
+   "note": "Str. 68 (pencil 69 at right foot); entries 49-54 of 1882",
+   "passes": [
+    "1"
+   ]
+  },
+  "82": {
+   "kind": "entries",
+   "entries": 6,
+   "first": 55,
+   "last": 60,
+   "pages": "69",
+   "note": "Str. 69 (pencil 70 at right foot); entries 55-60 of 1882",
+   "passes": [
+    "1"
+   ]
+  },
+  "83": {
+   "kind": "entries",
+   "entries": 7,
+   "first": 61,
+   "last": 67,
+   "pages": "70",
+   "note": "Str. 70 (pencil 71 at right foot); entries 61-67 of 1882; 66 and 67 renumbered from struck 64 and 65",
+   "passes": [
+    "1"
+   ]
+  },
+  "84": {
+   "kind": "second-exposure",
+   "entries": 0,
+   "first": null,
+   "last": null,
+   "pages": "70",
+   "note": "second, darker exposure of the opening on image 83 (Str. 70, pencil 71, entries 61-67 of 1882); no entry or note not already captured",
+   "passes": [
+    "1"
+   ]
+  },
+  "85": {
+   "kind": "entries",
+   "entries": 7,
+   "first": 68,
+   "last": 74,
+   "pages": "71",
+   "note": "Str. 71 (pencil 72 at right foot); entries 68-74 of 1882; 68, 69 and 70 renumbered from struck 66, 67, 68",
+   "passes": [
+    "1"
+   ]
+  },
+  "86": {
+   "kind": "entries",
+   "entries": 7,
+   "first": 75,
+   "last": 81,
+   "pages": "72",
+   "note": "Str. 72 (pencil 73 at right foot); entries 75-81 of 1882; faint reversed marks, not legible, below the last row at the right-page foot",
+   "passes": [
+    "1"
+   ]
+  },
+  "87": {
+   "kind": "entries",
+   "entries": 7,
+   "first": 82,
+   "last": 88,
+   "pages": "73",
+   "note": "Str. 73 (pencil 74 at right foot); entries 82-88 of 1882; birth dates not in order (82 to 84 run backwards, 88 born before 85-87)",
+   "passes": [
+    "1"
+   ]
+  },
+  "88": {
+   "kind": "entries",
+   "entries": 7,
+   "first": 89,
+   "last": 1,
+   "pages": "74",
+   "note": "Str. 74 (pencil 75 at right foot); entries 89-94 close 1882, then the heading Godina 1883. across the table and entry 1 of 1883",
+   "passes": [
+    "1"
+   ]
+  },
+  "89": {
+   "kind": "entries",
+   "entries": 6,
+   "first": 2,
+   "last": 7,
+   "pages": "75",
+   "note": "Str. 75 (pencil 76 at right foot); entries 2-7 of 1883; 6 born before 4 and 5; 2 born December 1882",
+   "passes": [
+    "1"
+   ]
+  },
+  "90": {
+   "kind": "second-exposure",
+   "entries": 0,
+   "first": null,
+   "last": null,
+   "pages": "75",
+   "note": "Second exposure of the opening on image 89 (Str. 75, entries 2-7 of 1883) with a loose slip laid across the gutter over parts of entries 4 and 5; all entries are rows under image 89. Slip text: Glavičić Vjekoslava upisana je u „glavnomu / imeniku“, da je rođena 14. svibnja 1878. godine. / Polazila školu od 1/10.1885. do 31/7 1891. / Otac Jakov, mati Justina / Jarambašić [signature]. The slip does not belong to any entry on this opening",
+   "passes": [
+    "1"
+   ]
+  },
+  "91": {
+   "kind": "entries",
+   "entries": 7,
+   "first": 8,
+   "last": 14,
+   "pages": "76",
+   "note": "Str. 76 (pencil 77 at right foot); entries 8-14 of 1883; entry 11 born December 1882; birth dates not in order",
+   "passes": [
+    "1"
+   ]
+  },
+  "92": {
+   "kind": "entries",
+   "entries": 7,
+   "first": 15,
+   "last": 21,
+   "pages": "77",
+   "note": "Str. 77 (pencil 78 at right foot); 1883 entries 15-21; a strip of the earlier leaf shows at the far left; writing on the page edges at the far right is not an entry",
+   "passes": [
+    "1"
+   ]
+  },
+  "93": {
+   "kind": "entries",
+   "entries": 7,
+   "first": 22,
+   "last": 28,
+   "pages": "78",
+   "note": "Str. 78 (pencil 79 at right foot); 1883 entries 22-28; entry 28 born 1 April, after entries born later in April",
+   "passes": [
+    "1"
+   ]
+  },
+  "94": {
+   "kind": "entries",
+   "entries": 7,
+   "first": 29,
+   "last": 35,
+   "pages": "79",
+   "note": "Str. 79 (pencil 80 at right foot); 1883 entries 29-35; birth dates not in order (30, 32, 33, 34 born before 29 or 31); a blank white strip of paper lies over the foot of the left page",
+   "passes": [
+    "1"
+   ]
+  },
+  "95": {
+   "kind": "entries",
+   "entries": 6,
+   "first": 36,
+   "last": 41,
+   "pages": "80",
+   "note": "Str. 80 (pencil 81 on the right page, top and foot); 1883 entries 36-41; birth dates not in order (40 born 15 May and 41 born 14 May after 28 May); a paper tab at the foot of the gutter, no writing on it",
+   "passes": [
+    "1"
+   ]
+  },
+  "96": {
+   "kind": "entries",
+   "entries": 7,
+   "first": 42,
+   "last": 48,
+   "pages": "81",
+   "note": "Str. 81 (pencil 82 at the right foot); entries 42-48 of 1883",
+   "passes": [
+    "1"
+   ]
+  },
+  "97": {
+   "kind": "entries",
+   "entries": 7,
+   "first": 49,
+   "last": 55,
+   "pages": "82",
+   "note": "Str. 82 (pencil 83 at the right foot); entries 49-55 of 1883; entries 54 and 55 born 18 and 15 June, after entry 53 born 28 June",
+   "passes": [
+    "1"
+   ]
+  },
+  "98": {
+   "kind": "entries",
+   "entries": 7,
+   "first": 56,
+   "last": 62,
+   "pages": "83",
+   "note": "Str. 83 (pencil 84 at the right foot); entries 56-62 of 1883; birth dates not in order",
+   "passes": [
+    "1"
+   ]
+  },
+  "99": {
+   "kind": "entries",
+   "entries": 7,
+   "first": 63,
+   "last": 69,
+   "pages": "84",
+   "note": "Str. 84 at the top of the left page; 85 written low on the right page. Seven rows of 1883, entries 63-69, twins 68-69 in a split row.",
+   "passes": [
+    "1"
+   ]
+  },
+  "100": {
+   "kind": "entries",
+   "entries": 6,
+   "first": 70,
+   "last": 75,
+   "pages": "85",
+   "note": "Str. 85 on the left page; 86 written low on the right page. Six rows, entries 70-75 of 1883.",
+   "passes": [
+    "1"
+   ]
+  },
+  "101": {
+   "kind": "second-exposure",
+   "entries": 0,
+   "first": null,
+   "last": null,
+   "pages": "85",
+   "note": "Second exposure of the same opening as image 100 (Str. 85, entries 70-75); no entry not already captured.",
+   "passes": [
+    "1"
+   ]
+  },
+  "102": {
+   "kind": "entries",
+   "entries": 7,
+   "first": 76,
+   "last": 82,
+   "pages": "86",
+   "note": "Str. 86 on the left page; 87 written low on the right page. Seven rows, entries 76-82 of 1883.",
+   "passes": [
+    "1"
+   ]
+  },
+  "103": {
+   "kind": "entries",
+   "entries": 7,
+   "first": 83,
+   "last": 89,
+   "pages": "87",
+   "note": "Str. 87 on the left page; 88 written low on the right page. Seven rows, entries 83-89 of 1883; 88 and 89 are out of birth-date order, as written.",
+   "passes": [
+    "1"
+   ]
+  },
+  "104": {
+   "kind": "entries",
+   "entries": 8,
+   "first": 1,
+   "last": 8,
+   "pages": "88",
+   "note": "Str. 88 on the left page; 89 written low on the right page. Year heading Godina 1884 written across the table; numbering restarts, entries 1-8.",
+   "passes": [
+    "1"
+   ]
+  },
+  "105": {
+   "kind": "entries",
+   "entries": 8,
+   "first": 9,
+   "last": 16,
+   "pages": "89",
+   "note": "Str. 89 on the left page; 90 written low on the right page. Eight rows, entries 9-16 of 1884. A white slip lies over the top left corner of the right page and covers only part of a column heading.",
+   "passes": [
+    "1"
+   ]
+  },
+  "106": {
+   "kind": "entries",
+   "entries": 8,
+   "first": 17,
+   "last": 24,
+   "pages": "90",
+   "note": "Str. 90 on the left page; 91 written low on the right page. Eight rows, entries 17-24 of 1884.",
+   "passes": [
+    "1"
+   ]
+  },
+  "107": {
+   "kind": "entries",
+   "entries": 8,
+   "first": 25,
+   "last": 32,
+   "pages": "91",
+   "note": "Eight rows of 1884, entries 25-32. Printed page 91 on the left; 92 written low on the right page. The leaf lies shifted, edges of other leaves show.",
+   "passes": [
+    "1"
+   ]
+  },
+  "108": {
+   "kind": "entries",
+   "entries": 8,
+   "first": 33,
+   "last": 40,
+   "pages": "92",
+   "note": "Eight rows of 1884, entries 33-40. Printed page 92 on the left; 93 written low on the right page.",
+   "passes": [
+    "1"
+   ]
+  },
+  "109": {
+   "kind": "entries",
+   "entries": 9,
+   "first": 41,
+   "last": 49,
+   "pages": "93",
+   "note": "Nine rows of 1884, entries 41-49. Printed page 93 on the left; 94 written low on the right page.",
+   "passes": [
+    "1"
+   ]
+  },
+  "110": {
+   "kind": "entries",
+   "entries": 8,
+   "first": 50,
+   "last": 57,
+   "pages": "94",
+   "note": "Eight rows of 1884, entries 50-57 (56 and 57 twins). Printed page 94 on the left; 95 written low on the right page.",
+   "passes": [
+    "1"
+   ]
+  },
+  "111": {
+   "kind": "entries",
+   "entries": 8,
+   "first": 58,
+   "last": 65,
+   "pages": "95",
+   "note": "Eight rows of 1884, entries 58-65. Printed page 95 on the left; 96 written low on the right page.",
+   "passes": [
+    "1"
+   ]
+  },
+  "112": {
+   "kind": "entries",
+   "entries": 8,
+   "first": 66,
+   "last": 73,
+   "pages": "96",
+   "note": "Eight rows of 1884, entries 66-73. Printed page 96 on the left; 97 written low on the right page.",
+   "passes": [
+    "1"
+   ]
+  },
+  "113": {
+   "kind": "entries",
+   "entries": 8,
+   "first": 74,
+   "last": 81,
+   "pages": "97",
+   "note": "Eight rows of 1884, entries 74-81. Printed page 97 on the left; 98 written low on the right page.",
+   "passes": [
+    "1"
+   ]
+  },
+  "114": {
+   "kind": "entries",
+   "entries": 8,
+   "first": 82,
+   "last": 89,
+   "pages": "98",
+   "note": "Eight rows of 1884, entries 82-89. Printed page 98 on the left; 99 written low on the right page.",
+   "passes": [
+    "1"
+   ]
+  },
+  "115": {
+   "kind": "entries",
+   "entries": 7,
+   "first": 90,
+   "last": 96,
+   "pages": "99",
+   "note": "printed page 99; 100 written low on the right. Entries 90-96 of 1884. Baptism month of 92 written small under the day; mother surname of 95 struck twice and rewritten; legitimacy of 94 corrected.",
+   "passes": [
+    "1"
+   ]
+  },
+  "116": {
+   "kind": "entries",
+   "entries": 7,
+   "first": 1,
+   "last": 7,
+   "pages": "100-101",
+   "note": "printed Str. 100 on the left, 101 written low on the right. Year heading Godina 1885 written across the table: numbering restarts at 1. Entries 1-7; entries 1, 3 and 7 were born in December 1884.",
+   "passes": [
+    "1"
+   ]
+  },
+  "117": {
+   "kind": "entries",
+   "entries": 9,
+   "first": 8,
+   "last": 16,
+   "pages": "101-102",
+   "note": "printed Str. 101 on the left, 102 written low on the right. Entries 8-16 of 1885. A leaf edge of the previous opening shows at the left.",
+   "passes": [
+    "1"
+   ]
+  },
+  "118": {
+   "kind": "entries",
+   "entries": 8,
+   "first": 17,
+   "last": 24,
+   "pages": "102-103",
+   "note": "printed Str. 102 on the left, 103 written low on the right. Entries 17-24 of 1885.",
+   "passes": [
+    "1"
+   ]
+  },
+  "119": {
+   "kind": "entries",
+   "entries": 8,
+   "first": 25,
+   "last": 32,
+   "pages": "103-104",
+   "note": "printed Str. 103 on the left, 104 written low on the right. Entries 25-32 of 1885.",
+   "passes": [
+    "1"
+   ]
+  },
+  "120": {
+   "kind": "entries",
+   "entries": 8,
+   "first": 33,
+   "last": 40,
+   "pages": "104-105",
+   "note": "printed Str. 104 on the left, 105 written low on the right. Entries 33-40 of 1885.",
+   "passes": [
+    "1"
+   ]
+  },
+  "121": {
+   "kind": "entries",
+   "entries": 9,
+   "first": 41,
+   "last": 49,
+   "pages": "105-106",
+   "note": "printed Str. 105 on the left, 106 written low on the right. Entries 41-49 of 1885.",
+   "passes": [
+    "1"
+   ]
+  },
+  "122": {
+   "kind": "entries",
+   "entries": 9,
+   "first": 50,
+   "last": 58,
+   "pages": "106-107",
+   "note": "printed Str. 106 on the left, 107 written low on the right. Entries 50-58 of 1885; the last five numbers were first written 56-60 and corrected to 54-58. Slip pasted over the Opazke of entry 52.",
+   "passes": [
+    "1"
+   ]
+  },
+  "123": {
+   "kind": "second-exposure",
+   "entries": 0,
+   "first": null,
+   "last": null,
+   "pages": "106-107",
+   "note": "Second exposure of the same opening as image 122 (Str. 106-107, entries 50-58) with the pasted slip over the Opazke cell of entry 52 folded back to the right; the older note under it is added to the obs of row 52 on image 122; no new entry.",
+   "passes": [
+    "1"
+   ]
+  },
+  "124": {
+   "kind": "entries",
+   "entries": 8,
+   "first": 59,
+   "last": 66,
+   "pages": "107-108",
+   "note": "Entries 59-66 of 1885 on Str. 107 (left page) with 108 pencilled low on the right page; the numbers first written 61-68 are struck and renumbered 59-66.",
+   "passes": [
+    "1"
+   ]
+  },
+  "125": {
+   "kind": "second-exposure",
+   "entries": 0,
+   "first": null,
+   "last": null,
+   "pages": "107-108",
+   "note": "Second exposure of the same opening as image 124 (Str. 107, entries 59-66) with the slip pasted by entry 62 folded back to the right; the notes under it are added to the obs of row 62 on image 124; no new entry.",
+   "passes": [
+    "1"
+   ]
+  },
+  "126": {
+   "kind": "entries",
+   "entries": 9,
+   "first": 67,
+   "last": 75,
+   "pages": "108-109",
+   "note": "Entries 67-75 of 1885 on Str. 108 (left page) with 109 pencilled low on the right page; numbers first written two higher are struck and rewritten; the chaplain changes at entry 69.",
+   "passes": [
+    "1"
+   ]
+  },
+  "127": {
+   "kind": "entries",
+   "entries": 8,
+   "first": 76,
+   "last": 83,
+   "pages": "109-110",
+   "note": "Entries 76-83 of 1885 on Str. 109 (left page) with 110 pencilled low on the right page; numbers first written two higher are struck and rewritten.",
+   "passes": [
+    "1"
+   ]
+  },
+  "128": {
+   "kind": "entries",
+   "entries": 8,
+   "first": 84,
+   "last": 91,
+   "pages": "110-111",
+   "note": "Entries 84-91 of 1885 on Str. 110 (left page) with 111 pencilled low on the right page; numbers first written two higher are struck and rewritten; entries 86 and 87 are twins.",
+   "passes": [
+    "1"
+   ]
+  },
+  "129": {
+   "kind": "entries",
+   "entries": 8,
+   "first": 92,
+   "last": 99,
+   "pages": "111-112",
+   "note": "Entries 92-99 of 1885 on Str. 111 (left page) with 112 pencilled low on the right page; entries 92-97 carry struck numbers two higher.",
+   "passes": [
+    "1"
+   ]
+  },
+  "130": {
+   "kind": "entries",
+   "entries": 8,
+   "first": 1,
+   "last": 8,
+   "pages": "112-113",
+   "note": "year heading Godina 1886; entries 1-8; page 113 pencilled low on the right page",
+   "passes": [
+    "1"
+   ]
+  },
+  "131": {
+   "kind": "entries",
+   "entries": 8,
+   "first": null,
+   "last": 16,
+   "pages": "113-114",
+   "note": "entries 9-16 of 1886 (the number of the first is hidden under a folded strip); page 114 pencilled low on the right page",
+   "passes": [
+    "1"
+   ]
+  },
+  "132": {
+   "kind": "entries",
+   "entries": 8,
+   "first": 17,
+   "last": 24,
+   "pages": "114-115",
+   "note": "entries 17-24 of 1886; page 115 pencilled low on the right page",
+   "passes": [
+    "1"
+   ]
+  },
+  "133": {
+   "kind": "entries",
+   "entries": 8,
+   "first": 25,
+   "last": 32,
+   "pages": "115-116",
+   "note": "entries 25-32 of 1886; the edge of the earlier left page shows beside page 115; page 116 pencilled low on the right page",
+   "passes": [
+    "1"
+   ]
+  },
+  "134": {
+   "kind": "entries",
+   "entries": 7,
+   "first": 33,
+   "last": 39,
+   "pages": "116-117",
+   "note": "entries 33-39 of 1886; page 117 pencilled low on the right page; beyond the right edge of page 117 a strip of a later page shows a registrar's note (knjigu / 147 / Matičar: signature) that belongs to no row here",
+   "passes": [
+    "1"
+   ]
+  },
+  "135": {
+   "kind": "entries",
+   "entries": 9,
+   "first": 40,
+   "last": 48,
+   "pages": "117-118",
+   "note": "entries 40-48 of 1886; page 118 pencilled low on the right page",
+   "passes": [
+    "1"
+   ]
+  },
+  "136": {
+   "kind": "entries",
+   "entries": 9,
+   "first": 49,
+   "last": 57,
+   "pages": "118-119",
+   "note": "entries 49-57 of 1886; page 119 pencilled low on the right page",
+   "passes": [
+    "1"
+   ]
+  },
+  "137": {
+   "kind": "entries",
+   "entries": 10,
+   "first": 58,
+   "last": 67,
+   "pages": "119-120",
+   "note": "Pages 119 (printed Str) and 120 (pencilled at the foot); Opazke column empty; a crease crosses the lower left corner.",
+   "passes": [
+    "1"
+   ]
+  },
+  "138": {
+   "kind": "entries",
+   "entries": 10,
+   "first": 68,
+   "last": 77,
+   "pages": "120-121",
+   "note": "Pages 120 (printed Str) and 121 (pencilled at the foot).",
+   "passes": [
+    "1"
+   ]
+  },
+  "139": {
+   "kind": "entries",
+   "entries": 10,
+   "first": 78,
+   "last": 87,
+   "pages": "121-122",
+   "note": "Pages 121 (printed Str) and 122 (pencilled at the foot).",
+   "passes": [
+    "1"
+   ]
+  },
+  "140": {
+   "kind": "entries",
+   "entries": 10,
+   "first": 88,
+   "last": 97,
+   "pages": "122-123",
+   "note": "Pages 122 (printed Str) and 123 (pencilled at the foot).",
+   "passes": [
+    "1"
+   ]
+  },
+  "141": {
+   "kind": "entries",
+   "entries": 10,
+   "first": 98,
+   "last": 107,
+   "pages": "123-124",
+   "note": "Pages 123 (printed Str) and 124 (pencilled at the foot); grey tape patches at the gutter.",
+   "passes": [
+    "1"
+   ]
+  },
+  "142": {
+   "kind": "entries",
+   "entries": 10,
+   "first": 108,
+   "last": 117,
+   "pages": "124-125",
+   "note": "Pages 124 (printed Str) and 125 (pencilled at the foot). The new leaf lies over page 123, whose entry numbers 98-107 show at the left edge (already read on image 141).",
+   "passes": [
+    "1"
+   ]
+  },
+  "143": {
+   "kind": "entries",
+   "entries": 9,
+   "first": 1,
+   "last": 9,
+   "pages": "125-126",
+   "note": "year heading 1887 written across the table, entry numbers restart at 1; printed Str 125 on the left, 126 pencilled at the foot of the right page; entries 1-6 are December 1886 births baptised in January 1887; pasted slip over the end of entry 1; torn bottom edge below entry 9; sliver of an earlier leaf at the left edge",
+   "passes": [
+    "1"
+   ]
+  },
+  "144": {
+   "kind": "second-exposure",
+   "entries": 0,
+   "first": null,
+   "last": null,
+   "pages": "125-126",
+   "note": "Second photograph of the opening on image 143 (printed Str. 125, entries 1-9 of 1887), the slip beside entry 1 moved; it was read separately and agreed with image 143; what it alone shows is in the rows of image 143",
+   "passes": [
+    "1"
+   ]
+  },
+  "145": {
+   "kind": "entries",
+   "entries": 11,
+   "first": 10,
+   "last": 20,
+   "pages": "126-127",
+   "note": "entries 10-20 of 1887; left page headed Str. 126, 127 written at the foot of the right page; foot of the left leaf crumbling",
+   "passes": [
+    "1"
+   ]
+  },
+  "146": {
+   "kind": "entries",
+   "entries": 11,
+   "first": 21,
+   "last": 31,
+   "pages": "127-128",
+   "note": "entries 21-31 of 1887; left page headed Str. 127, 128 written at the foot of the right page; the edge of another leaf shows to the right with fragments of writing that belong to a different page",
+   "passes": [
+    "1"
+   ]
+  },
+  "147": {
+   "kind": "second-exposure",
+   "entries": 0,
+   "first": null,
+   "last": null,
+   "pages": "127-128",
+   "note": "second exposure of the opening on image 146 (entries 21-31 of 1887, already captured there); here the slip over the Opazke cell of entry 27 is turned away and shows the note beneath, copied into the obs cell of entry 27 on the image 146 row",
+   "passes": [
+    "1"
+   ]
+  },
+  "148": {
+   "kind": "entries",
+   "entries": 10,
+   "first": 32,
+   "last": 41,
+   "pages": "128-129",
+   "note": "entries 32-41 of 1887; left page headed Str. 128, 129 written at the foot of the right page; a long legitimation note runs across both pages under entry 35; small pencil marks on the older leaf edge to the left",
+   "passes": [
+    "1"
+   ]
+  },
+  "149": {
+   "kind": "entries",
+   "entries": 10,
+   "first": 42,
+   "last": 51,
+   "pages": "129-130",
+   "note": "entries 42-51 of 1887; left page headed Str. 129 (written like 120), 130 written at the foot of the right page; pencil crosses in the left margin beside entries 47-50",
+   "passes": [
+    "1"
+   ]
+  },
+  "150": {
+   "kind": "entries",
+   "entries": 10,
+   "first": 52,
+   "last": 61,
+   "pages": "130-131",
+   "note": "year 1887; printed Str. 130 on the left, 131 handwritten at the foot of the right page; typed slip over rows 58 to 60 (turned away on image 151)",
+   "passes": [
+    "1"
+   ]
+  },
+  "151": {
+   "kind": "second-exposure",
+   "entries": 0,
+   "first": null,
+   "last": null,
+   "pages": "130-131",
+   "note": "second exposure of image 150 with the typed slip turned away: shows the godparents of 58 to 60 and the legitimation note of 59; all entries are already filed under image 150",
+   "passes": [
+    "1"
+   ]
+  },
+  "152": {
+   "kind": "entries",
+   "entries": 10,
+   "first": 62,
+   "last": 71,
+   "pages": "131-132",
+   "note": "year 1887; printed Str. 131 on the left, 132 handwritten at the foot of the right page",
+   "passes": [
+    "1"
+   ]
+  },
+  "153": {
+   "kind": "entries",
+   "entries": 9,
+   "first": 72,
+   "last": 80,
+   "pages": "132-133",
+   "note": "year 1887; printed Str. 132 on the left, 133 handwritten at the foot of the right page",
+   "passes": [
+    "1"
+   ]
+  },
+  "154": {
+   "kind": "entries",
+   "entries": 10,
+   "first": 81,
+   "last": 90,
+   "pages": "133-134",
+   "note": "year 1887; printed Str. 133 on the left, 134 handwritten at the foot of the right page",
+   "passes": [
+    "1"
+   ]
+  },
+  "155": {
+   "kind": "entries",
+   "entries": 8,
+   "first": 91,
+   "last": 98,
+   "pages": "134-135",
+   "note": "Str. 134 printed head left, 135 at right foot; entries 91-98 of 1887, rest of the table ruled out with a diagonal line; pen marks on the page edges at right belong to the leaf stack, not read",
+   "passes": [
+    "1"
+   ]
+  },
+  "156": {
+   "kind": "entries",
+   "entries": 9,
+   "first": 1,
+   "last": 9,
+   "pages": "135-136",
+   "note": "Str. 135 head left, 136 at right foot; heading Godina 1888 across the table; entries 1-9 of 1888; slip over the right page of entry 4, turned away on image 157",
+   "passes": [
+    "1"
+   ]
+  },
+  "157": {
+   "kind": "second-exposure",
+   "entries": 0,
+   "first": null,
+   "last": null,
+   "pages": "135-136",
+   "note": "second exposure of image 156 with the slip over entry 4 turned aside; no new entries; godparents, baptiser and Opazke of 1888 entry 4 were read here and filed under image 156",
+   "passes": [
+    "1"
+   ]
+  },
+  "158": {
+   "kind": "entries",
+   "entries": 10,
+   "first": 10,
+   "last": 19,
+   "pages": "136-137",
+   "note": "Str. 136 head left, 137 at right foot; entries 10-19 of 1888, 13 and 14 twins",
+   "passes": [
+    "1"
+   ]
+  },
+  "159": {
+   "kind": "entries",
+   "entries": 10,
+   "first": 20,
+   "last": 29,
+   "pages": "137-138",
+   "note": "Str. 137 head left, 138 at right foot; entries 20-29 of 1888",
+   "passes": [
+    "1"
+   ]
+  },
+  "160": {
+   "kind": "entries",
+   "entries": 10,
+   "first": 30,
+   "last": 39,
+   "pages": "138-139",
+   "note": "Str. 138 head left, 139 at right foot (a further leaf head Str. 136 shows above); entries 30-39 of 1888",
+   "passes": [
+    "1"
+   ]
+  },
+  "161": {
+   "kind": "entries",
+   "entries": 10,
+   "first": 40,
+   "last": 49,
+   "pages": "140",
+   "note": "Str. 140 head left, 140 at right foot; entries 40-49 of 1888; slips pasted over the right page at entries 43 and 47, turned away on image 162",
+   "passes": [
+    "1"
+   ]
+  },
+  "162": {
+   "kind": "second-exposure",
+   "entries": 0,
+   "first": null,
+   "last": null,
+   "pages": "140",
+   "note": "second exposure of image 161 with the two slips turned aside; no new entries; the Opazke notes of 1888 entries 43 and 47 were read here and filed under image 161",
+   "passes": [
+    "1"
+   ]
+  },
+  "163": {
+   "kind": "entries",
+   "entries": 12,
+   "first": 50,
+   "last": 61,
+   "pages": "141",
+   "note": "slips lie over entry 54; image 164 is a second exposure with the slip turned back",
+   "passes": [
+    "1"
+   ]
+  },
+  "164": {
+   "kind": "second-exposure",
+   "entries": 0,
+   "first": null,
+   "last": null,
+   "pages": "141",
+   "note": "second exposure of image 163 with the slip turned back: godparents, baptiser and remarks of entry 54 and the foot of entry 53 read here, filed under image 163",
+   "passes": [
+    "1"
+   ]
+  },
+  "165": {
+   "kind": "entries",
+   "entries": 10,
+   "first": 62,
+   "last": 71,
+   "pages": "142",
+   "note": "a typed slip lies over entry 63; image 166 is a second exposure with the slip turned back",
+   "passes": [
+    "1"
+   ]
+  },
+  "166": {
+   "kind": "second-exposure",
+   "entries": 0,
+   "first": null,
+   "last": null,
+   "pages": "142",
+   "note": "second exposure of image 165 with the typed slip turned back: baptiser of entry 63 and the note beneath the slip read here, filed under image 165",
+   "passes": [
+    "1"
+   ]
+  },
+  "167": {
+   "kind": "entries",
+   "entries": 10,
+   "first": 72,
+   "last": 81,
+   "pages": "143",
+   "note": "",
+   "passes": [
+    "1"
+   ]
+  },
+  "168": {
+   "kind": "entries",
+   "entries": 7,
+   "first": 82,
+   "last": 88,
+   "pages": "144",
+   "note": "entries 82-88 of 1888; printed table, no slips; pencil 144 at foot",
+   "passes": [
+    "1"
+   ]
+  },
+  "169": {
+   "kind": "second-exposure",
+   "entries": 0,
+   "first": null,
+   "last": null,
+   "pages": "144",
+   "note": "second exposure of the opening on image 168 (entries 82-88 of 1888); nothing new uncovered",
+   "passes": [
+    "1"
+   ]
+  },
+  "170": {
+   "kind": "entries",
+   "entries": 8,
+   "first": 89,
+   "last": 96,
+   "pages": "145",
+   "note": "entries 89-96 of 1888 (93 and 94 twins); no slips; pencil 145 at foot",
+   "passes": [
+    "1"
+   ]
+  },
+  "171": {
+   "kind": "entries",
+   "entries": 8,
+   "first": 97,
+   "last": 104,
+   "pages": "146",
+   "note": "printed Str. 146, pencil 146 at the foot; 1888 entries 97-104; slip pasted beside entries 99-100, cells uncovered on the second exposure 172 are filed here",
+   "passes": [
+    "1"
+   ]
+  },
+  "172": {
+   "kind": "second-exposure",
+   "entries": 0,
+   "first": null,
+   "last": null,
+   "pages": "146",
+   "note": "second exposure of 171 with the slip turned aside: shows the remarks of 99 and the first note of 100 and part of the note under 98; those cells are filed under image 171",
+   "passes": [
+    "1"
+   ]
+  },
+  "173": {
+   "kind": "entries",
+   "entries": 8,
+   "first": 105,
+   "last": 112,
+   "pages": "147",
+   "note": "printed Str. 147, pencil 147 at the foot; 1888 entries 105-112",
+   "passes": [
+    "1"
+   ]
+  },
+  "174": {
+   "kind": "entries",
+   "entries": 6,
+   "first": 113,
+   "last": 118,
+   "pages": "148",
+   "note": "printed Str. 148, pencil 148 at the foot; 1888 entries 113-118, the rest of the leaf crossed through (end of the year); a slip pasted beside entry 115",
+   "passes": [
+    "1"
+   ]
+  },
+  "175": {
+   "kind": "second-exposure",
+   "entries": 0,
+   "first": null,
+   "last": null,
+   "pages": "148",
+   "note": "second exposure of 174 with the slip turned aside: shows the birthday correction and marriage note of 115 and the start of the marriage note of 116; those cells are filed under image 174",
+   "passes": [
+    "1"
+   ]
+  },
+  "176": {
+   "kind": "entries",
+   "entries": 6,
+   "first": 1,
+   "last": 6,
+   "pages": "149",
+   "note": "printed Str. 149, pencil 149 at the foot; year heading Godina 1889 across the table; entries 1-6",
+   "passes": [
+    "1"
+   ]
+  },
+  "177": {
+   "kind": "entries",
+   "entries": 7,
+   "first": 7,
+   "last": 13,
+   "pages": "150",
+   "note": "printed Str. 150, pencil 150 at the foot; 1889 entries 7-13",
+   "passes": [
+    "1"
+   ]
+  },
+  "178": {
+   "kind": "entries",
+   "entries": 7,
+   "first": 14,
+   "last": 20,
+   "pages": "151",
+   "note": "Str. 151, pencil 151 at foot; 1889 entries 14-20; ink blot in the Opazke heading, Opazke column empty",
+   "passes": [
+    "1"
+   ]
+  },
+  "179": {
+   "kind": "entries",
+   "entries": 7,
+   "first": 21,
+   "last": 27,
+   "pages": "152",
+   "note": "Str. 152, pencil 152 at foot; 1889 entries 21-27, seven to the page",
+   "passes": [
+    "1"
+   ]
+  },
+  "180": {
+   "kind": "entries",
+   "entries": 6,
+   "first": 28,
+   "last": 33,
+   "pages": "153",
+   "note": "1889 entries 28-33; pencil 153 at foot; a pasted slip covers the notes and part of the baptiser cell of entry 32",
+   "passes": [
+    "1"
+   ]
+  },
+  "181": {
+   "kind": "second-exposure",
+   "entries": 0,
+   "first": null,
+   "last": null,
+   "pages": "153",
+   "note": "second exposure of 180 with the slip over the notes of entry 32 turned aside; the uncovered notes are filed under 180",
+   "passes": [
+    "1"
+   ]
+  },
+  "182": {
+   "kind": "entries",
+   "entries": 6,
+   "first": 34,
+   "last": 39,
+   "pages": "154",
+   "note": "1889 entries 34-39; pencil 154 at foot; notes column empty",
+   "passes": [
+    "1"
+   ]
+  },
+  "183": {
+   "kind": "entries",
+   "entries": 7,
+   "first": 40,
+   "last": 46,
+   "pages": "155",
+   "note": "1889 entries 40-46, seven on this opening; pencil 155 at foot",
+   "passes": [
+    "1"
+   ]
+  },
+  "184": {
+   "kind": "entries",
+   "entries": 6,
+   "first": 47,
+   "last": 52,
+   "pages": "156",
+   "note": "1889 entries 47-52, six on this opening; printed Str. 156, pencil 156",
+   "passes": [
+    "1"
+   ]
+  },
+  "185": {
+   "kind": "entries",
+   "entries": 6,
+   "first": 53,
+   "last": 58,
+   "pages": "157",
+   "note": "1889 entries 53-58, six on this opening; printed Str. 157, pencil 157 at foot",
+   "passes": [
+    "1"
+   ]
+  },
+  "186": {
+   "kind": "entries",
+   "entries": 6,
+   "first": 59,
+   "last": 64,
+   "pages": "158",
+   "note": "printed page 158; six entries, 1889 nos. 59-64; no. 60 born 13 July, baptised 18 August; no. 62 born 13 July, baptised 29 August",
+   "passes": [
+    "1"
+   ]
+  },
+  "187": {
+   "kind": "entries",
+   "entries": 7,
+   "first": 65,
+   "last": 71,
+   "pages": "159",
+   "note": "printed page 159; seven entries, 1889 nos. 65-71; no. 68 born August between September births and baptised 29 September; no. 71 born 20 September after no. 70 born 29 September",
+   "passes": [
+    "1"
+   ]
+  },
+  "188": {
+   "kind": "entries",
+   "entries": 6,
+   "first": 72,
+   "last": 77,
+   "pages": "160",
+   "note": "last image of range 144-188; entries 72-77 of 1889; pencil 160 at right foot",
+   "passes": [
+    "1"
+   ]
+  },
+  "189": {
+   "kind": "entries",
+   "entries": 8,
+   "first": 78,
+   "last": 85,
+   "pages": "161",
+   "note": "Str. 161. Births of October and November 1889, entries 78-85. A pasted slip lies over the right end of entry 85; pencil page number 161 at the foot of the right page.",
+   "passes": [
+    "1"
+   ]
+  },
+  "190": {
+   "kind": "second-exposure",
+   "entries": 0,
+   "first": null,
+   "last": null,
+   "pages": "161",
+   "note": "Second exposure of the opening of image 189 (Str. 161, entries 78-85) with the pasted slip on entry 85 turned aside: it shows the baptiser (Fran Biankini, kapelan) and an Opazke note of 1918 on the marriage at Trsat, both added to entry 85 under image 189. No new entries.",
+   "passes": [
+    "1"
+   ]
+  },
+  "191": {
+   "kind": "entries",
+   "entries": 6,
+   "first": 86,
+   "last": 91,
+   "pages": "162",
+   "note": "Str. 162. Births of November and December 1889 (and one of July 1889 baptised in December), entries 86-91. Pencil page number 162 at the foot of the right page.",
+   "passes": [
+    "1"
+   ]
+  },
+  "192": {
+   "kind": "entries",
+   "entries": 6,
+   "first": 1,
+   "last": 6,
+   "pages": "163",
+   "note": "Str. 163. Heading written across both pages: Godina 1890. Entries 1-6 (births of October 1889 to January 1890, baptised January 1890). Pencil page number 163.",
+   "passes": [
+    "1"
+   ]
+  },
+  "193": {
+   "kind": "entries",
+   "entries": 5,
+   "first": 7,
+   "last": 11,
+   "pages": "164",
+   "note": "Str. 164. Births of November 1889 to January 1890, entries 7-11. Pencil page number 164.",
+   "passes": [
+    "1"
+   ]
+  },
+  "194": {
+   "kind": "entries",
+   "entries": 7,
+   "first": 12,
+   "last": 18,
+   "pages": "165",
+   "note": "Str. 165, pencil 165 at foot; tape strip at bottom right",
+   "passes": [
+    "1"
+   ]
+  },
+  "195": {
+   "kind": "entries",
+   "entries": 6,
+   "first": 19,
+   "last": 24,
+   "pages": "166",
+   "note": "Str. 166, pencil 166 at foot; tape strip at the bottom",
+   "passes": [
+    "1"
+   ]
+  },
+  "196": {
+   "kind": "entries",
+   "entries": 7,
+   "first": 25,
+   "last": 31,
+   "pages": "167",
+   "note": "Str. 167, pencil 167 at foot; long 1910 correction note for entry 31 across the foot of both pages",
+   "passes": [
+    "1"
+   ]
+  },
+  "197": {
+   "kind": "entries",
+   "entries": 7,
+   "first": 32,
+   "last": 38,
+   "pages": "168",
+   "note": "Str. 168, pencil 168 at foot",
+   "passes": [
+    "1"
+   ]
+  },
+  "198": {
+   "kind": "entries",
+   "entries": 7,
+   "first": 39,
+   "last": 45,
+   "pages": "169",
+   "note": "printed page number 169 written at foot; tape strip at bottom right",
+   "passes": [
+    "1"
+   ]
+  },
+  "199": {
+   "kind": "entries",
+   "entries": 7,
+   "first": 46,
+   "last": 52,
+   "pages": "170",
+   "note": "printed page number 170 also written at foot of right page; pencil marks D1 and B2 on the backing above the book",
+   "passes": [
+    "1"
+   ]
+  },
+  "200": {
+   "kind": "entries",
+   "entries": 8,
+   "first": 53,
+   "last": 60,
+   "pages": "171",
+   "note": "printed page number 171 also written at foot of right page; a strip of a later leaf with writing shows at the right edge, read with its own opening",
+   "passes": [
+    "1"
+   ]
+  },
+  "201": {
+   "kind": "entries",
+   "entries": 8,
+   "first": 61,
+   "last": 68,
+   "pages": "172",
+   "note": "printed page number 172 also written at foot of right page",
+   "passes": [
+    "1"
+   ]
+  },
+  "202": {
+   "kind": "entries",
+   "entries": 8,
+   "first": 69,
+   "last": 76,
+   "pages": "173",
+   "note": "printed page number 173 also written at foot of right page; the leaf below with entries 61-68 shows at the left edge",
+   "passes": [
+    "1"
+   ]
+  },
+  "203": {
+   "kind": "entries",
+   "entries": 8,
+   "first": 77,
+   "last": 84,
+   "pages": "174",
+   "note": "printed page 174, also written at the foot of the right page; entries 77-84; the Opazke cells of 78, 79, 81-84 carry a struck nought; a strip of the next leaf shows at the right edge",
+   "passes": [
+    "1"
+   ]
+  },
+  "204": {
+   "kind": "entries",
+   "entries": 7,
+   "first": 85,
+   "last": 91,
+   "pages": "175",
+   "note": "Str. 175, also written at the foot of the right page; entries 85-91; born dates not in order (87, 88, 91 born before earlier entries); slip pasted over part of entry 90",
+   "passes": [
+    "1"
+   ]
+  },
+  "205": {
+   "kind": "second-exposure",
+   "entries": 0,
+   "first": null,
+   "last": null,
+   "pages": "175",
+   "note": "second exposure of the opening on image 204 (entries 85-91) with the slip of entry 90 folded back; the uncovered godparents, baptiser and Opazke of entry 90 are entered in its row under image 204; no new entries",
+   "passes": [
+    "1"
+   ]
+  },
+  "206": {
+   "kind": "entries",
+   "entries": 6,
+   "first": 92,
+   "last": 97,
+   "pages": "176",
+   "note": "Str. 176, also written at the foot of the right page; entries 92-97; born dates not in order (95 born after 96; 97 born in October, baptised 26 December)",
+   "passes": [
+    "1"
+   ]
+  },
+  "207": {
+   "kind": "entries",
+   "entries": 5,
+   "first": 98,
+   "last": 2,
+   "pages": "177",
+   "note": "Str. 177, also written at the foot of the right page; entries 98-100 of 1890, then the heading Godina 1891 written across the table, then entries 1-2 of 1891 (both born December 1890); slip pasted over the Opazke of entry 99",
+   "passes": [
+    "1"
+   ]
+  },
+  "208": {
+   "kind": "second-exposure",
+   "entries": 0,
+   "first": null,
+   "last": null,
+   "pages": "177",
+   "note": "second exposure of the opening on image 207 (entries 98-100 of 1890 and 1-2 of 1891) with the slip of entry 99 folded back; the uncovered Opazke of entry 99 is entered in its row under image 207; no new entries",
+   "passes": [
+    "1"
+   ]
+  },
+  "209": {
+   "kind": "entries",
+   "entries": 4,
+   "first": 3,
+   "last": 6,
+   "pages": "178",
+   "note": "Str. 178, also written at the foot of the right page; entries 3-6 of 1891; entry 3 born December 1890; an ink blot at the head of both pages",
+   "passes": [
+    "1"
+   ]
+  },
+  "210": {
+   "kind": "entries",
+   "entries": 5,
+   "first": 7,
+   "last": 11,
+   "pages": "179",
+   "note": "printed page 179 (written at the foot of the right page)",
+   "passes": [
+    "1"
+   ]
+  },
+  "211": {
+   "kind": "entries",
+   "entries": 5,
+   "first": 12,
+   "last": 16,
+   "pages": "180",
+   "note": "printed page 180",
+   "passes": [
+    "1"
+   ]
+  },
+  "212": {
+   "kind": "entries",
+   "entries": 5,
+   "first": 17,
+   "last": 21,
+   "pages": "181",
+   "note": "printed page 181; slip pasted over entry 21",
+   "passes": [
+    "1"
+   ]
+  },
+  "213": {
+   "kind": "second-exposure",
+   "entries": 0,
+   "first": null,
+   "last": null,
+   "pages": "181",
+   "note": "second exposure of image 212 with the slip over entry 21 folded back; no new entry; what it shows is in the row for 212 entry 21",
+   "passes": [
+    "1"
+   ]
+  },
+  "214": {
+   "kind": "entries",
+   "entries": 5,
+   "first": 22,
+   "last": 26,
+   "pages": "182",
+   "note": "printed page 182",
+   "passes": [
+    "1"
+   ]
+  },
+  "215": {
+   "kind": "entries",
+   "entries": 6,
+   "first": 27,
+   "last": 32,
+   "pages": "183",
+   "note": "printed page 183; the edge of another leaf with part of a 1966 note shows at the far right, not part of this opening",
+   "passes": [
+    "1"
+   ]
+  },
+  "216": {
+   "kind": "entries",
+   "entries": 5,
+   "first": 33,
+   "last": 37,
+   "pages": "184",
+   "note": "printed page 184; the edge of another leaf with part of a 1966 note shows at the far right, not part of this opening",
+   "passes": [
+    "1"
+   ]
+  },
+  "217": {
+   "kind": "entries",
+   "entries": 5,
+   "first": 38,
+   "last": 42,
+   "pages": "185",
+   "note": "printed page 185",
+   "passes": [
+    "1"
+   ]
+  },
+  "218": {
+   "kind": "entries",
+   "entries": 5,
+   "first": 43,
+   "last": 47,
+   "pages": "186",
+   "note": "entries 43-47 of 1891; 43 born December 1890, baptised May 1891; 47 born 7 June, before 46 born 8 June; stamp traces in Opazke of 46; a pencil mark at the foot of the right page outside the table",
+   "passes": [
+    "1"
+   ]
+  },
+  "219": {
+   "kind": "entries",
+   "entries": 6,
+   "first": 48,
+   "last": 53,
+   "pages": "187",
+   "note": "entries 48-53 of 1891; births out of order: 51 born 3 July after 50 born 8 July; 52 born 20 June, baptised 9 August",
+   "passes": [
+    "1"
+   ]
+  },
+  "220": {
+   "kind": "entries",
+   "entries": 5,
+   "first": 54,
+   "last": 58,
+   "pages": "188",
+   "note": "entries 54-58 of 1891; births out of order: 56 (8 August) after 55 (14 August); 57 born 1 August; a blank paper strip lies along the inner edge of the right page by 54-55 with no writing on it",
+   "passes": [
+    "1"
+   ]
+  },
+  "221": {
+   "kind": "entries",
+   "entries": 5,
+   "first": 59,
+   "last": 63,
+   "pages": "189",
+   "note": "entries 59-63 of 1891; 60 born 26 July, entered among September baptisms; 63 is a Latin entry transcribed from Trieste, born 13 May and baptised 15 June 1891",
+   "passes": [
+    "1"
+   ]
+  },
+  "222": {
+   "kind": "entries",
+   "entries": 6,
+   "first": 64,
+   "last": 69,
+   "pages": "190",
+   "note": "entries 64-69 of 1891; births out of order: 66 (15 September) after 65 (26 September); 67 and 69 born in August, baptised in October",
+   "passes": [
+    "1"
+   ]
+  },
+  "223": {
+   "kind": "entries",
+   "entries": 6,
+   "first": 70,
+   "last": 75,
+   "pages": "191",
+   "note": "entries 70-75 of 1891; births out of order: 72 born 2 October after 71 born 5 October; 75 born 18 October after 74 born 25 October; 70 born in September",
+   "passes": [
+    "1"
+   ]
+  },
+  "224": {
+   "kind": "entries",
+   "entries": 5,
+   "first": 76,
+   "last": 80,
+   "pages": "192",
+   "note": "entries 76-80 of 1891; religion written rim. kat. on this page; blank paper strip along the inner edge of the right page",
+   "passes": [
+    "1"
+   ]
+  },
+  "225": {
+   "kind": "entries",
+   "entries": 6,
+   "first": 81,
+   "last": 86,
+   "pages": "193",
+   "note": "entries 81-86 of 1891; pencil death notes and later Opazke notes",
+   "passes": [
+    "1"
+   ]
+  },
+  "226": {
+   "kind": "entries",
+   "entries": 7,
+   "first": 87,
+   "last": 93,
+   "pages": "194",
+   "note": "entries 87-93 of 1891; printed page number 194, repeated in pencil at the foot of the right page",
+   "passes": [
+    "1"
+   ]
+  },
+  "227": {
+   "kind": "entries",
+   "entries": 6,
+   "first": 94,
+   "last": 4,
+   "pages": "195",
+   "note": "entries 94-95 of 1891, then the heading Godina 1892 across the opening and entries 1-4 of 1892; printed page number 195, repeated in pencil at the foot; fragments of another leaf show beyond the right edge",
+   "passes": [
+    "1"
+   ]
+  },
+  "228": {
+   "kind": "entries",
+   "entries": 7,
+   "first": 5,
+   "last": 11,
+   "pages": "196",
+   "note": "entries 5-11 of 1892; entries 7 and 8 share one table row (twins); printed page number 196, repeated in pencil at the foot; short ink dashes in the empty row at the foot",
+   "passes": [
+    "1"
+   ]
+  },
+  "229": {
+   "kind": "entries",
+   "entries": 6,
+   "first": 12,
+   "last": 17,
+   "pages": "197",
+   "note": "Handwritten page heading Str. 197; pencil 197 at foot of right page. Entries 12-17 of 1892.",
+   "passes": [
+    "1"
+   ]
+  },
+  "230": {
+   "kind": "entries",
+   "entries": 6,
+   "first": 18,
+   "last": 23,
+   "pages": "198",
+   "note": "Handwritten page heading Str. 198; pencil 198 at foot of right page. Entries 18-23 of 1892.",
+   "passes": [
+    "1"
+   ]
+  },
+  "231": {
+   "kind": "entries",
+   "entries": 6,
+   "first": 24,
+   "last": 29,
+   "pages": "199",
+   "note": "Handwritten page heading Str. 199; pencil 199 at foot of right page. Entries 24-29 of 1892; a long correction note for entry 28 is written across both pages between entries 28 and 29.",
+   "passes": [
+    "1"
+   ]
+  },
+  "232": {
+   "kind": "entries",
+   "entries": 7,
+   "first": 30,
+   "last": 36,
+   "pages": "200",
+   "note": "Handwritten page heading Str. 200; pencil 200 at foot of right page. Entries 30-36 of 1892; entries 31 and 32 are twins sharing the parents, godparents and baptiser cells. A slip is pasted in the Opazke cell of entry 30.",
+   "passes": [
+    "1"
+   ]
+  },
+  "233": {
+   "kind": "entries",
+   "entries": 6,
+   "first": 37,
+   "last": 42,
+   "pages": "201",
+   "note": "Handwritten page heading Str. 201; pencil 201 at foot of right page. Entries 37-42 of 1892.",
+   "passes": [
+    "1"
+   ]
+  },
+  "234": {
+   "kind": "entries",
+   "entries": 6,
+   "first": 43,
+   "last": 48,
+   "pages": "202",
+   "note": "Handwritten page heading Str. 202; pencil 202 at foot of right page. Entries 43-48 of 1892. Small ticks in the margin by entries 47 and 48.",
+   "passes": [
+    "1"
+   ]
+  },
+  "235": {
+   "kind": "entries",
+   "entries": 7,
+   "first": 49,
+   "last": 55,
+   "pages": "203",
+   "note": "Handwritten page heading Str. 203; pencil 203 at foot of right page. Entries 49-55 of 1892. Ticks in the margin beside several entries.",
+   "passes": [
+    "1"
+   ]
+  },
+  "236": {
+   "kind": "entries",
+   "entries": 7,
+   "first": 56,
+   "last": 62,
+   "pages": "204",
+   "note": "Handwritten page heading Str. 204; pencil 204 at foot of right page. Entries 56-62 of 1892.",
+   "passes": [
+    "1"
+   ]
+  },
+  "237": {
+   "kind": "entries",
+   "entries": 7,
+   "first": 63,
+   "last": 69,
+   "pages": "205",
+   "note": "Handwritten page heading Str. 205; pencil 205 at foot of right page. Entries 63-69 of 1892. Ticks in the margin beside the entries.",
+   "passes": [
+    "1"
+   ]
+  },
+  "238": {
+   "kind": "entries",
+   "entries": 8,
+   "first": 70,
+   "last": 77,
+   "pages": "206",
+   "note": "Handwritten page heading Str. 206; pencil 206 at foot of right page. Entries 70-77 of 1892; entries 75 and 76 are twins. Ticks in the margin.",
+   "passes": [
+    "1"
+   ]
+  },
+  "239": {
+   "kind": "entries",
+   "entries": 8,
+   "first": 78,
+   "last": 85,
+   "pages": "207",
+   "note": "Handwritten page heading Str. 207; pencil 207 at foot of right page. Entries 78-85 of 1892; entries 80 and 81 are twins.",
+   "passes": [
+    "1"
+   ]
+  },
+  "240": {
+   "kind": "entries",
+   "entries": 7,
+   "first": 86,
+   "last": 5,
+   "pages": "208",
+   "note": "Handwritten page heading Str. 208; pencil 208 at foot of right page. Entries 86-87 of 1892, then the year heading Godina 1893 written across both pages and entries 1-5 of 1893. Pencil figures 1917 / 16 / 36 in the left margin beside entry 87. A slip is pasted over the Opazke cell of entry 86; the lower right corner is torn at entry 5.",
+   "passes": [
+    "1"
+   ]
+  },
+  "241": {
+   "kind": "second-exposure",
+   "entries": 0,
+   "first": null,
+   "last": null,
+   "pages": "208",
+   "note": "Second exposure of the opening on image 240 (Str. 208, entries 86-87 of 1892 and 1-5 of 1893) with the pasted slip lifted: under it the Opazke cell of entry 86 reads Dozvolom preč. biskup. Ordinarijata radi slabosti krštena u kući. That text is added to the row of entry 86 under image 240; no new rows.",
+   "passes": [
+    "1"
+   ]
+  },
+  "242": {
+   "kind": "entries",
+   "entries": 8,
+   "first": 6,
+   "last": 13,
+   "pages": "209",
+   "note": "Handwritten page heading Str. 209; pencil 209 at foot of right page. Entries 6-13 of 1893. Round parish office stamps in the baptiser and Opazke cells of entries 6 and 7. The corner of a torn leaf covers part of the baptism date of entry 13.",
+   "passes": [
+    "1"
+   ]
+  },
+  "243": {
+   "kind": "entries",
+   "entries": 8,
+   "first": 14,
+   "last": 21,
+   "pages": "210",
+   "note": "Handwritten page heading Str. 210 (an earlier leaf heading Str. 208 shows above it); pencil 210 at foot of right page. Entries 14-21 of 1893. A slip is pasted over the top of the Opazke cell of entry 14; the text under it is read from the second exposure, image 244.",
+   "passes": [
+    "1"
+   ]
+  },
+  "244": {
+   "kind": "second-exposure",
+   "entries": 0,
+   "first": null,
+   "last": null,
+   "pages": "210",
+   "note": "Second exposure of the opening on image 243 (Str. 210, entries 14-21 of 1893) with the pasted slip over the Opazke cell of entry 14 lifted. The text under it (home baptism permit; marriage 11.VIII.1919 with Franjo Španić, signed Ivan Vidas) is added to the row of entry 14 under image 243; no new rows.",
+   "passes": [
+    "1"
+   ]
+  },
+  "245": {
+   "kind": "entries",
+   "entries": 7,
+   "first": 22,
+   "last": 28,
+   "pages": "211",
+   "note": "Handwritten page heading Str. 211; pencil 211 at foot of right page; pencil ticks in the gutter. Entries 22-28 of 1893.",
+   "passes": [
+    "1"
+   ]
+  },
+  "246": {
+   "kind": "entries",
+   "entries": 7,
+   "first": 29,
+   "last": 35,
+   "pages": "212",
+   "note": "Handwritten page heading Str. 212; pencil 212 at foot of right page. Entries 29-35 of 1893.",
+   "passes": [
+    "1"
+   ]
+  },
+  "247": {
+   "kind": "second-exposure",
+   "entries": 0,
+   "first": null,
+   "last": null,
+   "pages": "212",
+   "note": "Second exposure of Str. 212 (image 246) with the slip beside entry 33 turned aside; the uncovered note is added to row 33 of image 246. At the far right edge, a fragment of writing on another leaf is only partly visible.",
+   "passes": [
+    "1"
+   ]
+  },
+  "248": {
+   "kind": "entries",
+   "entries": 6,
+   "first": 36,
+   "last": 41,
+   "pages": "213",
+   "note": "Handwritten page heading Str. 213; pencil 213 at foot of right page; round office stamp under the Opazke note of entry 36; a few letters of another leaf show at the right edge. Entries 36-41 of 1893.",
+   "passes": [
+    "1"
+   ]
+  },
+  "249": {
+   "kind": "entries",
+   "entries": 8,
+   "first": 42,
+   "last": 49,
+   "pages": "214",
+   "note": "Handwritten page heading Str. 214; pencil 214 at foot of right page; slips pasted in Opazke beside entries 42 and 47. A second, smaller hand from entry 44. Entries 42-49 of 1893.",
+   "passes": [
+    "1"
+   ]
+  },
+  "250": {
+   "kind": "second-exposure",
+   "entries": 0,
+   "first": null,
+   "last": null,
+   "pages": "214",
+   "note": "Second exposure of Str. 214 (image 249) with the slips beside entries 42 and 47 turned aside; the uncovered baptiser cell and notes are added to those rows of image 249 and the Opazke of entry 48 is empty.",
+   "passes": [
+    "1"
+   ]
+  },
+  "251": {
+   "kind": "entries",
+   "entries": 8,
+   "first": 50,
+   "last": 57,
+   "pages": "215",
+   "note": "Handwritten page heading Str. 215; pencil 215 at foot of right page; round office stamps under Opazke notes. Entries 50-57 of 1893, continuing from image 249; small upright hand with many later notes.",
+   "passes": [
+    "1"
+   ]
+  },
+  "252": {
+   "kind": "entries",
+   "entries": 8,
+   "first": 58,
+   "last": 65,
+   "pages": "216",
+   "note": "Handwritten page heading Str. 216; pencil 216 at foot of right page; round office stamp under the Opazke note of entry 65. Entries 58-65 of 1893.",
+   "passes": [
+    "1"
+   ]
+  },
+  "253": {
+   "kind": "entries",
+   "entries": 8,
+   "first": 66,
+   "last": 73,
+   "pages": "217",
+   "note": "Handwritten page heading Str. 217; pencil 217 at foot of right page; two letters of another leaf show at the right edge. Entries 66-73 of 1893.",
+   "passes": [
+    "1"
+   ]
+  },
+  "254": {
+   "kind": "entries",
+   "entries": 7,
+   "first": 74,
+   "last": 80,
+   "pages": "218",
+   "note": "Handwritten page heading Str. 218; pencil 218 at foot of right page; round office stamps under Opazke notes. Entries 74-80 of 1893; the last ruled space of the page is empty.",
+   "passes": [
+    "1"
+   ]
+  },
+  "255": {
+   "kind": "entries",
+   "entries": 7,
+   "first": 1,
+   "last": 7,
+   "pages": "219",
+   "note": "Handwritten page heading Str. 219; 219 at foot of right page; year heading 18 94 written large across the table; round office stamp at foot of right page; slip pasted in Opazke of entry 7. Entries 1-7 of 1894 (numbering restarts); entries 1-4 and 7 are births of November and December 1893 baptised in January 1894.",
+   "passes": [
+    "1"
+   ]
+  },
+  "256": {
+   "kind": "second-exposure",
+   "entries": 0,
+   "first": null,
+   "last": null,
+   "pages": "219",
+   "note": "Second exposure of image 255 (Str. 219) with the slip beside entry 7 turned aside; the baptiser cell and two Opazke notes under it are added to image 255 entry 7. No new entries.",
+   "passes": [
+    "1"
+   ]
+  },
+  "257": {
+   "kind": "entries",
+   "entries": 8,
+   "first": 8,
+   "last": 15,
+   "pages": "220",
+   "note": "Handwritten page heading Str. 220; 220 at foot of right page. Entries 8-15 of 1894 (entries 12 and 14 born December 1893).",
+   "passes": [
+    "1"
+   ]
+  },
+  "258": {
+   "kind": "entries",
+   "entries": 8,
+   "first": null,
+   "last": 23,
+   "pages": "221",
+   "note": "Handwritten page heading Str. 221; 221 at foot of right page; paper strips lie over the left and top margins; round office stamp in the baptiser cell of entry 17. Entries 16-23 of 1894.",
+   "passes": [
+    "1"
+   ]
+  },
+  "259": {
+   "kind": "entries",
+   "entries": 8,
+   "first": 24,
+   "last": 31,
+   "pages": "222",
+   "note": "Handwritten page heading Str. 222; 222 at foot of right page; slip pasted over the Opazke cell at entry 29. Entries 24-31 of 1894.",
+   "passes": [
+    "1"
+   ]
+  },
+  "260": {
+   "kind": "second-exposure",
+   "entries": 0,
+   "first": null,
+   "last": null,
+   "pages": "222",
+   "note": "Second exposure of image 259 (Str. 222) with the slip over the Opazke cell of entry 29 turned aside; the marriage note under it is added to image 259 entry 29. No new entries.",
+   "passes": [
+    "1"
+   ]
+  },
+  "261": {
+   "kind": "entries",
+   "entries": 8,
+   "first": 32,
+   "last": 39,
+   "pages": "223",
+   "note": "Handwritten page heading Str. 223; 223 at foot of right page; a faint round office stamp in the baptiser cell of entry 37. Entries 32-39 of 1894 (entry 34 born December 1893).",
+   "passes": [
+    "1"
+   ]
+  },
+  "262": {
+   "kind": "entries",
+   "entries": 9,
+   "first": 40,
+   "last": 48,
+   "pages": "224",
+   "note": "Handwritten page heading Str. 224; 224 at foot of right page; round office stamp at foot of the Opazke column. Entries 40-48 of 1894.",
+   "passes": [
+    "1"
+   ]
+  },
+  "263": {
+   "kind": "entries",
+   "entries": 9,
+   "first": 49,
+   "last": 57,
+   "pages": "225",
+   "note": "Handwritten page heading Str. 225; 225 at foot of right page. Entries 49-57 of 1894.",
+   "passes": [
+    "1"
+   ]
+  },
+  "264": {
+   "kind": "entries",
+   "entries": 9,
+   "first": 58,
+   "last": 66,
+   "pages": "226",
+   "note": "Handwritten page heading Str. 226; 226 at foot of right page; two round office stamps (Opazke column and foot of the page). Entries 58-66 of 1894.",
+   "passes": [
+    "1"
+   ]
+  },
+  "265": {
+   "kind": "entries",
+   "entries": 9,
+   "first": 67,
+   "last": 75,
+   "pages": "227",
+   "note": "Handwritten page heading Str. 227; 227 at foot of right page; a second upright hand writes entries 70-75; a long later note runs across both pages through entry 70. Entries 67-75 of 1894.",
+   "passes": [
+    "1"
+   ]
+  },
+  "266": {
+   "kind": "entries",
+   "entries": 8,
+   "first": 76,
+   "last": 83,
+   "pages": "228",
+   "note": "Handwritten page heading Str. 228.; 228 at foot of right page. Entries 76-83 of 1894. A second, upright hand writes the entries.",
+   "passes": [
+    "1"
+   ]
+  },
+  "267": {
+   "kind": "entries",
+   "entries": 8,
+   "first": 84,
+   "last": 91,
+   "pages": "229",
+   "note": "Handwritten page heading Str. 229.; 229 at foot of right page. Entries 84-91 of 1894.",
+   "passes": [
+    "1"
+   ]
+  },
+  "268": {
+   "kind": "entries",
+   "entries": 9,
+   "first": 92,
+   "last": 100,
+   "pages": "230",
+   "note": "Handwritten page heading Str. 230; 230 at foot of right page. Entries 92-100 of 1894. A pale streak runs across the left page over entries 94 and 95.",
+   "passes": [
+    "1"
+   ]
+  },
+  "269": {
+   "kind": "slate",
+   "entries": 0,
+   "first": null,
+   "last": null,
+   "pages": "",
+   "note": "Film end slate: END / PROJECT NUMBER CRO 00008 / ROLL NUMBER (empty) / LOCALITY OF RECORD ŽUPA: SENJ, HRVATSKA - CROATIA / TITLE OF RECORD MATIČNA KNJIGA RODJENIH 1878 - 1894 / ITEM 1. No register entries.",
    "passes": [
     "1"
    ]

@@ -17,9 +17,9 @@ on the same account, so ask before starting and send one "pane free" at the end 
 ## The control files (this PR)
 
 - `sources/senj-walk-ledger.json` (marriages and deaths 1734-1858, 592 images, all read; the 1790-91 Latin block, images 139-142 onward, still to be reread at higher zoom).
-- `sources/senj-walk-ledger-JWL.json` (births 1878-1894, 269 images): pass 1 done for images 25-33 and 70-71 only (both pages, every entry).
-  The 17 October sweep (images 158-166, 170, 206-239 except 207-208, 260-263) was read by a child's name, so it does not count as a read of every entry.
-- `sources/senj-walk-ledger-JW5.json` (births 1859-1877, 400 images): images 317 and 363-364 only.
+- `sources/senj-walk-ledger-JWL.json` (births 1878-1894, 269 images): **walked 30 November 2026**, all 269 images, 1,654 entries in
+  `sources/senj-entries-9R2D-JWL.tsv` (`notes/senj-births-1878-1894-walk.md`).
+- `sources/senj-walk-ledger-JW5.json` (births 1859-1877, 400 images): **walked 26 November 2026** (`notes/senj-births-1859-1877-walk.md`).
 - Ledgers for the other Senj books are opened when their image counts are measured (step 3 below).
 
 ## The order
