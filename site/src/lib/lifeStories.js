@@ -4,7 +4,7 @@
    Each entry here is hand-written prose that used to be a page of its own (Hedviga's was /hedviga/, 211 lines of Astro); it is the same words, moved
    under the person's page and cut into the stops. `chapters` are {title, body, grade} in markdown (grade: doc | inf | lore | tree), `lore` the claims the
    family makes beside what the record holds, and `photos` the pictures. The entry is a function of u() so a link carries the deployment base.
-   A person with no entry here keeps the chart page. Nothing about a living person goes in an entry: their name and relationship are drawn from the
+   A person with no entry here keeps the chart page. An entry with `keep` adds a life to the page and leaves the data's own parts on it. Nothing about a living person goes in an entry: their name and relationship are drawn from the
    family data under the living rule, and the prose may not give them a date or a place. */
 export const STORIES = {
   "hedviga-blazevic": (u) => ({
@@ -227,6 +227,101 @@ A man born in 1923 was **twenty-one or twenty-two** in that campaign — precise
     photos: [
       { src: "/photos/line/4503429-blazevic-grave.jpg", alt: "The Blažević family grave at Senj, with Oto's name on it",
         cap: "LJUBOMIR BLAŽEVIĆ ✳1891 †1966 · MILKA BLAŽEVIĆ <em>rod.</em> PAPIĆ ✳1886 †1971 · <strong>OTO BLAŽEVIĆ ✳1923 †1945</strong> · MARIO BLAŽEVIĆ ✳1933 †1984 — and, on a later plaque, KATA ✳1924 †2007 and LEO ✳1920 †2008." },
+    ],
+  }),
+  /* Retold on 30 November 2026 from the family's eulogy, which the tree carries as a note and which is no longer printed
+     (data/notes-withheld.tsv). In this archive's words, about Ken only: no living person is named or described. `keep` leaves the
+     line of fathers, the marriage and the photographs on the page as they are for everybody else. */
+  "kenneth-lindsay-d-arcy": (u) => ({
+    keep: true,
+    lede: "A Sandgate boy who lost his father at nine, served in the navy, spent 32 years with National Mutual, and was remembered for his wit, his sport and his gift for friendship.",
+    chapters: [
+      {
+        title: "Born at Sandgate, 17 August 1927", grade: "lore",
+        body: `Ken was the youngest of five children of [Ivy](${u("/people/ivy-miriam-sneyd/")}) and [Lindesay D'Arcy](${u("/people/lindesay-atkinson-d-arcy/")}).`,
+      },
+      {
+        title: "A Clayfield childhood", grade: "lore",
+        body: `He grew up in an old Queenslander at **Clayfield**: backyard cricket, cowboys and Indians, marbles, table tennis, a scooter and a home-made go-cart. A bicycle was forbidden as too dangerous, and so was kicking a football in the yard, for the garden's sake.
+
+His father was a very keen gardener. Ken once fell out of a mango tree into his father's liquid manure, and what upset his father was the manure that had been spilt. As the youngest he had a job of his own: swatting the mosquitoes on his father's bare back while his father hosed in the late afternoon, sometimes for hours. The good part, Ken said, was the long talks.
+
+There were camps at the beach every Easter and for six weeks at Christmas, plenty of card games and visitors, and an African grey parrot that called “Come in” when anybody knocked, whether the family was home or not.`,
+      },
+      {
+        title: "Without his father, from 1936", grade: "lore",
+        body: `Ken was nine when his father died without warning. Ivy had five children to support and only the eldest, [Viv](${u("/people/vivian-lindsay-d-arcy/")}), was working. She took in boarders, and there could be thirteen at the table. Ken called their position “a spot of bother”.
+
+He and his brother [Bill](${u("/people/arthur-neville-d-arcy/")}) went to the Savoy picture theatre in Clayfield on Friday nights, where Ken began smoking, at nine, on cigarettes bought with the picture money and lit with stolen matches. Told on and banned for a year, they were back the next Friday. Throwing stones onto tin roofs on the way home was, in his words, “good clean fun”.`,
+      },
+      {
+        title: "School at Ascot and Brisbane State High", grade: "lore",
+        body: `At **Ascot State School** he came first or second in class, but sport came first with him: he would throw his lunch into the incinerator to get to the oval sooner. A full forward at Australian Rules, he believed he would have made the Queensland schoolboys' side had the national titles in Hobart not been cancelled when the Second World War began.
+
+At **Brisbane State High** his results were mixed. He was perversely proud of scoring 3% in Junior chemistry, and he failed Latin because he saw no point in it, but did well in mathematics and English. At **15** he started work at Union Trustees, where his father had worked.`,
+      },
+      {
+        title: "The navy, 1944 to 1947", grade: "lore",
+        body: `He had his navy medical on his **17th birthday** in 1944 and began training as a sick bay attendant in Melbourne in February 1945, glad to be in the navy and away from home. A few months on Thursday Island later that year sharpened his table tennis. The war ended, but he still had his term to serve, and he was discharged early in 1947.
+
+Once, off duty, he fell asleep on a ship's deck and was so badly sunburnt that he was ill for days. He always wondered whether it had something to do with the many melanomas of his later life.`,
+      },
+      {
+        title: "Toowoomba and Dell, 1948 to 1952", grade: "lore",
+        body: `Back at Union Trustees, and engaged for a time to a young woman from the office, he was transferred to **Toowoomba** in 1948. Working there was the 19-year-old [Audrey “Dell” Murdoch](${u("/people/audrey-dell-murdoch/")}). The young women of the office had been looking forward to the new man from Brisbane, and Dell remembered that when he walked in he was a great disappointment. He remembered no first impression of her at all.
+
+They came to know each other at table tennis, where Dell got the giggles every time she lost a point. His humour won her over. Transferred back to Brisbane, he wrote to her most days of their engagement, and a letter was usually waiting when she walked home for lunch. They married on **5 April 1952**.`,
+      },
+      {
+        title: "Table tennis", grade: "lore",
+        body: `In Brisbane he became a good **A grade** player. He once beat a teenager who had not lost for three seasons and who cried at the result, and who later won the Australian championship.`,
+      },
+      {
+        title: "Brisbane and Townsville, from the 1950s", grade: "lore",
+        body: `Ken and Dell rented a flat at Auchenflower, saved for a block at **Stafford** and built there, the first of four houses they built together. Their neighbours stayed friends for life. He was at none of his three children's births: he was playing golf, or asleep and not to be woken.
+
+In **1963** National Mutual made him district sales manager for North Queensland, and the family moved to **Townsville** for what was remembered as perhaps their best ten years together. He travelled most weeks but was seldom away at weekends, which had the North Queensland club on Friday nights and golf on Saturdays, and still room for the mowing, the garden and the pool, tennis, backyard cricket and football. He called basketball “that stupid bloody American game”, then learned its rules because his children played it. Each Christmas the family drove to Brisbane, Toowoomba and the Gold Coast.`,
+      },
+      {
+        title: "Illness and Cyclone Althea, 1971", grade: "lore",
+        body: `Late in 1971 a stone thrown by a lawn mower struck his leg and led to a serious kidney illness, **acute nephritis**, the first of several brushes with death.
+
+About then he and Dell built at **Mundingburra**, and **Cyclone Althea** wrecked much of the new house with the family inside. On the night, Ken and some friends had stayed at the club until about ten, on the general view that cyclones always missed Townsville. This one did not.`,
+      },
+      {
+        title: "Perth, and the 1974 floods", grade: "lore",
+        body: `In **1972** he became National Mutual's state sales manager for Western Australia, and the family left rugby league country for Perth and Australian Rules. The family moved back to Brisbane at the end of 1973, and Ken went back to Perth to finish there. On the golf course one Saturday somebody mentioned floods in Brisbane: the family's furniture and most of their other belongings were in storage at Rocklea, under water. He came back for good in early 1974 as state sales manager in Queensland.`,
+      },
+      {
+        title: "Retirement, 1982", grade: "lore",
+        body: `He retired on **17 August 1982**, his 55th birthday, after 32 years with National Mutual, and was given a “This is Your Life” book. His letter accepting early retirement said: “I do look forward to receiving a Bank cheque for my lump sum payment – in my mailbox on 17 August 1982.”
+
+Golf filled much of the time, with friends who stayed friends after he could no longer play, and Tuesday lunches with them at a café in Sinnamon Park. He drew close to his brothers and sisters again: he supported Bill when Bill's health failed, and looked after the affairs of his sister [Val](${u("/people/valma-d-arcy/")}) until days before his own death. After Bill died he made contact with Bill's family in England, who came to know their Australian relatives and visited several times.`,
+      },
+      {
+        title: "Melanoma", grade: "lore",
+        body: `The first of some **twenty melanomas** was removed shortly before he retired, and many operations followed, among them an aneurysm repair in 1991 that he only just survived. His recoveries could be measured on the golf course: putting after two weeks, chipping after three, nine holes after six. Given a few months to live, he lived more than four years. Largely housebound at the end, he watched any sport on television, saw friends and family, and emailed them, having once sworn he would never sit in front of a computer. Dell nursed him devotedly.`,
+      },
+      {
+        title: "What he was like", grade: "lore",
+        body: `**Witty**, quickly and without effort, to the end. He liked people, liked a chat and liked making them laugh, and friends made young or old tended to stay. He would bring one or two home for tea at short notice, and Dell would produce a meal that looked long planned.
+
+**Direct.** Nobody was left wondering what he thought or expected. What seemed strict to young children, with a look that settled most things on long car trips, later seemed simply the way he was, at home and at work. There was a gruff and grumpy side, and a love of teasing. He was **stubborn** on politics and religion, whatever the argument against him, and not at all religious.
+
+**Resilient.** In bad health, with a damaged house or lost belongings, he did not complain; he did what had to be done and moved on.
+
+**Loyal.** Family mattered to him above all, and he could be counted on for help, whether with a garden or odd jobs.
+
+**Sporting.** Table tennis, golf, Australian Rules, and in later years a Brisbane Lions season ticket and family meetings at the Gabba.`,
+      },
+      {
+        title: "His death, 3 March 2010", grade: "lore",
+        body: `He had said that he was so against having a eulogy that he meant to come back and haunt whoever gave one. He died in Brisbane, after just under 58 years of marriage.`,
+      },
+      {
+        title: "", grade: "",
+        body: `These are family memories, retold from what was said of him at his funeral in March 2010. This archive has not set a record against them.`,
+      },
     ],
   }),
 };

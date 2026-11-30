@@ -68,6 +68,7 @@ HAND_KEPT = {
     "corrections.json":      "where this archive disagrees with the tree",
     "questions.json":        "the open questions",
     "sources.json":          "what this archive is built from",
+    "source-links.json":     "where a title or a register volume the pages name can be followed, typed by hand; read by the kit's sourcelink.py in the build",
     "trees.json":            "the trees this archive reads",
     "sovereignty.json":      "which state held which place, when",
     "namefold.json":         "surname folding, by hand",
