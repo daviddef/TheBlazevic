@@ -4,6 +4,3 @@
 # matches a year outside the living window, stops the build. No name of a living person is written in it.
 #
 # id|find|replace|why
-@I20@|I was born in {Y} and they moved|I was born in [year withheld] and they moved|the speaker, a living son, gives his own birth year
-@I20@|Gayle in {Y} and Graham in {Y}|Gayle in [year withheld] and Graham in [year withheld]|two living children's birth years
-@I20@|{Y} saw the arrival of his first grandchildren|[year withheld] saw the arrival of his first grandchildren|the birth year of living grandchildren
