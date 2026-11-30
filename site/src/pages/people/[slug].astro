@@ -654,7 +654,7 @@ const SPOUSES = STORYMODE && !OWN ? spouses.filter((r) => !heldOutRow(r)).map(sp
     {/* WHAT THIS ARCHIVE HAS READ FOR THIS PERSON: after the six sections, as the spec's local "more" sections */}
     {read.length > 0 && (
       <PersonSection kind="more" title="What the registers say">
-        <div class="lab">{read.length} {read.length === 1 ? "document" : "documents"} read</div>
+        <div class="lab">{`${read.length} ${read.length === 1 ? "document" : "documents"} read`}</div>
         <h3>What the registers say about {p.given || p.name}</h3>
         <table class="reg">
           <thead><tr><th style="width:8%">Year</th><th style="width:16%">Document</th>
@@ -678,7 +678,7 @@ const SPOUSES = STORYMODE && !OWN ? spouses.filter((r) => !heldOutRow(r)).map(sp
 
     {snaps.length > 0 && (
       <PersonSection kind="more" title="The register pages themselves">
-        <div class="lab">{snaps.length} {snaps.length === 1 ? "page" : "pages"} kept</div>
+        <div class="lab">{`${snaps.length} ${snaps.length === 1 ? "page" : "pages"} kept`}</div>
         <p class="dek">The page as it was read, with the film, the image number and a link to the
         viewer. <a href={u("/snapshots/")}>What a snapshot is and is not →</a></p>
         {snaps.map((s) => <Snapshot s={s} compact linkable={publicHref} />)}
