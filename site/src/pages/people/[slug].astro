@@ -287,7 +287,9 @@ const FAM = !LIVE ? (() => {
 })() : null;
 /* the line of fathers above the parents, as far as the record goes (kit ancestryOf); where a parent's sex is not recorded the line stops there. The three
    hand-written lives are left as they were and have none. */
-const THREADS = FAM && !LS && TREE_BY[p.id] ? ancestryOf(TREE_BY, p.id, null, RULE) : [];
+/* a life that REPLACES what the data would show; an entry with `keep` only adds to it */
+const OWN = !!LS && !LS.keep;
+const THREADS = FAM && !OWN && TREE_BY[p.id] ? ancestryOf(TREE_BY, p.id, null, RULE) : [];
 const STORY = FAM ? storyOf(LS ? LS.chapters : [], FAM, [], { b: saidDate(p.born), d: saidDate(p.died) }, THREADS) : [];
 const STORYMODE = !LIVE && !!FAM && (!!LS || hasStory(STORY));
 const PID = String(p.id).replace(/@/g, "");
@@ -299,7 +301,7 @@ const LOOKED = STORYMODE ? lookedFor(p) : null;
 const spouseLine = (r) => ({ name: displayName(r.name, { style: "titleCase" }), href: r.slug && hasPage.has(r.slug) ? u(`/people/${r.slug}/`) : "",
   living: livingRow(r) || isLivingKit({ id: r.id || r.slug, born: canonDate(r.born), died: canonDate(r.died), ...ruleOf(r.born, r.died), saidLiving: r.living === true || undefined, citations: [] }, RULE),
   married: r.marriedDate ? saidDate(r.marriedDate) : "", where: r.marriedPlace || "" });
-const SPOUSES = STORYMODE && !LS ? spouses.filter((r) => !heldOutRow(r)).map(spouseLine) : [];
+const SPOUSES = STORYMODE && !OWN ? spouses.filter((r) => !heldOutRow(r)).map(spouseLine) : [];
 ---
 {LIVE ? (
 <Base title={p.name} noindex unstructured noautolink={true} ownHeader
@@ -499,7 +501,7 @@ const SPOUSES = STORYMODE && !LS ? spouses.filter((r) => !heldOutRow(r)).map(spo
         {LS.photosNote && <p class="note" set:html={LS.photosNote}></p>}
       </Fragment>
     )}
-    {!LS && mine.length > 0 && (
+    {!OWN && mine.length > 0 && (
       <Fragment slot="media">
         <p class="dek">{mine.filter((m) => m.kind === "document").length} document{
           mine.filter((m) => m.kind === "document").length === 1 ? "" : "s"} and {

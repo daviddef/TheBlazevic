@@ -276,8 +276,31 @@ def _redactions():
 REDACT = _redactions()
 
 
+def _withheld():
+    """data/notes-withheld.tsv: id|find|replace|why. A whole note the tree carries that this archive does not print as it stands. The note
+    containing `find` is dropped (`replace` empty) or printed as `replace` instead. A row that matches no note stops the build."""
+    out = {}
+    path = os.path.join(ROOT, "data", "notes-withheld.tsv")
+    if os.path.exists(path):
+        for line in open(path, encoding="utf-8"):
+            if line.startswith("#") or line.count("|") < 3:
+                continue
+            f = line.rstrip("\n").split("|")
+            if not f[1]:
+                sys.exit(f"data/notes-withheld.tsv: a row for {f[0]} has nothing to find")
+            out.setdefault(f[0].strip(), []).append((f[1], f[2]))
+    return out
+
+
+WITHHELD = _withheld()
+
+
 def redacted_notes(p):
     notes = [clean(n) for n in p["notes"] if clean(n)]
+    for find, repl in WITHHELD.get(p["id"], []):
+        if not any(find in n for n in notes):
+            sys.exit(f"data/notes-withheld.tsv: a row for {p['id']} no longer matches its notes: {find[:40]!r}")
+        notes = [n for n in (repl if find in n else n for n in notes) if n]
     cut = livingset.cutoff_year()
     for find, repl in REDACT.get(p["id"], []):
         rx = re.compile(re.escape(find).replace(re.escape("{Y}"), r"((?:19|20)\d\d)"))

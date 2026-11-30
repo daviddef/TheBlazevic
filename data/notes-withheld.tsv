@@ -1,0 +1,7 @@
+# Whole notes carried in the tree that this archive does not print as they stand. tools/build_site_data.py reads it.
+# `find` is a few words from the note (never a living person's name). The note is dropped when `replace` is empty, and printed as
+# `replace` otherwise. A row that matches no note stops the build (the tree changed: look again).
+#
+# id|find|replace|why
+@I20@|EULOGY FOR DAD||the family's eulogy, not printed as written (owner's decision, 30 November 2026); what it says about him is retold in site/src/lib/lifeStories.js
+@I78@|mentioned he was part of communist party|A family member mentioned he was part of the communist party.|printed without the name of the person who said it (owner's decision, 30 November 2026)
