@@ -1,12 +1,16 @@
 {
- "individuals": 4488,
- "kept": 4074,
+ "individuals": 4487,
+ "kept": 4073,
  "living": 106,
  "living_policy": "omit",
  "undated_dropped": 43,
- "birth_year_estimated": 951,
- "death_year_estimated": 2287,
- "placed_from_relative": 1855,
+ "birth_year_estimated": 950,
+ "death_year_estimated": 2288,
+ "birth_year_approximate": 392,
+ "death_year_approximate": 178,
+ "death_place_not_drawn": 2852,
+ "death_place_words_only": 443,
+ "placed_from_relative": 1854,
  "dropped_unplaced": 307,
  "unresolved_places": {
   "Queensland, Australia": 18,
@@ -145,6 +149,6 @@
   "living_name_and_family_only": 34,
   "listed_in_tree_cards_tsv": 7,
   "placeholder_flagged": 3,
-  "in_tree_json_total": 4522
+  "in_tree_json_total": 4521
  }
 }

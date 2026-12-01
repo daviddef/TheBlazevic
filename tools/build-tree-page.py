@@ -22,6 +22,13 @@ PLACES are resolved through data/tree-page/place_map.json, never guessed: a plac
 accepted; the archive's own era-towns.tsv points are used for the rest it holds; anything else is listed in tree.report.json (unresolved_places) and the person is
 placed at a relative's birth place or left off, and said so.
 
+A PLACE OF DEATH AND AN EXACT YEAR ARE STATED ONLY WHERE THE RECORD HAS THEM (family-tree-page 1.7.5). A place of death comes from the register's DEATH event and nothing
+else: never the burial the register's `died` falls back to when there is no death event, never a residence, never the birth place. With none drawn, tree.json says `dpu`
+(and `dpt`, the record's own words, where they name a place the map cannot show). A year the record gives as approximate, bounded or ranged, or that comes from a
+christening or a burial, is `bye` / `dya` («c.»); `dye` («?») means only that no year of death is recorded, or that the record says only «after» a year. Where this
+archive's corrections (site/src/data/corrections.json) give another year, doubt one, or say a death is not this person's, the page follows the correction: the tables
+YEARS_AS_CORRECTED, NO_DEATH_PLACE and CARD_NO_DEATH below, each held to the register's present value (the build stops when it changes).
+
 A ROUTE (three or more places) is carried whole for a person whose tree says where they came from: an `immigration` event with the detail «From Zimbabwe»
 puts Zimbabwe between the birth place and the place of arrival (Hedviga: Senj, Zimbabwe, Johannesburg). A stop with no year is an undated arrival.
 """
@@ -31,12 +38,65 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "site", "src", "data")
 OUT = os.path.join(ROOT, "data", "tree-page")
 TP = os.path.join(ROOT, "tools", "tree-page")
+sys.path.insert(0, TP); sys.dont_write_bytecode = True
+from gedcom_to_tree import exact_date      # the converter's own test of an exact date, so the maps and the cards agree
 EXT = os.path.join(TP, "painted-lines.ext.html")
 HOST = "blazevic.defranceski.com"
 ATLAS_CANDIDATES = [os.environ.get("RECORD_ATLAS", ""), os.path.expanduser("~/Projects/Family Projects/Record Atlas"),
                     os.path.join(os.path.dirname(ROOT), "Record Atlas")]
 INPUTS = ["people.json", "families.json", "living.json", "corrections.json"]
 FULLDATE = re.compile(r"^\d{1,2} (?:JAN|FEB|MAR|APR|MAY|JUN|JUL|AUG|SEP|OCT|NOV|DEC) \d{4}$")   # "20 APR 1779", "9 JUN 1628": this archive's own stored shape (GEDCOM, upper-case month); a day is present, no ABT / BEF / AFT / TO / FROM / BET / EST word, no long month, no note
+
+# THE DATES THE ARCHIVE'S OWN CORRECTIONS CHANGE OR DOUBT. id -> {"born" / "died": (the register's value, what the page is given)}. The new value is a GEDCOM date: plain
+# where the correction states the date, «ABT» where it doubts it, reads it by inference or gives a baptism, «AFT» where it gives only a bound, "" where it says no year of
+# death stands. The person page prints the register's value with the correction beside it; the tree prints one year, so it takes the corrected one.
+YEARS_AS_CORRECTED = {
+    # deaths
+    "I361":    {"died": ("BEF 1850", "AFT 1884")},                      # after 1884 and before 26 July 1907
+    "I3436":   {"died": ("ABT 5 MAY 1971", "25 OCT 1970")},
+    "I508310": {"died": ("28 MAR 1944", "13 APR 1972")},                # 28 March 1944 is the day of a marriage
+    "I504984": {"died": ("6 APR 1977", "6 APR 1974")},
+    "I508322": {"died": ("12 JUN 1912", "ABT 12 JUN 1952")},            # «read here as 1952»
+    "I508759": {"died": ("1880", "")},                                  # the 1880 entry is a baby of fourteen days, not this person
+    "I511548": {"died": ("1845", "")},                                  # «Death year 1845: not found»
+    "I505286": {"died": ("5 AUG 1900", "ABT 5 AUG 1900")},              # no document behind the death at all
+    "I511762": {"died": ("1845", "ABT 1845")},                          # 1845 deaths the archive says may be entered from memory
+    "I511767": {"died": ("1845", "ABT 1845")},
+    "I506551": {"died": ("1845", "ABT 1845")},
+    "I506232": {"died": ("19 APR 1728", "ABT 19 APR 1728")},            # the person's own notes: «19 Apr 1727-19 Apr 1728»
+    "I506745": {"died": ("1774", "ABT 1774")},                          # the death event's note: «Some refs give date as 1772?»
+    # births
+    "I508750": {"born": ("1869", "22 NOV 1868")},
+    "I508364": {"born": ("1862", "9 SEP 1861")},
+    "I509165": {"born": ("1884", "2 DEC 1883")},
+    "I508904": {"born": ("1882", "27 JAN 1883")},
+    "I509135": {"born": ("1893", "9 OCT 1892")},
+    "I508351": {"born": ("1885", "17 DEC 1884")},
+    "I508789": {"born": ("1860", "30 MAY 1859")},
+    "I508349": {"born": ("1858", "ABT 1854")},                          # a baptism
+    "I508369": {"born": ("1855", "ABT 1854")},                          # a baptism
+    "I508429": {"born": ("1849", "ABT 1847")},                          # a baptism
+    "I511612": {"born": ("4 MAR 1846", "ABT 1846")},                    # a baptism
+    "I506459": {"born": ("1850", "ABT 1850")},                          # a baptism
+    "I505760": {"born": ("31 MAR 1647", "ABT 31 MAR 1647")},            # the birth event is noted as the baptism
+    "I506736": {"born": ("11 JAN 1786", "ABT 11 JAN 1786")},            # the birth event's note gives it as the baptism date
+    "I508466": {"born": ("1844", "ABT 1864")},                          # «so born about 1864»
+    "I508323": {"born": ("1861", "ABT 1860")},                          # «probably 4 July 1860»
+    "I3434":   {"born": ("6 AUG 1886", "ABT 6 AUG 1886")},              # no such baptism in 1886; one of 1896 stands
+    "I508714": {"born": ("1864", "ABT 1864")},
+    "I511836": {"born": ("1809", "ABT 1809")},
+    "I510440": {"born": ("1860", "ABT 1860")},                          # the one baptism read is of 1861
+    "I502839": {"born": ("1621/22", "ABT 1621")},                       # two years, no month: not one exact year
+}
+# A death event's place that is not drawn: id -> (the register's value, why).
+NO_DEATH_PLACE = {
+    "I508759": ("Senj, Croatia, Senj, Općina Senj, Lika-Senj County, Croatia", "the death cited is a baby's, not this person's (corrections)"),
+    "I505286": ("Trebinje", "the archive's correction: no document behind the death, and the bare word is not evidence"),
+    "I502880": ("Averham, Nottinghamshire, England", "two death events name two places (the other is Mansfield)"),
+}
+# Conflict cards (a death only) whose year of death the archive says is not theirs, or cannot stand: id -> the register's value.
+CARD_NO_DEATH = {"I509450": "4 AUG 1846", "I511707": "1896"}
+NOT_PLACE = re.compile(r"https?://|^\(\s*(unmarried )?vp\s*\)$|^died young$", re.I)   # a citation, «(vp)», «Died young»: not a place of death
 
 def jl(path): return json.load(io.open(path, encoding="utf-8"))
 def run(args):
@@ -55,6 +115,40 @@ def atlas_path():
     for c in ATLAS_CANDIDATES:
         if c and os.path.exists(os.path.join(c, "data", "places.json")): return c
     sys.exit("Record Atlas checkout not found (set RECORD_ATLAS)")
+
+# ---------------------------------------------------------------- what the page may say of a birth and a death
+def death_words(s):
+    """The part of a death event's place that can be quoted as a place of death: nothing from «buried» on (a burial place written in the death field), no leading date, and
+    nothing at all for a citation or a note that names no place."""
+    s = re.split(r"(?i)\bburied\b", str(s or ""))[0].strip(" ,;")
+    s = re.sub(r"^\d{1,2} [A-Za-z]{3,9} \d{4}\s+", "", s)
+    return "" if NOT_PLACE.search(s) else s
+
+def when(p):
+    """One person's birth and death as the tree page may state them. `born` / `died` are GEDCOM dates; `born_from` is "birth" or "christening" (the register's `born`
+    falls back to a christening or baptism), `died_from` is "death" or "burial" (its `died` and `diedPlace` fall back to the burial); `dplace` is a DEATH event's place only."""
+    i = p["id"].strip("@")
+    kinds = {e.get("kind") for e in p.get("events") or []}
+    born, died = gdate(p.get("born") or p.get("byear")), gdate(p.get("died") or p.get("dyear"))
+    w = {"born": born, "died": died, "born_changed": False, "died_changed": False,
+         "born_from": "christening" if "birth" not in kinds and kinds & {"christening", "baptism"} else "birth",
+         "died_from": "burial" if "death" not in kinds and "burial" in kinds else "death"}
+    w["dplace"] = death_words(p.get("diedPlace")) if w["died_from"] == "death" else ""
+    for field, (have, new) in YEARS_AS_CORRECTED.get(i, {}).items():
+        if gdate(p.get(field)) != have: sys.exit("YEARS_AS_CORRECTED: the register's %s for %s is no longer %r; read the correction again" % (field, i, have))
+        w[field] = new; w[field + "_changed"] = True
+    if i in NO_DEATH_PLACE:
+        if gdate(p.get("diedPlace")) != NO_DEATH_PLACE[i][0]: sys.exit("NO_DEATH_PLACE: the register's death place for %s is no longer %r; decide it again" % (i, NO_DEATH_PLACE[i][0]))
+        w["dplace"] = ""
+    return w
+
+def approximate(date, source):
+    """Not an exact year: from a christening or burial, or anything but a plain calendar date (the converter's own rule)."""
+    return source in ("christening", "burial") or not exact_date(date)
+
+def after(date):
+    """Only a lower bound (AFT, or FROM with no end): the year is not a year of death."""
+    return bool(re.match(r"(AFT|FROM)\b(?!.*\bTO\b)", str(date or "").strip().upper()))
 
 # ---------------------------------------------------------------- people.json -> a small GEDCOM
 def gdate(v):
@@ -95,12 +189,15 @@ def write_ged(people, path):
                 if k not in fam_of_spouse[p["id"]]: fam_of_spouse[p["id"]].append(k)
     for p in people:
         out += ["0 %s INDI" % p["id"], "1 NAME %s /%s/" % (p.get("given") or "", p.get("surname") or ""), "1 SEX %s" % (p.get("sex") if p.get("sex") in ("M", "F") else "U")]   # never inferred from a name: no recorded sex is U
+        w = when(p)
         if p.get("born") or p.get("bornPlace") or p.get("byear"):
-            out.append("1 BIRT"); out.append("2 DATE %s" % gdate(p.get("born") or p.get("byear")))
+            out.append("1 BIRT" if w["born_from"] == "birth" else "1 CHR"); out.append("2 DATE %s" % w["born"])      # CHR: the converter writes the year as approximate (bye)
             if p.get("bornPlace"): out.append("2 PLAC %s" % p["bornPlace"])
         if p.get("died") or p.get("diedPlace") or p.get("dyear") or p.get("burial"):
-            out.append("1 DEAT"); out.append("2 DATE %s" % gdate(p.get("died") or p.get("dyear")))
-            if p.get("diedPlace"): out.append("2 PLAC %s" % p["diedPlace"])
+            if w["died_from"] == "burial": out += ["1 BURI", "2 DATE %s" % w["died"]]      # a burial: recorded as dead, the year approximate (dya), no place of death
+            else:
+                out.append("1 DEAT"); out.append("2 DATE %s" % w["died"])
+                if w["dplace"]: out.append("2 PLAC %s" % w["dplace"])
         for e in p.get("events") or []:
             if e.get("kind") in ("residence", "immigration", "emigration", "census") and e.get("place"):
                 out += ["1 RESI", "2 DATE %s" % gdate(e.get("date")), "2 PLAC %s" % e["place"]]
@@ -194,15 +291,17 @@ def build(a):
         # counts, as it does there. A count only, never what a row says; omitted when 0; only for people drawn here, who are all in people.json, which holds no living person.
         n = fix_n.get("@%s@" % p["id"].strip("@"), 0)
         if n: p["cx"] = n
-        if FULLDATE.match(str(src.get("born") or "")): p["bd"] = src["born"]
-        if FULLDATE.match(str(src.get("died") or "")): p["dd"] = src["died"]
+        # ... and only where it is the date of the birth or death itself and the page does not doubt or correct it (never a christening's, a burial's or a corrected one)
+        w = when(src) if src else None
+        if w and w["born_from"] == "birth" and not w["born_changed"] and FULLDATE.match(str(src.get("born") or "")): p["bd"] = src["born"]
+        if w and w["died_from"] == "death" and not w["died_changed"] and FULLDATE.match(str(src.get("died") or "")): p["dd"] = src["died"]
         p["page"] = "/people/%s/" % slugs[p["id"]] if p["id"] in slugs else None
         if p["page"] is None: p.pop("page")
     t["lines"] = [{"sur": f["label"], "host": HOST} for f in top] + [{"sur": "Other", "host": HOST}]
     t["meta"].update({"rowLabel": "Family line", "lineLabel": "Family line"})
     mark_relative_places(t, people)
     drop_conflicts(t, tree)
-    keep_death_place(t, people)
+    mark_after(t, people)
     add_routes(t, people)
     t["undrawn"] = undrawn_cards(t, people, key_i, tree)
     io.open(tree, "w", encoding="utf-8").write(json.dumps(t, ensure_ascii=False, separators=(",", ":")))
@@ -222,7 +321,8 @@ CARDS_TSV = os.path.join(ROOT, "data", "tree-cards.tsv")
 FLOOR_FROM = datetime.date.today().year - 110   # the converter's floor: no death recorded and born this year minus 110 or later
 
 def circa(v):
-    """A date the register gives as an estimate, a bound or a range (ABT, EST, CAL, BEF, AFT, BET, TO, FROM): the year on a card is then approximate (`bye` / `dye`)."""
+    """A date the register gives as an estimate, a bound or a range (ABT, EST, CAL, BEF, AFT, BET, TO, FROM). Until 1.7.5 such a death was `dye`; a card born after 1920
+    keeps it, because the Record Atlas Tree Canvas treats `dye` there as «may be living»."""
     return bool(re.match(r"^(ABT|EST|CAL|BEF|AFT|BET|TO|FROM)\b", str(v or "").strip().upper()))
 
 def read_cards():
@@ -294,16 +394,24 @@ def undrawn_cards(t, people, key_i, tree):
              "line": key_i.get(s.get("family"), 7), "father": f, "mother": m, "spouse": sorted(set(link(rel.get("spouses")))), "kids": sorted(set(link(rel.get("children"))))}
         c["unplaced"] = True
         if cand[i] in ("details", "conflict"):
-            b, d = yr(s.get("born")) or s.get("byear"), yr(s.get("died")) or s.get("dyear")
+            w = when(s)
+            b = yr(w["born"]) if w["born_changed"] else yr(w["born"]) or s.get("byear")
+            d = yr(w["died"]) if w["died_changed"] else yr(w["died"]) or s.get("dyear")
+            born_any = b
             if cand[i] == "conflict":
                 # the recorded birth and death cannot both be true (died before born, or over 110 years): the card shows the DEATH only (David, 17 November 2026)
                 b = None; d = d if d is not None else yr(conf[i].get("died"))
+                if i in CARD_NO_DEATH:
+                    if gdate(s.get("died")) != CARD_NO_DEATH[i]: sys.exit("CARD_NO_DEATH: the register's died for %s is no longer %r; decide it again" % (i, CARD_NO_DEATH[i]))
+                    d = None
             if b is not None:
                 c["by"] = b
-                if circa(s.get("born")): c["bye"] = True
+                if approximate(w["born"], w["born_from"]): c["bye"] = True
             if d is not None:
                 c["dy"] = d
-                if circa(s.get("died")): c["dye"] = True
+                if after(w["died"]): c["dye"] = True
+                elif approximate(w["died"], w["died_from"]): c["dya"] = True
+                if circa(s.get("died")) and (born_any or 0) > 1920: c["dye"] = True
             c["slug"] = s["slug"]; c["page"] = "/people/%s/" % s["slug"]
             if fix_n.get("@%s@" % i): c["cx"] = fix_n["@%s@" % i]
         if listed.get(i) == "standin": c["placeholder"] = True
@@ -347,25 +455,24 @@ def drop_conflicts(t, tree):
     t["people"] = [p for p in t["people"] if p["id"] not in bad]
     for p in t["people"]:
         for k in ("father", "mother"):
-            if p.get(k) in bad: p[k] = None
+            if p.get(k) in bad: p[k] = None; p["up"] = 1      # the parent is in the file but not drawn
         p["spouse"] = [x for x in p["spouse"] if x not in bad]; p["kids"] = [x for x in p["kids"] if x not in bad]
     if t.get("focus") in bad: t["focus"] = t["people"][0]["id"]
     io.open(rep_path, "w", encoding="utf-8").write(json.dumps(rep, indent=1, ensure_ascii=False))
     print("conflicts: %d people whose death is before their birth are not one life (died before born, or over 110 years) and are not drawn" % len(bad))
 
-def keep_death_place(t, people):
-    """The converter takes a later residence as the place of death (a move). A death place the record states and the place map resolves is the place of
-    death: Hedviga died at Johannesburg, and «South Africa» is where she arrived in 1975."""
+def mark_after(t, people):
+    """A death the record gives only as AFTER a year is no year of death: `dye`, never `dya`. Nothing else is changed after conversion: `dp`, `dpu`, `dpt` and
+    `bye` / `dya` are the converter's."""
     by = {p["id"].strip("@"): p for p in people}
-    pm = jl(os.path.join(OUT, "place_map.json"))
     n = 0
     for p in t["people"]:
-        src = by.get(p["id"]); r = pm.get((src or {}).get("diedPlace") or "")
-        if r and r.get("lat") is not None and r.get("name") and r["name"] != p["dp"]: p["dp"] = r["name"]; n += 1
-    print("death places: %d put back to the recorded place of death" % n)
+        if p.get("dy") is not None and p["id"] in by and after(when(by[p["id"]])["died"]): p["dye"] = True; p.pop("dya", None); n += 1
+    print("deaths given only as «after» a year: %d marked as no year of death" % n)
 
 def add_routes(t, people):
-    """A person whose tree says «From <place>» on an immigration gets the whole route, not birth place to death place."""
+    """A person whose tree says «From <place>» on an immigration gets the whole route: birth place, the place they came from, the place the record says they arrived
+    (dated, where the immigration is) and the place of death where one is drawn. Only the arrival carries a year: the death place is not dated by it."""
     by = {p["id"].strip("@"): p for p in people}
     pm = jl(os.path.join(OUT, "place_map.json"))
     ok = lambda k: pm.get(k) and pm[k].get("lat") is not None and pm[k].get("name")
@@ -377,15 +484,19 @@ def add_routes(t, people):
             m = re.match(r"^\s*from\s+(.+?)\s*$", e.get("detail") or "", re.I)
             if e.get("kind") != "immigration" or not m: continue
             frm = m.group(1)
-            if not ok(frm): continue
+            if not ok(frm) or pm[frm]["name"] == p["bp"]: continue
             y = re.search(r"(1[5-9]\d\d|20[0-2]\d)\s*$", e.get("date") or "")
             dest = pm[e["place"]]["name"] if ok(e.get("place") or "") else None
-            end = p["dp"] if p["dp"] != pm[frm]["name"] else dest
-            if not end or end == p["bp"] or pm[frm]["name"] in (p["bp"], end): continue
-            p["route"] = [[p["bp"], None, 0], [pm[frm]["name"], None, 0], [end, int(y.group(1)) if y else None, 1 if y else 0]]
+            route = [[p["bp"], None, 0], [pm[frm]["name"], None, 0]]
+            if dest and dest not in (p["bp"], pm[frm]["name"]):
+                circ = 0 if exact_date(e.get("date")) else 1
+                route.append([dest, int(y.group(1)), circ, 1 - circ] if y else [dest, None, 0, 0])
+            if p["dp"] and p["dp"] != route[-1][0]: route.append([p["dp"], None, 0, 0])
+            if len(route) < 3: continue
+            p["route"] = route; p["my"] = None; p["mye"] = False
             n += 1
             break
-    print("routes: %d people carry a whole route" % n)
+    print("routes: %d people carry a whole route from an immigration" % n)
 
 def write_roots_links(tree):
     """site/public/roots-links.json: the people Roots & Routes DRAWS (one id each). The person page offers 'Where they lived' only for those."""

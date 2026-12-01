@@ -18548,5 +18548,23 @@
   "iso": "ZW",
   "atlas_id": null,
   "how": "country-level: the tree says only «From Zimbabwe». The point is the centre of the country's outline in the Atlas (geo.country_of puts it in ZW); the Atlas has no place Zimbabwe yet"
+ },
+ "London, Arnold Place, Newington": {
+  "name": null,
+  "lat": null,
+  "lon": null,
+  "country": null,
+  "iso": null,
+  "atlas_id": null,
+  "note": "TODO: copy one suggestion (or give coordinates) once you have checked the country; never guessed",
+  "suggest": [
+   {
+    "atlas_id": "london",
+    "name": "London",
+    "country": "GB",
+    "lat": 51.5085,
+    "lon": -0.1257
+   }
+  ]
  }
 }
