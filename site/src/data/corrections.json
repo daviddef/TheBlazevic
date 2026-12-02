@@ -3854,15 +3854,6 @@
   "href": "/people/vincenco-papic/"
  },
  {
-  "id": "@I509129@",
-  "kind": "open",
-  "what": "One child or two?",
-  "tree": "Two children of Stjepan Papić and Ane Fajdetić born in 1893, one with a death that year and one with none",
-  "record": "The births register has one such baptism, «Vićenco Marijan», born 15 July 1893; the death register has «Vincenco Papić», four months old, on 16 November 1893, with the same parents. They appear to be one child",
-  "why": "Senj births 1878–1894 image 249 entry 48 and Senj deaths 1859–1907 image 477 entry 82, read at full size. Nothing is changed without the tree owner. Snapshot /snapshots/#senj-death-1893-11-vincenco-papic.",
-  "href": "/people/vicenco-marijan-papic/"
- },
- {
   "id": "@I504997@",
   "kind": "confirmed",
   "what": "Death",
@@ -3870,5 +3861,80 @@
   "record": "Died at Senj on 23 November 1893 of a tumour; buried at Sv. Vid on 25 November",
   "why": "Senj deaths 1859–1907 image 477 entry 83, read at full size. Snapshot /snapshots/#senj-death-1893-11-vjekoslava-vukelic.",
   "href": "/people/vjekoslava-pulanic/"
+ },
+ {
+  "id": "@I509224@",
+  "kind": "upgraded",
+  "what": "Death",
+  "tree": "Born 1873; death marked, with no date",
+  "record": "Died at Senj on 1 February 1875, aged one year and seven months; buried at Sv. Vid on 3 February",
+  "why": "Senj deaths 1859–1907 image 229 entry 15, read at full size. The day figure is read as 1: the burial on 3 February rules out a 7. Snapshot /snapshots/#senj-death-1875-02-petrus-grandic.",
+  "href": "/people/petrus-grandic/"
+ },
+ {
+  "id": "@I509201@",
+  "kind": "upgraded",
+  "what": "Death",
+  "tree": "Born 1876; death marked, with no date",
+  "record": "Died at Senj on 31 January 1877, aged eight months; buried at Sv. Vid on 2 February",
+  "why": "Senj deaths 1859–1907 image 258 entry 10, read at full size. Snapshot /snapshots/#senj-death-1877-01-antonius-grandic.",
+  "href": "/people/antonius-grandic/"
+ },
+ {
+  "id": "@I509235@",
+  "kind": "upgraded",
+  "what": "Death",
+  "tree": "Born 1870; death marked, with no date",
+  "record": "Died at Senj on 9 September 1883, aged 13; buried at Sv. Vid on 11 September",
+  "why": "Senj deaths 1859–1907 image 345 entry 97, read at full size. Snapshot /snapshots/#senj-death-1883-09-franjo-grandic.",
+  "href": "/people/franciscus-grandic/"
+ },
+ {
+  "id": "@I508335@",
+  "kind": "upgraded",
+  "what": "Death day",
+  "tree": "Born 1887; died 1891",
+  "record": "Died at Senj on 28 January 1891, aged three and a half; buried at Sv. Vid on 30 January",
+  "why": "Senj deaths 1859–1907 image 437 entry 10, read at full size. Snapshot /snapshots/#senj-death-1891-01-frane-ivan-grandic.",
+  "href": "/people/ivan-frane-grandic/"
+ },
+ {
+  "id": "@I508746@",
+  "kind": "upgraded",
+  "what": "Death day",
+  "tree": "Born 1889; died 1891",
+  "record": "Died at Senj on 10 February 1891, aged two; buried at Sv. Vid on 12 February",
+  "why": "Senj deaths 1859–1907 image 438 entry 15, read at full size. Snapshot /snapshots/#senj-death-1891-02-tonica-grandic.",
+  "href": "/people/tonica-grandic/"
+ },
+ {
+  "id": "@I508741@",
+  "kind": "corrected",
+  "label": "Corrected — two records, one child, published as one",
+  "what": "Vincenco Papić and Vicenco Marijan Papić are one child, entered in the tree twice",
+  "tree": "Two children of Stjepan Papić and Ane Fajdetić, both born in 1893: Vicenco Marijan Papić, entered as a girl, with a death marked and no date, and Vincenco Papić, who died in 1893",
+  "record": "One boy: «Vićenco Marijan», born 15 July 1893 and baptised 30 July, who died at Senj on 16 November 1893, aged four months",
+  "why": "The owner of the family tree confirmed on 2 December 2026 that these are one child. The births register has one baptism of the name to Stjepan Papić and Anka née Fajdetić in 1893, entered as a son («zakonit»): image 249 entry 48 (snapshot /snapshots/#senj-baptism-1893-07-vicenco-marijan-papic). The death register has «Vincenco Papić», four months old, with the same parents, on 16 November 1893: image 477 entry 82 (snapshot /snapshots/#senj-death-1893-11-vincenco-papic). Four months from 15 July is 16 November. The record entered as a girl is retired, and the boy’s stands; the old address (/people/vicenco-marijan-papic/) leads here. The tree file is not edited: the merge is written down in this archive’s data (data/tree-merges.tsv) and applied when the pages are built.",
+  "href": "/duplicates"
+ },
+ {
+  "id": "@I508390@",
+  "kind": "corrected",
+  "label": "Corrected — two records, one child, published as one",
+  "what": "The two Josip Prpić of 1880 are one child, one of them hung on the wrong parents",
+  "tree": "Two people called Josip Prpić born in 1880: a son of Marija Prpić alone, and a son of Tone Prpić and Marija, who are Marija’s own parents",
+  "record": "One child: «Josip», born 18 March 1880 to Marija Prpić, a daughter of Tone and Marija, who died at Senj on 2 April 1880, aged fourteen days",
+  "why": "The owner of the family tree confirmed on 2 December 2026 that these are one child. The births register has one such baptism (image 45 entry 30; snapshot /snapshots/#senj-birth-1880-03-josip-prpic) and it names Tone and Marija only as the mother’s parents. The record that gives him Tone and Marija as his parents is therefore the same child hung on the wrong family: the record with his mother alone stands and the other leaves Tone’s and Marija’s children. The death of 2 April 1880 (image 297 entry 30; snapshot /snapshots/#senj-death-1880-04-josip-perpic) is his. A separate question is not touched: the same death is given in the tree to the Josip born in 1866, and /people/josip-prpic-5/ says why that cannot be. The tree file is not edited: the merge is written down in this archive’s data (data/tree-merges.tsv) and applied when the pages are built.",
+  "href": "/duplicates"
+ },
+ {
+  "id": "@I509127@",
+  "kind": "corrected",
+  "label": "Corrected — two records, one child, published as one",
+  "what": "Josip Anton Blažević and Joso Blažević are one child, entered in the tree twice",
+  "tree": "Two children born in 1894: Josip Anton Blažević, a son of Ivan Blažević and Marija Tomljanović with no death date, and Joso Blažević, who died in 1895, on a second family of Ivana Blažević and Marije",
+  "record": "One child: «Josip, Anton», born 15 January 1894 and baptised 17 January, who died at Senj on 13 May 1895, aged one and a half",
+  "why": "The owner of the family tree confirmed on 2 December 2026 that these are one child. It is the only Blažević baptism of 1894 in the births book (image 255 entry 6; snapshot /snapshots/#senj-birth-1894-01-josip-blazevic). The death register has «Joso Blažević», one and a half, on 13 May 1895, a son of «Ivana Blažević» and «Marije», the genitive of Ivan and Marija (image 490 entry 45; snapshot /snapshots/#senj-death-1895-05-joso-blazevic). Joso is a short form of Josip. The record on the second family leaves it; the second family itself is not touched. The tree file is not edited: the merge is written down in this archive’s data (data/tree-merges.tsv) and applied when the pages are built.",
+  "href": "/duplicates"
  }
 ]

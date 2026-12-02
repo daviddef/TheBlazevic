@@ -1,11 +1,11 @@
 {
 "_note": "Built by tools/build_looked.py from the search register, the people records, the Roots & Routes Atlas place data and the Record Atlas surname catalogue; do not edit by hand. Read by site/src/lib/looked.js for the kit's #looked section.",
-"built": "2026-11-30",
-"catalogueBuilt": "2026-11-30",
+"built": "2026-12-02",
+"catalogueBuilt": "2026-12-01",
 "inputs": {
-"site/src/data/searched.json": "9e936882eb82eee5",
-"site/src/data/people.json": "bdf826c70cfc5e99",
-"site/src/data/families.json": "73c8a9ff2b7b8892",
+"site/src/data/searched.json": "ab13776c894ea222",
+"site/src/data/people.json": "d7baa93320916480",
+"site/src/data/families.json": "2c09d8799b4b961c",
 "site/src/data/living.json": "347436be3b469fca",
 "data/tree-page/atlas-data.json": "c3bd62e2c7ec59e3",
 "data/tree-page/place_map.json": "eaa79ba0b7913a00"
@@ -137,6 +137,56 @@
 "krmpotevodice": "krmpote"
 },
 "rows": [
+{
+"id": 346,
+"src": "FamilySearch",
+"volume": "Senj deaths 1859–1907, images 229, 258, 334, 345, 433, 437, 438 and 620, from the cached book",
+"years": "1859–1907",
+"span": [
+1859,
+1907
+],
+"what": "The deaths of Jure (Juraj) Grandić’s children, found through the book’s name index and read on the page; a daughter of 1906 whose parents may be Jure and Lucia is read and not attached",
+"when": "2 Dec 2026",
+"ord": 20261202,
+"outcome": "yield",
+"surnames": [
+"blazevic",
+"grandic"
+],
+"places": [
+"senj"
+],
+"href": "https://www.familysearch.org/ark:/61903/3:1:3QS7-899X-14QZ?cc=2040054",
+"volumes": [
+"9R2D-K6D"
+]
+},
+{
+"id": 347,
+"src": "FamilySearch",
+"volume": "Senj births 1878–1894, images 57 and 87, from the cached book",
+"years": "1878–1894",
+"span": [
+1878,
+1894
+],
+"what": "Two more children of Jure (Juraj) Grandić that the first matching missed, because the mother is written Ivka",
+"when": "2 Dec 2026",
+"ord": 20261202,
+"outcome": "yield",
+"surnames": [
+"blazevic",
+"grandic"
+],
+"places": [
+"senj"
+],
+"href": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L99X-17WX?cc=2040054",
+"volumes": [
+"9R2D-JWL"
+]
+},
 {
 "id": 341,
 "src": "FamilySearch",
@@ -6507,12 +6557,12 @@
 "stats": {
 "a surname but no place the people records name": 57,
 "internal (the archive's own data audits, not a source)": 9,
-"shown on person pages (by tag)": 217,
+"shown on person pages (by tag)": 219,
 "no surname tag": 60,
 "wanted at a place (pending or blocked, no surname): shown to anyone at the place": 3
 },
 "totals": {
-"register": 346,
-"shown": 220
+"register": 348,
+"shown": 222
 }
 }

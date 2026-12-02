@@ -51,7 +51,7 @@ The matching was done by a script on names and dates, using the Atlas's spelling
   Frane Belobarbić was born 2 December 1883 (image 103, entry 88; the tree has 1884), as recorded on 27 November.
 - **One death year to look at.** Beside Ana Papić's baptism (image 165, entry 63) a typed slip records the marriage to Martin Samaržija on 8 November 1956, and a handwritten line says she died at Senj on **6 April 1974**; the line is dated 8 April of the same year. The tree has 6 April **1977**.
   Both dates on the slip end in a figure shaped like the month's 4 beside it.
-- **Three entries have two tree people on them**, which may be one person entered twice; for the tree's owner to say: image 255 entry 6 (Josip Anton Blažević and Joso Blažević), image 249 entry 48 (Vicenco Marijan Papić and Vincenco Papić), image 45 entry 30 (two called Josip Prpić; one is given as parents the Tone and Marija whom the entry names as the mother's parents). *Later on 30 November:* the infant of image 249 entry 48 died on 16 November 1893 (notes/senj-grandic-papic-2026-11-30.md).
+- **Three entries had two tree people on them**: image 255 entry 6 (Josip Anton Blažević and Joso Blažević), image 249 entry 48 (Vicenco Marijan Papić and Vincenco Papić) and image 45 entry 30 (two called Josip Prpić, one of them given as parents the Tone and Marija whom the entry names as the mother's parents). Each pair is one child, and the tree's owner confirmed that on 2 December 2026; the three are published as one each (data/tree-merges.tsv, notes/senj-grandic-deaths-2026-12-02.md).
 - **Blažević.** In the father cells as the table writes them, the only entries with Blažević or Blažović are the five sons of Ivan Blažević and Marija Tomljanović (images 128, 156, 194, 226, 255), all in the tree. Five entries have a Blažević mother (images 19, 150, 245, 265 twice); one of them, Milan, born 13 August 1894 to Luka Krmpotić and Marija Blažević (image 265, entry 72), lines up with nobody in the tree.
 - **Jure Grandić.** The book has Juraj (Jure) Grandić with Johana née Bašić in January 1886 (image 130, entry 6) and with Lucija née Blažević from July 1887 (image 150, entry 53). The tree gives both wives to one man born 1836. Settled later on 30 November: he is one man. Johana died on 26 March 1886 and he married Lucija, as a widower, on 6 September 1886 (notes/senj-grandic-papic-2026-11-30.md).
 
@@ -60,7 +60,7 @@ The matching was done by a script on names and dates, using the Atlas's spelling
 | Tree person | Image / entry | Born (page) | Child, father, mother as written | Basis |
 |---|---|---|---|---|
 | [Stanko Vukelić](/people/stanko-vukelic/) | 20 / 80 | 13 November 1878 | Stanko; Petar pl. Vuke-lić; Lojza rodjena Pulanić | both parents |
-| [Josip Prpic](/people/josip-prpic-6/) | 45 / 30 | 18 March 1880 | Josip; Marija Prpić | one parent |
+| [Josip Prpic](/people/josip-prpic/) | 45 / 30 | 18 March 1880 | Josip; Marija Prpić | one parent |
 | [Vinko Vukelić](/people/vinko-vukelic/) | 47 / 39 | 2 April 1880 | Vinko; Petar Vukelić; Lojza rodj. Pulanić | both parents |
 | [Anton Desanti](/people/anton-desanti/) | 48 / 50 | 8 June 1880 | Anton; Vinko Desanti; Juliana rodjena Brozinčević | full date |
 | [Vjenceslav Loncaric](/people/vjenceslav-loncaric-2/) | 49 / 58 | 22 July 1880 | Venceslav; Vicko Lončarić; Marija rodjena Komadina | full date |
@@ -93,7 +93,7 @@ The matching was done by a script on names and dates, using the Atlas's spelling
 | [Tonica Klotilola? Papić](/people/tonica-klotilola-papic/) | 246 / 30 | 22 May 1893 | Klotilda Tonica; Joso Papić; Tonica rodj. Prpić | both parents |
 | [Vincenco Papić](/people/vincenco-papic/) | 249 / 48 | 15 July 1893 | Vićenco, Marijan; Stipan Papić; Anka rodj. Fajdetić | both parents |
 | [Lucija Špalj Spalj](/people/lucija-spalj-spalj/) | 255 / 5 | 14 January 1894 | Lucija; Jože Špalj; Ana r. Prpić | full date |
-| [Joso Blažević](/people/joso-blazevic-3/) | 255 / 6 | 15 January 1894 | Josip, Anton; Ivan Blažević; Marija r. Tomljanović | both parents |
+| [Josip Anton Blažević](/people/josip-anton-blazevic/) | 255 / 6 | 15 January 1894 | Josip, Anton; Ivan Blažević; Marija r. Tomljanović | both parents |
 | [Ivan Belobarbic](/people/ivan-belobarbic/) | 261 / 32 | 15 February 1894 | Ivan / Marijan; Anton Bjelobarbić; Vinka rodj. Lukanović | full date |
 
 ### Baptisms of a tree couple's children that the tree does not give them
@@ -112,6 +112,8 @@ Images 104, 203 and 262 have snapshots; image 10 was read on 27 November; the re
 | Juraj Grandić and Johana Bašić | 26 / 22 | 8 March 1879 | 16 March 1879 | Josip |
 | Juraj Grandić and Johana Bašić | 104 / 1 | 4 January 1884 | 6 January 1884 | Juraj |
 | Juraj Grandić and Johana Bašić | 130 / 6 | 12 January 1886 | 17 January 1886 | Vicenco |
+| Juraj Grandić and Ivka Bašić | 57 / 9 | 10 February 1881 | 13 February 1881 | Matija |
+| Juraj Grandić and Ivka Bašić | 87 / 87 | 19 December 1882 | 20 December 1882 | Toma |
 | Mate Matijević and Lucija Tomljanović | 93 / 23 | 4 March 1883 | 1 April 1883 | Kažimir |
 | Mate Matijević and Lucija Tomljanović | 114 / 86 | 27 October 1884 | 9 November 1884 | Šimun |
 | Mate Matijević and Lucija Tomljanović | 168 / 82 | 4 August 1888 | 26 August 1888 | Stjepan, Ljudevit, |

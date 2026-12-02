@@ -270,7 +270,7 @@ def _merge_event(keep, drop, label, why):
 def apply_merges(people, families):
     """ONE MAN RECORDED TWICE, CONFIRMED BY THE OWNER OF THE TREE (25 October 2026), WITHOUT EDITING THE TREE.
 
-    data/tree-merges.tsv   surviving id|retired id|source|grade
+    data/tree-merges.tsv   surviving id|retired id|source|grade[|options]
         The two records are one person. The surviving record stays; the retired one leaves the people this archive
         publishes, every family that named it names the survivor (a child listed twice in one family is listed once, so a
         man is no longer his own brother), its facts are folded into the survivor's (an event the survivor lacks is taken;
@@ -280,12 +280,21 @@ def apply_merges(people, families):
         build STOPS: nothing is chosen silently. The retired page address redirects to the survivor
         (site/src/data/merged.json, astro.config.mjs), and the correction is written on the page What changed.
 
+        The optional fifth column names what the tree owner has also settled, one or more of (comma-separated):
+          sex=keep      the two records give a different sex and the survivor's stands (the other is a slip in the tree);
+          parents=keep  the retired record names a different set of parents and it is the survivor's that stand (the
+                        retired record was hung on the wrong family): the retired person leaves that family's children.
+        Without the option, a different sex stops the build, and the retired record's parents are added to the survivor's.
+
         Applied after apply_overlays (a corrected year is what the other record is compared with) and before the parent
         links are made. load(corrected=False) is the tree as exported and applies none of it.
     """
     for row in _tsv("tree-merges.tsv"):
-        keep, drop, source, grade = (row + ["", "", "", ""])[:4]
+        keep, drop, source, grade, options = (row + ["", "", "", "", ""])[:5]
+        opts = {o.strip() for o in options.split(",") if o.strip()}
         why = f"{keep} <- {drop}"
+        if opts - {"sex=keep", "parents=keep"}:
+            raise SystemExit(f"data/tree-merges.tsv: {why}: unknown option {sorted(opts - {'sex=keep', 'parents=keep'})}")
         for pid in (keep, drop):
             if pid not in people:
                 raise SystemExit(f"data/tree-merges.tsv: {pid} is not in the tree")
@@ -294,8 +303,9 @@ def apply_merges(people, families):
         if not source or not grade:
             raise SystemExit(f"data/tree-merges.tsv: {why}: a merge needs its source and its grade")
         k, d = people[keep], people[drop]
-        if k.get("sex") and d.get("sex") and k["sex"] != d["sex"]:
-            raise SystemExit(f"data/tree-merges.tsv: {why}: the two records give a different sex")
+        if k.get("sex") and d.get("sex") and k["sex"] != d["sex"] and "sex=keep" not in opts:
+            raise SystemExit(f"data/tree-merges.tsv: {why}: the two records give a different sex "
+                             f"(add the option sex=keep if the survivor's sex is the right one)")
         # a parent and a child, or two spouses, are not one person
         for f in families.values():
             members = {f["husb"], f["wife"]}
@@ -315,7 +325,7 @@ def apply_merges(people, families):
                 took.append(k["events"][-1])
         for e in took:
             e["merged"] = True
-            tail = "(Folded in from the tree's second record of this man, one person on the tree owner's confirmation: /corrections/.)"
+            tail = "(Folded in from the tree's second record of this person, one person on the tree owner's confirmation: /corrections/.)"
             if tail not in (e.get("note") or ""):
                 e["note"] = ((e.get("note") or "") + " " + tail).strip()
         k["sources"] = list(dict.fromkeys(list(k["sources"]) + list(d["sources"])))
@@ -326,13 +336,21 @@ def apply_merges(people, families):
         k["alt_names"] = [n for n in dict.fromkeys(list(k.get("alt_names") or []) + alts) if n and n != own]
         k["merged"] = list(k.get("merged") or []) + [
             {"id": drop, "name": display(d), "given": d["given"], "surname": d["surname"], "source": source, "grade": grade}]
+        dropped_famc = list(d["famc"])
+        if "parents=keep" in opts:
+            if not k["famc"]:
+                raise SystemExit(f"data/tree-merges.tsv: {why}: parents=keep, but the surviving record has no parents")
+            for fx in d["famc"]:
+                if fx not in k["famc"]:
+                    families[fx]["chil"] = [c for c in families[fx]["chil"] if c != drop]
+            dropped_famc = []
         for f in families.values():
             if f["husb"] == drop:
                 f["husb"] = keep
             if f["wife"] == drop:
                 f["wife"] = keep
             f["chil"] = list(dict.fromkeys(keep if c == drop else c for c in f["chil"]))
-        k["famc"] = list(dict.fromkeys(list(k["famc"]) + list(d["famc"])))
+        k["famc"] = list(dict.fromkeys(list(k["famc"]) + dropped_famc))
         k["fams"] = list(dict.fromkeys(list(k["fams"]) + list(d["fams"])))
         del people[drop]
     return people

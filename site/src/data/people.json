@@ -6456,13 +6456,6 @@
      "id": "@I508741@",
      "born": 1893,
      "died": 1893
-    },
-    {
-     "name": "Vicenco Marijan Papić",
-     "slug": "vicenco-marijan-papic",
-     "id": "@I509129@",
-     "born": 1893,
-     "died": null
     }
    ],
    "children": []
@@ -13027,13 +13020,6 @@
    "siblings": [],
    "children": [
     {
-     "name": "Josip Prpic",
-     "slug": "josip-prpic-6",
-     "id": "@I509169@",
-     "born": 1880,
-     "died": null
-    },
-    {
      "name": "Marija Prpic",
      "slug": "marija-prpic-3",
      "id": "@I508404@",
@@ -13089,13 +13075,6 @@
    ],
    "siblings": [],
    "children": [
-    {
-     "name": "Joso Blažević",
-     "slug": "joso-blazevic-3",
-     "id": "@I508737@",
-     "born": 1894,
-     "died": 1895
-    },
     {
      "name": "Vladamir Blažević",
      "slug": "vladamir-blazevic",
@@ -48823,7 +48802,7 @@
      "slug": "josip-anton-blazevic",
      "id": "@I509127@",
      "born": 1894,
-     "died": null
+     "died": 1895
     }
    ],
    "children": []
@@ -49444,7 +49423,7 @@
      "slug": "josip-anton-blazevic",
      "id": "@I509127@",
      "born": 1894,
-     "died": null
+     "died": 1895
     }
    ],
    "children": []
@@ -50077,7 +50056,7 @@
      "slug": "josip-anton-blazevic",
      "id": "@I509127@",
      "born": 1894,
-     "died": null
+     "died": 1895
     }
    ],
    "children": []
@@ -50166,7 +50145,7 @@
      "slug": "josip-anton-blazevic",
      "id": "@I509127@",
      "born": 1894,
-     "died": null
+     "died": 1895
     }
    ],
    "children": []
@@ -50865,7 +50844,7 @@
   "sex": "M",
   "born": "1894",
   "bornPlace": "Senj, Croatia, Senj, Općina Senj, Lika-Senj County, Croatia",
-  "died": "",
+  "died": "1895",
   "diedPlace": "",
   "cause": "",
   "burial": "",
@@ -50873,7 +50852,7 @@
   "baptisedPlace": "",
   "occupations": [],
   "byear": 1894,
-  "dyear": null,
+  "dyear": 1895,
   "sources": [],
   "notes": [],
   "events": [
@@ -50886,10 +50865,19 @@
    },
    {
     "kind": "death",
-    "date": "",
+    "date": "1895",
     "place": "",
     "detail": "Y",
-    "note": ""
+    "note": "\"Croatia, Church Books, 1516-1994,\" database with images, FamilySearch (https://familysearch.org/ark:/61903/3:1:3QS7-L99X-1H7S?cc=2040054&wc=9R2D-K6D%3A391644801%2C391920301%2C391921401 : 16 July 2014), Roman Catholic (Rimokatolička crkva) > Senj (Senj) > Deaths (Umrli) 1859-1907 > image 490 of 645; Arhiva Hrvatske u Zagrebu (Croatia State Archives), Zagreb. (Folded in from the tree's second record of this person, one person on the tree owner's confirmation: /corrections/.)"
+   }
+  ],
+  "merged": [
+   {
+    "id": "@I508737@",
+    "name": "Joso Blažević",
+    "slug": "joso-blazevic-3",
+    "source": "tree owner's instruction, David Defranceski, 2 December 2026, on the Senj registers (births image 255 entry 6; deaths image 490 entry 45)",
+    "grade": "parish registers"
    }
   ],
   "family": "blazevic",
@@ -50939,74 +50927,6 @@
      "id": "@I508817@",
      "born": 1891,
      "died": 1969
-    }
-   ],
-   "children": []
-  }
- },
- {
-  "id": "@I508737@",
-  "slug": "joso-blazevic-3",
-  "name": "Joso Blažević",
-  "given": "Joso",
-  "surname": "Blažević",
-  "nick": "",
-  "sex": "M",
-  "born": "1894",
-  "bornPlace": "",
-  "died": "1895",
-  "diedPlace": "",
-  "cause": "",
-  "burial": "",
-  "baptised": "",
-  "baptisedPlace": "",
-  "occupations": [],
-  "byear": 1894,
-  "dyear": 1895,
-  "sources": [],
-  "notes": [],
-  "events": [
-   {
-    "kind": "birth",
-    "date": "1894",
-    "place": "",
-    "detail": "",
-    "note": ""
-   },
-   {
-    "kind": "death",
-    "date": "1895",
-    "place": "",
-    "detail": "Y",
-    "note": "\"Croatia, Church Books, 1516-1994,\" database with images, FamilySearch (https://familysearch.org/ark:/61903/3:1:3QS7-L99X-1H7S?cc=2040054&wc=9R2D-K6D%3A391644801%2C391920301%2C391921401 : 16 July 2014), Roman Catholic (Rimokatolička crkva) > Senj (Senj) > Deaths (Umrli) 1859-1907 > image 490 of 645; Arhiva Hrvatske u Zagrebu (Croatia State Archives), Zagreb."
-   }
-  ],
-  "family": "blazevic",
-  "rel": {
-   "parents": [
-    {
-     "name": "Ivana Blažević",
-     "slug": "ivana-blazevic-2",
-     "id": "@I508709@",
-     "born": null,
-     "died": null
-    },
-    {
-     "name": "Marije",
-     "slug": "marije-2",
-     "id": "@I508712@",
-     "born": null,
-     "died": null
-    }
-   ],
-   "spouses": [],
-   "siblings": [
-    {
-     "name": "Vladamir Blažević",
-     "slug": "vladamir-blazevic",
-     "id": "@I508711@",
-     "born": 1901,
-     "died": 1905
     }
    ],
    "children": []
@@ -51549,15 +51469,7 @@
     }
    ],
    "spouses": [],
-   "siblings": [
-    {
-     "name": "Joso Blažević",
-     "slug": "joso-blazevic-3",
-     "id": "@I508737@",
-     "born": 1894,
-     "died": 1895
-    }
-   ],
+   "siblings": [],
    "children": []
   }
  },
@@ -57659,7 +57571,7 @@
      "slug": "josip-anton-blazevic",
      "id": "@I509127@",
      "born": 1894,
-     "died": null
+     "died": 1895
     }
    ]
   }
@@ -59362,13 +59274,6 @@
     }
    ],
    "children": [
-    {
-     "name": "Joso Blažević",
-     "slug": "joso-blazevic-3",
-     "id": "@I508737@",
-     "born": 1894,
-     "died": 1895
-    },
     {
      "name": "Vladamir Blažević",
      "slug": "vladamir-blazevic",
@@ -156545,13 +156450,6 @@
      "id": "@I508741@",
      "born": 1893,
      "died": 1893
-    },
-    {
-     "name": "Vicenco Marijan Papić",
-     "slug": "vicenco-marijan-papic",
-     "id": "@I509129@",
-     "born": 1893,
-     "died": null
     }
    ]
   }
@@ -270178,13 +270076,6 @@
      "id": "@I508741@",
      "born": 1893,
      "died": 1893
-    },
-    {
-     "name": "Vicenco Marijan Papić",
-     "slug": "vicenco-marijan-papic",
-     "id": "@I509129@",
-     "born": 1893,
-     "died": null
     }
    ]
   }
@@ -270926,13 +270817,6 @@
      "id": "@I508741@",
      "born": 1893,
      "died": 1893
-    },
-    {
-     "name": "Vicenco Marijan Papić",
-     "slug": "vicenco-marijan-papic",
-     "id": "@I509129@",
-     "born": 1893,
-     "died": null
     }
    ],
    "children": []
@@ -271172,13 +271056,6 @@
      "id": "@I508741@",
      "born": 1893,
      "died": 1893
-    },
-    {
-     "name": "Vicenco Marijan Papić",
-     "slug": "vicenco-marijan-papic",
-     "id": "@I509129@",
-     "born": 1893,
-     "died": null
     }
    ],
    "children": []
@@ -271282,13 +271159,6 @@
      "id": "@I508741@",
      "born": 1893,
      "died": 1893
-    },
-    {
-     "name": "Vicenco Marijan Papić",
-     "slug": "vicenco-marijan-papic",
-     "id": "@I509129@",
-     "born": 1893,
-     "died": null
     }
    ],
    "children": []
@@ -271535,13 +271405,6 @@
      "id": "@I508741@",
      "born": 1893,
      "died": 1893
-    },
-    {
-     "name": "Vicenco Marijan Papić",
-     "slug": "vicenco-marijan-papic",
-     "id": "@I509129@",
-     "born": 1893,
-     "died": null
     }
    ],
    "children": []
@@ -271655,13 +271518,6 @@
      "id": "@I508741@",
      "born": 1893,
      "died": 1893
-    },
-    {
-     "name": "Vicenco Marijan Papić",
-     "slug": "vicenco-marijan-papic",
-     "id": "@I509129@",
-     "born": 1893,
-     "died": null
     }
    ],
    "children": []
@@ -271973,116 +271829,6 @@
   }
  },
  {
-  "id": "@I509129@",
-  "slug": "vicenco-marijan-papic",
-  "name": "Vicenco Marijan Papić",
-  "given": "Vicenco Marijan",
-  "surname": "Papić",
-  "nick": "",
-  "sex": "F",
-  "born": "1893",
-  "bornPlace": "Senj, Croatia, Senj, Općina Senj, Lika-Senj County, Croatia",
-  "died": "",
-  "diedPlace": "",
-  "cause": "",
-  "burial": "",
-  "baptised": "",
-  "baptisedPlace": "",
-  "occupations": [],
-  "byear": 1893,
-  "dyear": null,
-  "sources": [],
-  "notes": [],
-  "events": [
-   {
-    "kind": "birth",
-    "date": "1893",
-    "place": "Senj, Croatia, Senj, Općina Senj, Lika-Senj County, Croatia",
-    "detail": "",
-    "note": "\"Croatia, Church Books, 1516-1994,\" database with images, FamilySearch (https://familysearch.org/ark:/61903/3:1:3QS7-L99X-17S2?cc=2040054&wc=9R2D-JWL%3A391644801%2C391920301%2C391809001 : 16 July 2014), Roman Catholic (Rimokatolička crkva) > Senj (Senj) > Births (Rođeni) 1878-1894 > image 250 of 269; Arhiva Hrvatske u Zagrebu (Croatia State Archives), Zagreb."
-   },
-   {
-    "kind": "death",
-    "date": "",
-    "place": "",
-    "detail": "Y",
-    "note": ""
-   }
-  ],
-  "family": "papic",
-  "rel": {
-   "parents": [
-    {
-     "name": "Stjepan \"Stipe\" Papić",
-     "slug": "stjepan-papic",
-     "id": "@I508714@",
-     "born": 1864,
-     "died": null
-    },
-    {
-     "name": "Ane \"Anica, Ankica\" Fajdetic",
-     "slug": "ane-fajdetic",
-     "id": "@I508716@",
-     "born": 1867,
-     "died": null
-    }
-   ],
-   "spouses": [],
-   "siblings": [
-    {
-     "name": "Sime Papić",
-     "slug": "sime-papic",
-     "id": "@I508747@",
-     "born": 1886,
-     "died": 1888
-    },
-    {
-     "name": "Franjo Papić",
-     "slug": "franjo-papic",
-     "id": "@I508717@",
-     "born": 1889,
-     "died": 1904
-    },
-    {
-     "name": "Gjorja Papić",
-     "slug": "gjorja-papic",
-     "id": "@I508742@",
-     "born": 1889,
-     "died": 1892
-    },
-    {
-     "name": "Marija Carmela Papić",
-     "slug": "marija-carmela-papic",
-     "id": "@I509147@",
-     "born": 1890,
-     "died": null
-    },
-    {
-     "name": "Marija",
-     "slug": "marija-5",
-     "id": "@I508790@",
-     "born": 1890,
-     "died": null
-    },
-    {
-     "name": "Bozica Lucija Papić",
-     "slug": "bozica-lucija-papic",
-     "id": "@I508818@",
-     "born": 1891,
-     "died": 1973
-    },
-    {
-     "name": "Vincenco Papić",
-     "slug": "vincenco-papic",
-     "id": "@I508741@",
-     "born": 1893,
-     "died": 1893
-    }
-   ],
-   "children": []
-  }
- },
- {
   "id": "@I508741@",
   "slug": "vincenco-papic",
   "name": "Vincenco Papić",
@@ -272109,7 +271855,7 @@
     "date": "1893",
     "place": "Senj, Croatia, Senj, Općina Senj, Lika-Senj County, Croatia",
     "detail": "",
-    "note": ""
+    "note": "\"Croatia, Church Books, 1516-1994,\" database with images, FamilySearch (https://familysearch.org/ark:/61903/3:1:3QS7-L99X-17S2?cc=2040054&wc=9R2D-JWL%3A391644801%2C391920301%2C391809001 : 16 July 2014), Roman Catholic (Rimokatolička crkva) > Senj (Senj) > Births (Rođeni) 1878-1894 > image 250 of 269; Arhiva Hrvatske u Zagrebu (Croatia State Archives), Zagreb. (Folded in from the tree's second record of this person, one person on the tree owner's confirmation: /corrections/.)"
    },
    {
     "kind": "death",
@@ -272117,6 +271863,15 @@
     "place": "Senj, Croatia, Senj, Općina Senj, Lika-Senj County, Croatia",
     "detail": "Y",
     "note": "\"Croatia, Church Books, 1516-1994,\" database with images, FamilySearch (https://familysearch.org/ark:/61903/3:1:3QS7-899X-1459?cc=2040054&wc=9R2D-K6D%3A391644801%2C391920301%2C391921401 : 16 July 2014), Roman Catholic (Rimokatolička crkva) > Senj (Senj) > Deaths (Umrli) 1859-1907 > image 477 of 645; Arhiva Hrvatske u Zagrebu (Croatia State Archives), Zagreb."
+   }
+  ],
+  "merged": [
+   {
+    "id": "@I509129@",
+    "name": "Vicenco Marijan Papić",
+    "slug": "vicenco-marijan-papic",
+    "source": "tree owner's instruction, David Defranceski, 2 December 2026, on the Senj registers (births image 249 entry 48; deaths image 477 entry 82)",
+    "grade": "parish registers"
    }
   ],
   "family": "papic",
@@ -272180,13 +271935,6 @@
      "id": "@I508818@",
      "born": 1891,
      "died": 1973
-    },
-    {
-     "name": "Vicenco Marijan Papić",
-     "slug": "vicenco-marijan-papic",
-     "id": "@I509129@",
-     "born": 1893,
-     "died": null
     }
    ],
    "children": []
@@ -322354,7 +322102,7 @@
     "date": "1882",
     "place": "Krivi Put 136, Senj, Lika, Austria-Hungary",
     "detail": "Y",
-    "note": "\"Croatia, Church Books, 1516-1994,\" database with images, FamilySearch (https://familysearch.org/ark:/61903/3:1:3QS7-899X-55TB?cc=2040054&wc=9R28-92C%3A391644801%2C392355601%2C392355801 : 16 July 2014), Roman Catholic (Rimokatolička crkva) > Krivi Put > Deaths (Umrli) 1878-1934 > image 56 of 608; Arhiva Hrvatske u Zagrebu (Croatia State Archives), Zagreb. (Folded in from the tree's second record of this man, one person on the tree owner's confirmation: /corrections/.)"
+    "note": "\"Croatia, Church Books, 1516-1994,\" database with images, FamilySearch (https://familysearch.org/ark:/61903/3:1:3QS7-899X-55TB?cc=2040054&wc=9R28-92C%3A391644801%2C392355601%2C392355801 : 16 July 2014), Roman Catholic (Rimokatolička crkva) > Krivi Put > Deaths (Umrli) 1878-1934 > image 56 of 608; Arhiva Hrvatske u Zagrebu (Croatia State Archives), Zagreb. (Folded in from the tree's second record of this person, one person on the tree owner's confirmation: /corrections/.)"
    }
   ],
   "merged": [
@@ -324772,7 +324520,7 @@
   "nick": "",
   "sex": "M",
   "born": "1880",
-  "bornPlace": "Senj, Croatia",
+  "bornPlace": "Senj, Croatia, Senj, Općina Senj, Lika-Senj County, Croatia",
   "died": "",
   "diedPlace": "",
   "cause": "",
@@ -324788,9 +324536,9 @@
    {
     "kind": "birth",
     "date": "1880",
-    "place": "Senj, Croatia",
+    "place": "Senj, Croatia, Senj, Općina Senj, Lika-Senj County, Croatia",
     "detail": "",
-    "note": "\"Croatia, Church Books, 1516-1994,\" database with images, FamilySearch (https://familysearch.org/ark:/61903/3:1:3QS7-L99X-17WY?cc=2040054&wc=9R2D-JWL%3A391644801%2C391920301%2C391809001 : 16 July 2014), Roman Catholic (Rimokatolička crkva) > Senj (Senj) > Births (Rođeni) 1878-1894 > image 45 of 269; Arhiva Hrvatske u Zagrebu (Croatia State Archives), Zagreb."
+    "note": "\"Croatia, Church Books, 1516-1994,\" database with images, FamilySearch (https://familysearch.org/ark:/61903/3:1:3QS7-L99X-17WY?cc=2040054&wc=9R2D-JWL%3A391644801%2C391920301%2C391809001 : 16 July 2014), Roman Catholic (Rimokatolička crkva) > Senj (Senj) > Births (Rođeni) 1878-1894 > image 45 of 269; Arhiva Hrvatske u Zagrebu (Croatia State Archives), Zagreb. (Folded in from the tree's second record of this person, one person on the tree owner's confirmation: /corrections/.)"
    },
    {
     "kind": "death",
@@ -324798,6 +324546,15 @@
     "place": "",
     "detail": "Y",
     "note": ""
+   }
+  ],
+  "merged": [
+   {
+    "id": "@I509169@",
+    "name": "Josip Prpic",
+    "slug": "josip-prpic-6",
+    "source": "tree owner's instruction, David Defranceski, 2 December 2026, on the Senj registers (births image 45 entry 30; deaths image 297 entry 30)",
+    "grade": "parish registers"
    }
   ],
   "family": "prpic",
@@ -324832,74 +324589,6 @@
      "slug": "johana-maria-prpic",
      "id": "@I508405@",
      "born": 1878,
-     "died": null
-    }
-   ],
-   "children": []
-  }
- },
- {
-  "id": "@I509169@",
-  "slug": "josip-prpic-6",
-  "name": "Josip Prpic",
-  "given": "Josip",
-  "surname": "Prpic",
-  "nick": "",
-  "sex": "M",
-  "born": "1880",
-  "bornPlace": "Senj, Croatia, Senj, Općina Senj, Lika-Senj County, Croatia",
-  "died": "",
-  "diedPlace": "",
-  "cause": "",
-  "burial": "",
-  "baptised": "",
-  "baptisedPlace": "",
-  "occupations": [],
-  "byear": 1880,
-  "dyear": null,
-  "sources": [],
-  "notes": [],
-  "events": [
-   {
-    "kind": "birth",
-    "date": "1880",
-    "place": "Senj, Croatia, Senj, Općina Senj, Lika-Senj County, Croatia",
-    "detail": "",
-    "note": "\"Croatia, Church Books, 1516-1994,\" database with images, FamilySearch (https://familysearch.org/ark:/61903/3:1:3QS7-L99X-17WY?cc=2040054&wc=9R2D-JWL%3A391644801%2C391920301%2C391809001 : 16 July 2014), Roman Catholic (Rimokatolička crkva) > Senj (Senj) > Births (Rođeni) 1878-1894 > image 45 of 269; Arhiva Hrvatske u Zagrebu (Croatia State Archives), Zagreb."
-   },
-   {
-    "kind": "death",
-    "date": "",
-    "place": "",
-    "detail": "Y",
-    "note": ""
-   }
-  ],
-  "family": "prpic",
-  "rel": {
-   "parents": [
-    {
-     "name": "Tone Prpic",
-     "slug": "tone-prpic",
-     "id": "@I508388@",
-     "born": null,
-     "died": null
-    },
-    {
-     "name": "Marije",
-     "slug": "marije",
-     "id": "@I508389@",
-     "born": null,
-     "died": null
-    }
-   ],
-   "spouses": [],
-   "siblings": [
-    {
-     "name": "Marija Prpic",
-     "slug": "marija-prpic-3",
-     "id": "@I508404@",
-     "born": null,
      "died": null
     }
    ],
@@ -327995,15 +327684,7 @@
     }
    ],
    "spouses": [],
-   "siblings": [
-    {
-     "name": "Josip Prpic",
-     "slug": "josip-prpic-6",
-     "id": "@I509169@",
-     "born": 1880,
-     "died": null
-    }
-   ],
+   "siblings": [],
    "children": [
     {
      "name": "Josip Prpic",
@@ -329828,13 +329509,6 @@
     }
    ],
    "children": [
-    {
-     "name": "Josip Prpic",
-     "slug": "josip-prpic-6",
-     "id": "@I509169@",
-     "born": 1880,
-     "died": null
-    },
     {
      "name": "Marija Prpic",
      "slug": "marija-prpic-3",
@@ -384718,7 +384392,7 @@
      "slug": "josip-anton-blazevic",
      "id": "@I509127@",
      "born": 1894,
-     "died": null
+     "died": 1895
     }
    ]
   }

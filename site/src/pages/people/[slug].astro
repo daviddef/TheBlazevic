@@ -389,7 +389,7 @@ const SPOUSES = STORYMODE && !OWN ? spouses.filter((r) => !heldOutRow(r)).map(sp
         {(p.merged || []).length > 0 && (
           <tr><th>Also recorded as</th><td>{p.merged.map((m, i) => (
             <span>{i > 0 && ", "}<strong>{m.name}</strong></span>))}
-            <div class="dim" style="margin-top:.4rem">The family tree entered this man twice, once under each name. {p.merged.map((m) => m.source).join("; ")}:
+            <div class="dim" style="margin-top:.4rem">The family tree entered this person twice, once under each name. {p.merged.map((m) => m.source).join("; ")}:
             the two records are one person, published here as one. <a href={u("/corrections/")}>What changed →</a></div></td></tr>)}
         <tr><th>Record</th><td class="mono">{p.id}{(p.merged || []).map((m) => <span class="dim"> · also {m.id}</span>)}</td></tr>
       </table>

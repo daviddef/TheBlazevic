@@ -21,8 +21,8 @@ agree with the marriage of 1868. The tree is right to give both wives to one man
 The births register (read end to end) has one baptism of this name to these
 parents in 1893, «Vićenco Marijan», born 15 July (image 249 entry 48). Four
 months from 15 July is 16 November. The tree's two records (vicenco-marijan-papic
-and vincenco-papic) appear to be one child. Merging them waits for the tree owner
-(data/tree-merges.tsv).
+and vincenco-papic) were one child. The tree's owner confirmed that on 2 December 2026 and they are published as one
+(data/tree-merges.tsv; notes/senj-grandic-deaths-2026-12-02.md).
 
 ## Also on the page
 

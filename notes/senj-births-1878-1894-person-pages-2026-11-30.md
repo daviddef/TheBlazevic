@@ -55,6 +55,8 @@ Nothing is added to the tree. Each is listed as found, with the parents' pages.
 - Image 26 entry 22 (jure-juraj-georgius-grandic, joanna-basic): «Josip», born 8 March 1879, baptised 16 March, son of «Juraj Grandić», labourer, and «Johana rodjena Bašić», Senj; a note of 1973 records that he was declared dead as of 31 December 1968.
 - Image 104 entry 1 (jure-juraj-georgius-grandic, joanna-basic): «Juraj», born 4 January 1884, baptised 6 January, son of «Juraj Grandić», labourer, and «Johana rodj: Bašić», Senj; later notes record a death on 6 March 1942 and a marriage at Senj on 12 May 1935, as widower of Josipa Gržanić, to Elizabeta Mar. Japel.
 - Image 130 entry 6 (jure-juraj-georgius-grandic, joanna-basic): «Vicenco», born 12 January 1886, baptised 17 January, son of «Jure Grandić», road mender, and «Johana rodj: Bašić», Senj.
+- Image 57 entry 9 (jure-juraj-georgius-grandic, joanna-basic): «Matija», born 10 February 1881, baptised 13 February, of «Juraj Grandić» and «Ivka rodj. Bašić», Senj; added on 2 December 2026 (notes/senj-grandic-deaths-2026-12-02.md).
+- Image 87 entry 87 (jure-juraj-georgius-grandic, joanna-basic): «Toma», born 19 December 1882, baptised 20 December, of «Juraj Grandić», labourer, and «Ivka rodj. Bašić», Senj; added on 2 December 2026 (notes/senj-grandic-deaths-2026-12-02.md).
 - Image 93 entry 23 (mate-matijovic, lucija-tomljanovic): «Kažimir», born 4 March 1883, baptised 1 April, son of «Mate Matijević», porter, and «Luce rodjena Tomljanović», Senj; a later note records a death on 8 July 1949, at a place that is not settled.
 - Image 114 entry 86 (mate-matijovic, lucija-tomljanovic): «Šimun», born 27 October 1884, baptised 9 November, son of «Mate Matijević», porter, and «Luce rodj: Tomljanović», Senj; a later note records the death at Crikvenica on 26 March 1962.
 - Image 168 entry 82 (mate-matijovic, lucija-tomljanovic): «Stjepan, Ljudevit», born 4 August 1888, baptised 26 August, son of «Mate Matijević», labourer, and «Luce rodj: Tomljanović», Senj; a faint pencil cross above the name with the year 1890.
@@ -67,12 +69,10 @@ Nothing is added to the tree. Each is listed as found, with the parents' pages.
 
 ## Left out, and why
 
-- Three baptisms match a second tree record of somebody whose other record already
-  carries them: image 45 entry 30 (josip-prpic and josip-prpic-6), image 249 entry
-  48 (vicenco-marijan-papic and vincenco-papic) and image 255 entry 6
-  (josip-anton-blazevic and joso-blazevic-3). Whether each pair is one person is for
-  the tree owner. The death of the 1893 Papić infant has since been read
-  (notes/senj-grandic-papic-2026-11-30.md).
+- Three baptisms matched a second tree record of somebody whose other record already carried them: image 45 entry 30
+  (josip-prpic and josip-prpic-6), image 249 entry 48 (vicenco-marijan-papic and vincenco-papic) and image 255 entry 6
+  (josip-anton-blazevic and joso-blazevic-3). On 2 December 2026 the tree's owner confirmed that each pair is one child, and each is
+  published as one (notes/senj-grandic-deaths-2026-12-02.md).
 - Image 224 entry 80 against ivan-perpic-2: the register has the mother «Stana
   rodjena Prpić» at Krivi Put 164; the tree has Ruža Prpić, house 136, and a year
   only. Not attached.

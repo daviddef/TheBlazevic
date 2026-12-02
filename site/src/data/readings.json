@@ -1,9 +1,9 @@
 {
  "note": "Every document this archive has read out, with the citation in the register's own words. Built by tools/readingsdata.py from sources/readings.psv.",
  "counts": {
-  "rows": 1259,
+  "rows": 1282,
   "people": 718,
-  "derived": 239,
+  "derived": 235,
   "onDirectLine": 0,
   "indexOnly": 16,
   "earliest": 1725,
@@ -12,7 +12,7 @@
  "kinds": [
   [
    "baptism-of-child",
-   450
+   454
   ],
   [
    "baptism",
@@ -28,11 +28,11 @@
   ],
   [
    "death",
-   63
+   68
   ],
   [
    "death-of-child",
-   40
+   54
   ],
   [
    "census",
@@ -6571,6 +6571,20 @@
    "ahn": null
   },
   {
+   "kind": "death-of-child",
+   "year": "1875",
+   "cite": "Senj deaths 1859–1907 image 229 entry 15 — named as the mother: 1 February 1875 (the day figure is read as 1: the burial on 3 February rules out a 7): «Petrus Grandić», a legitimate son, aged «1 7/12», one year and seven months, son of «Georgius Grandić», labourer («operarius»), and his wife «Joanna», Senj house 508; cause «Tussis spasmodica»; the sacraments were not given because of his age; buried at Sv. Vid on 3 February; READ FROM THE IMAGE; ark 3:1:3QS7-899X-14QZ",
+   "derived": false,
+   "via": null,
+   "viaName": "",
+   "where": "notes/senj-grandic-deaths-2026-12-02.md",
+   "href": "https://github.com/daviddef/TheBlazevic/blob/main/notes/senj-grandic-deaths-2026-12-02.md",
+   "indexOnly": false,
+   "slug": "joanna-basic",
+   "name": "Joanna Basic",
+   "ahn": null
+  },
+  {
    "kind": "marriage",
    "year": "1875",
    "cite": "Senj marriages 1859–1920 image 127 entry 4 — 25 April 1875: «Josephus Rivosechi», 22, born at Rijeka, and «Mathildes Antonia Biljan», 20, of Senj; parents Benedictus Rivosechi and Maria née Fabiani; Franciscus Biljan, innkeeper, and Anna née Babić; READ FROM THE IMAGE; ark 3:1:3QSQ-G99X-13B7",
@@ -6596,6 +6610,20 @@
    "indexOnly": false,
    "slug": "josephus-pavelic",
    "name": "Josephus Pavelic",
+   "ahn": null
+  },
+  {
+   "kind": "death-of-child",
+   "year": "1875",
+   "cite": "Senj deaths 1859–1907 image 229 entry 15 — named as the father: 1 February 1875 (the day figure is read as 1: the burial on 3 February rules out a 7): «Petrus Grandić», a legitimate son, aged «1 7/12», one year and seven months, son of «Georgius Grandić», labourer («operarius»), and his wife «Joanna», Senj house 508; cause «Tussis spasmodica»; the sacraments were not given because of his age; buried at Sv. Vid on 3 February; READ FROM THE IMAGE; ark 3:1:3QS7-899X-14QZ",
+   "derived": false,
+   "via": null,
+   "viaName": "",
+   "where": "notes/senj-grandic-deaths-2026-12-02.md",
+   "href": "https://github.com/daviddef/TheBlazevic/blob/main/notes/senj-grandic-deaths-2026-12-02.md",
+   "indexOnly": false,
+   "slug": "jure-juraj-georgius-grandic",
+   "name": "Jure Juraj Georgius Grandic",
    "ahn": null
   },
   {
@@ -6708,6 +6736,20 @@
    "indexOnly": false,
    "slug": "martha-blazevic",
    "name": "Martha Blažević",
+   "ahn": null
+  },
+  {
+   "kind": "death",
+   "year": "1875",
+   "cite": "Senj deaths 1859–1907 image 229 entry 15 — named as the dead: 1 February 1875 (the day figure is read as 1: the burial on 3 February rules out a 7): «Petrus Grandić», a legitimate son, aged «1 7/12», one year and seven months, son of «Georgius Grandić», labourer («operarius»), and his wife «Joanna», Senj house 508; cause «Tussis spasmodica»; the sacraments were not given because of his age; buried at Sv. Vid on 3 February; READ FROM THE IMAGE; ark 3:1:3QS7-899X-14QZ",
+   "derived": false,
+   "via": null,
+   "viaName": "",
+   "where": "notes/senj-grandic-deaths-2026-12-02.md",
+   "href": "https://github.com/daviddef/TheBlazevic/blob/main/notes/senj-grandic-deaths-2026-12-02.md",
+   "indexOnly": false,
+   "slug": "petrus-grandic",
+   "name": "Petrus Grandic",
    "ahn": null
   },
   {
@@ -6949,6 +6991,20 @@
    "ahn": null
   },
   {
+   "kind": "death",
+   "year": "1877",
+   "cite": "Senj deaths 1859–1907 image 258 entry 10 — named as the dead: 31 January 1877: «Antonius Grandić», a legitimate son, aged «8/12», eight months, son of «Georgius Grandić», mason («murarius»), and his wife «Joanna nata Bažić», Senj house 508; cause written «Gronica»; the sacraments were not given because of his age; buried at Sv. Vid on 2 February; READ FROM THE IMAGE; ark 3:1:3QS7-899X-1479",
+   "derived": false,
+   "via": null,
+   "viaName": "",
+   "where": "notes/senj-grandic-deaths-2026-12-02.md",
+   "href": "https://github.com/daviddef/TheBlazevic/blob/main/notes/senj-grandic-deaths-2026-12-02.md",
+   "indexOnly": false,
+   "slug": "antonius-grandic",
+   "name": "Antonius Grandic",
+   "ahn": null
+  },
+  {
    "kind": "baptism",
    "year": "1877",
    "cite": "Krivi Put births 1847–1884 image 243 entry 103 — 8 September 1877: named as the child: born 8 September 1877, «Francisca», daughter of Martinus Pavelić and Antonia née Blažević. A note in the margin: died 21 April 1956. A fainter pencil note dated 1895 is not transcribed; READ FROM THE IMAGE; ark 3:1:3QS7-899X-RF8H",
@@ -7002,6 +7058,34 @@
    "indexOnly": false,
    "slug": "gregorius-gregoru-blazevic",
    "name": "Gregorius Gregoru Blažević",
+   "ahn": null
+  },
+  {
+   "kind": "death-of-child",
+   "year": "1877",
+   "cite": "Senj deaths 1859–1907 image 258 entry 10 — named as the mother: 31 January 1877: «Antonius Grandić», a legitimate son, aged «8/12», eight months, son of «Georgius Grandić», mason («murarius»), and his wife «Joanna nata Bažić», Senj house 508; cause written «Gronica»; the sacraments were not given because of his age; buried at Sv. Vid on 2 February; READ FROM THE IMAGE; ark 3:1:3QS7-899X-1479",
+   "derived": false,
+   "via": null,
+   "viaName": "",
+   "where": "notes/senj-grandic-deaths-2026-12-02.md",
+   "href": "https://github.com/daviddef/TheBlazevic/blob/main/notes/senj-grandic-deaths-2026-12-02.md",
+   "indexOnly": false,
+   "slug": "joanna-basic",
+   "name": "Joanna Basic",
+   "ahn": null
+  },
+  {
+   "kind": "death-of-child",
+   "year": "1877",
+   "cite": "Senj deaths 1859–1907 image 258 entry 10 — named as the father: 31 January 1877: «Antonius Grandić», a legitimate son, aged «8/12», eight months, son of «Georgius Grandić», mason («murarius»), and his wife «Joanna nata Bažić», Senj house 508; cause written «Gronica»; the sacraments were not given because of his age; buried at Sv. Vid on 2 February; READ FROM THE IMAGE; ark 3:1:3QS7-899X-1479",
+   "derived": false,
+   "via": null,
+   "viaName": "",
+   "where": "notes/senj-grandic-deaths-2026-12-02.md",
+   "href": "https://github.com/daviddef/TheBlazevic/blob/main/notes/senj-grandic-deaths-2026-12-02.md",
+   "indexOnly": false,
+   "slug": "jure-juraj-georgius-grandic",
+   "name": "Jure Juraj Georgius Grandic",
    "ahn": null
   },
   {
@@ -8239,6 +8323,34 @@
   {
    "kind": "baptism-of-child",
    "year": "1881",
+   "cite": "Senj births 1878–1894 image 57 entry 9 — named as the mother, written «Ivka rodj. Bašić»: born 10 February 1881, baptised 13 February: «Matija», entered as legitimate («zakonit»), of «Juraj Grandić» and «Ivka rodj. Bašić», Senj; godparents «Vinko Gersalj» and «Pavao Pav[…]»; baptised by «Juraj Dobrovoj», chaplain; a slip pasted in the remarks column gives his death at Senj on 6 January 1953, and a note under it, seen on the next image, a second marriage as a widower at Sv. Juraj on 24 May 1925 to Anđa Vrban; READ FROM THE IMAGE; ark 3:1:3QS7-L99X-17WX",
+   "derived": false,
+   "via": null,
+   "viaName": "",
+   "where": "notes/senj-grandic-deaths-2026-12-02.md",
+   "href": "https://github.com/daviddef/TheBlazevic/blob/main/notes/senj-grandic-deaths-2026-12-02.md",
+   "indexOnly": false,
+   "slug": "joanna-basic",
+   "name": "Joanna Basic",
+   "ahn": null
+  },
+  {
+   "kind": "baptism-of-child",
+   "year": "1881",
+   "cite": "Senj births 1878–1894 image 57 entry 9 — named as the father: born 10 February 1881, baptised 13 February: «Matija», entered as legitimate («zakonit»), of «Juraj Grandić» and «Ivka rodj. Bašić», Senj; godparents «Vinko Gersalj» and «Pavao Pav[…]»; baptised by «Juraj Dobrovoj», chaplain; a slip pasted in the remarks column gives his death at Senj on 6 January 1953, and a note under it, seen on the next image, a second marriage as a widower at Sv. Juraj on 24 May 1925 to Anđa Vrban; READ FROM THE IMAGE; ark 3:1:3QS7-L99X-17WX",
+   "derived": false,
+   "via": null,
+   "viaName": "",
+   "where": "notes/senj-grandic-deaths-2026-12-02.md",
+   "href": "https://github.com/daviddef/TheBlazevic/blob/main/notes/senj-grandic-deaths-2026-12-02.md",
+   "indexOnly": false,
+   "slug": "jure-juraj-georgius-grandic",
+   "name": "Jure Juraj Georgius Grandic",
+   "ahn": null
+  },
+  {
+   "kind": "baptism-of-child",
+   "year": "1881",
    "cite": "Sveti Juraj (Jurjevo) births 1870–1888 image 124 entry 34 — 17 May 1881: named as a parent: born 16 May 1881, baptised 17 May 1881, «Ivanja», daughter of Ivan Babić and Kate née Vukelić, Sveti Juraj 29; READ FROM THE IMAGE; ark 3:1:3QS7-899X-PZMR",
    "derived": false,
    "via": null,
@@ -8587,6 +8699,34 @@
    "ahn": null
   },
   {
+   "kind": "death-of-child",
+   "year": "1882",
+   "cite": "Senj deaths 1859–1907 image 334 entry 115 — named as the mother, written «Ivka»: 20 December 1882: «Toma Grandić», two days old, son of «Juraj Grandić», labourer («težak»), and his wife «Ivka», Senj; cause «Prirodjena slabina», born weak; the sacraments were not given because of his age; buried at Sv. Vid on 22 December; READ FROM THE IMAGE; ark 3:1:3QS7-L99X-147S",
+   "derived": false,
+   "via": null,
+   "viaName": "",
+   "where": "notes/senj-grandic-deaths-2026-12-02.md",
+   "href": "https://github.com/daviddef/TheBlazevic/blob/main/notes/senj-grandic-deaths-2026-12-02.md",
+   "indexOnly": false,
+   "slug": "joanna-basic",
+   "name": "Joanna Basic",
+   "ahn": null
+  },
+  {
+   "kind": "baptism-of-child",
+   "year": "1882",
+   "cite": "Senj births 1878–1894 image 87 entry 87 — named as the mother, written «Ivka rodj. Bašić»: born 19 December 1882, baptised 20 December: «Toma», entered as legitimate («zakonit»), of «Juraj Grandić», labourer («težak»), and «Ivka rodj. Bašić», Senj; godparents «Ivan Gregović» and «Bara Bašić»; baptised by «Juraj Dobrovoj», chaplain; READ FROM THE IMAGE; ark 3:1:3QS7-899X-1QGY",
+   "derived": false,
+   "via": null,
+   "viaName": "",
+   "where": "notes/senj-grandic-deaths-2026-12-02.md",
+   "href": "https://github.com/daviddef/TheBlazevic/blob/main/notes/senj-grandic-deaths-2026-12-02.md",
+   "indexOnly": false,
+   "slug": "joanna-basic",
+   "name": "Joanna Basic",
+   "ahn": null
+  },
+  {
    "kind": "death-of-spouse",
    "year": "1882",
    "cite": "named as her late husband, «supruga pok. Josipa», Selce 6 July 1882",
@@ -8598,6 +8738,34 @@
    "indexOnly": false,
    "slug": "josephum-antic",
    "name": "Josephum Antić",
+   "ahn": null
+  },
+  {
+   "kind": "death-of-child",
+   "year": "1882",
+   "cite": "Senj deaths 1859–1907 image 334 entry 115 — named as the father: 20 December 1882: «Toma Grandić», two days old, son of «Juraj Grandić», labourer («težak»), and his wife «Ivka», Senj; cause «Prirodjena slabina», born weak; the sacraments were not given because of his age; buried at Sv. Vid on 22 December; READ FROM THE IMAGE; ark 3:1:3QS7-L99X-147S",
+   "derived": false,
+   "via": null,
+   "viaName": "",
+   "where": "notes/senj-grandic-deaths-2026-12-02.md",
+   "href": "https://github.com/daviddef/TheBlazevic/blob/main/notes/senj-grandic-deaths-2026-12-02.md",
+   "indexOnly": false,
+   "slug": "jure-juraj-georgius-grandic",
+   "name": "Jure Juraj Georgius Grandic",
+   "ahn": null
+  },
+  {
+   "kind": "baptism-of-child",
+   "year": "1882",
+   "cite": "Senj births 1878–1894 image 87 entry 87 — named as the father: born 19 December 1882, baptised 20 December: «Toma», entered as legitimate («zakonit»), of «Juraj Grandić», labourer («težak»), and «Ivka rodj. Bašić», Senj; godparents «Ivan Gregović» and «Bara Bašić»; baptised by «Juraj Dobrovoj», chaplain; READ FROM THE IMAGE; ark 3:1:3QS7-899X-1QGY",
+   "derived": false,
+   "via": null,
+   "viaName": "",
+   "where": "notes/senj-grandic-deaths-2026-12-02.md",
+   "href": "https://github.com/daviddef/TheBlazevic/blob/main/notes/senj-grandic-deaths-2026-12-02.md",
+   "indexOnly": false,
+   "slug": "jure-juraj-georgius-grandic",
+   "name": "Jure Juraj Georgius Grandic",
    "ahn": null
   },
   {
@@ -8923,6 +9091,20 @@
    "ahn": null
   },
   {
+   "kind": "death",
+   "year": "1883",
+   "cite": "Senj deaths 1859–1907 image 345 entry 97 — named as the dead: 9 September 1883: «Franjo Grandić», aged 13, son of «Juraj Grandić», gardener («vrtlar»), and his wife «Johana», Senj; cause «Atrophia»; the sacraments were given; buried at Sv. Vid on 11 September; READ FROM THE IMAGE; ark 3:1:3QS7-899X-14MW",
+   "derived": false,
+   "via": null,
+   "viaName": "",
+   "where": "notes/senj-grandic-deaths-2026-12-02.md",
+   "href": "https://github.com/daviddef/TheBlazevic/blob/main/notes/senj-grandic-deaths-2026-12-02.md",
+   "indexOnly": false,
+   "slug": "franciscus-grandic",
+   "name": "Franciscus Grandic",
+   "ahn": null
+  },
+  {
    "kind": "baptism",
    "year": "1883",
    "cite": "Senj births 1878–1894 image 103 entry 88 — Born 2 December 1883. The tree has 1884. The entry: «Frane», born 2 December 1883, baptised 8 December, son of «Andre Belobarbić» labourer and «Ivanja rod. Perpić»; READ FROM THE IMAGE; ark 3:1:3QS7-899X-1QTW",
@@ -9023,6 +9205,20 @@
   {
    "kind": "death-of-child",
    "year": "1883",
+   "cite": "Senj deaths 1859–1907 image 345 entry 97 — named as the mother: 9 September 1883: «Franjo Grandić», aged 13, son of «Juraj Grandić», gardener («vrtlar»), and his wife «Johana», Senj; cause «Atrophia»; the sacraments were given; buried at Sv. Vid on 11 September; READ FROM THE IMAGE; ark 3:1:3QS7-899X-14MW",
+   "derived": false,
+   "via": null,
+   "viaName": "",
+   "where": "notes/senj-grandic-deaths-2026-12-02.md",
+   "href": "https://github.com/daviddef/TheBlazevic/blob/main/notes/senj-grandic-deaths-2026-12-02.md",
+   "indexOnly": false,
+   "slug": "joanna-basic",
+   "name": "Joanna Basic",
+   "ahn": null
+  },
+  {
+   "kind": "death-of-child",
+   "year": "1883",
    "cite": "Krivi Put deaths 1878–1934 image 67 entry 45 — 22 May 1883: named as a parent: died 22 May 1883, buried 24 May, «Franica Blažević», 7, daughter of Joso and Marija, of Mrzli Dol 9; the cause is given as «grlica», a disease of the throat; READ FROM THE IMAGE; ark 3:1:3QSQ-G99X-5TZH",
    "derived": false,
    "via": null,
@@ -9046,6 +9242,20 @@
    "indexOnly": false,
    "slug": "joso-blazevic",
    "name": "Joso Blažević",
+   "ahn": null
+  },
+  {
+   "kind": "death-of-child",
+   "year": "1883",
+   "cite": "Senj deaths 1859–1907 image 345 entry 97 — named as the father: 9 September 1883: «Franjo Grandić», aged 13, son of «Juraj Grandić», gardener («vrtlar»), and his wife «Johana», Senj; cause «Atrophia»; the sacraments were given; buried at Sv. Vid on 11 September; READ FROM THE IMAGE; ark 3:1:3QS7-899X-14MW",
+   "derived": false,
+   "via": null,
+   "viaName": "",
+   "where": "notes/senj-grandic-deaths-2026-12-02.md",
+   "href": "https://github.com/daviddef/TheBlazevic/blob/main/notes/senj-grandic-deaths-2026-12-02.md",
+   "indexOnly": false,
+   "slug": "jure-juraj-georgius-grandic",
+   "name": "Jure Juraj Georgius Grandic",
    "ahn": null
   },
   {
@@ -13095,6 +13305,20 @@
    "ahn": null
   },
   {
+   "kind": "death-of-child",
+   "year": "1890",
+   "cite": "Senj deaths 1859–1907 image 433 entry 87 — named as the mother, written «Ika rodjena Bašić», already dead: 3 November 1890 («dne 3. studena»; the name index reads March): «Nikola Grandić», a theology student («bogoslov»), aged «21½», son of «Juraj Grandić», gardener («vrtlar»), and the late «Ika rodjena Bašić», Senj; cause «Tuberculosis pulm. et laring.»; the sacraments were given; buried at Sv. Vid on 5 November, before noon; READ FROM THE IMAGE; ark 3:1:3QS7-L99X-1HM8",
+   "derived": false,
+   "via": null,
+   "viaName": "",
+   "where": "notes/senj-grandic-deaths-2026-12-02.md",
+   "href": "https://github.com/daviddef/TheBlazevic/blob/main/notes/senj-grandic-deaths-2026-12-02.md",
+   "indexOnly": false,
+   "slug": "joanna-basic",
+   "name": "Joanna Basic",
+   "ahn": null
+  },
+  {
    "kind": "baptism-of-child",
    "year": "1890",
    "cite": "Senj births 1878–1894 image 195 entry 22 — 30 March 1890: named as a parent: born 18 March 1890, baptised 30 March 1890, «Josip», son of Joso Papić («Lončarić» struck through before it), a labourer, and Tonka née Prpić; margin: married at Senj on 18 March 1923 to Marija Babić, and a second time at Senj on 3 November 1929 to the widow Manda Tomljanović, born Mil…nović (the middle of the name is lost at the page edge); READ FROM THE IMAGE; ark 3:1:3QSQ-G99X-1QHL",
@@ -13134,6 +13358,20 @@
    "indexOnly": false,
    "slug": "josip-papic",
    "name": "Josip Papić",
+   "ahn": null
+  },
+  {
+   "kind": "death-of-child",
+   "year": "1890",
+   "cite": "Senj deaths 1859–1907 image 433 entry 87 — named as the father: 3 November 1890 («dne 3. studena»; the name index reads March): «Nikola Grandić», a theology student («bogoslov»), aged «21½», son of «Juraj Grandić», gardener («vrtlar»), and the late «Ika rodjena Bašić», Senj; cause «Tuberculosis pulm. et laring.»; the sacraments were given; buried at Sv. Vid on 5 November, before noon; READ FROM THE IMAGE; ark 3:1:3QS7-L99X-1HM8",
+   "derived": false,
+   "via": null,
+   "viaName": "",
+   "where": "notes/senj-grandic-deaths-2026-12-02.md",
+   "href": "https://github.com/daviddef/TheBlazevic/blob/main/notes/senj-grandic-deaths-2026-12-02.md",
+   "indexOnly": false,
+   "slug": "jure-juraj-georgius-grandic",
+   "name": "Jure Juraj Georgius Grandic",
    "ahn": null
   },
   {
@@ -13655,6 +13893,20 @@
    "ahn": null
   },
   {
+   "kind": "death",
+   "year": "1891",
+   "cite": "Senj deaths 1859–1907 image 437 entry 10 — named as the dead: 28 January 1891: «Frane, Ivan Grandić», aged «3½», son of «Jure Grandić», road mender («cestar»), and «Luca rodj. Blažević», Senj; cause «Pneumonia crouposa»; buried at Sv. Vid on 30 January, in the afternoon; READ FROM THE IMAGE; ark 3:1:3QSQ-G99X-1457",
+   "derived": false,
+   "via": null,
+   "viaName": "",
+   "where": "notes/senj-grandic-deaths-2026-12-02.md",
+   "href": "https://github.com/daviddef/TheBlazevic/blob/main/notes/senj-grandic-deaths-2026-12-02.md",
+   "indexOnly": false,
+   "slug": "ivan-frane-grandic",
+   "name": "Ivan Frane Grandic",
+   "ahn": null
+  },
+  {
    "kind": "marriage-of-child",
    "year": "1891",
    "cite": "Krivi Put marriages 1871–1894 image 122 entry 14 — 25 October 1891: named as a parent of the bride: «Pavao Blažević», 27, of Mrzli Dol 9, and «Marija Prpić», 28, of Mrzli Dol 19; parents Mihovil Blažević and Antonija née Pavelić; Josip Prpić and Ivana née Blažević. A dispensation for the third degree of kinship; READ FROM THE IMAGE; ark 3:1:3QSQ-G99X-5T14",
@@ -13739,6 +13991,34 @@
    "ahn": null
   },
   {
+   "kind": "death-of-child",
+   "year": "1891",
+   "cite": "Senj deaths 1859–1907 image 437 entry 10 — named as the father: 28 January 1891: «Frane, Ivan Grandić», aged «3½», son of «Jure Grandić», road mender («cestar»), and «Luca rodj. Blažević», Senj; cause «Pneumonia crouposa»; buried at Sv. Vid on 30 January, in the afternoon; READ FROM THE IMAGE; ark 3:1:3QSQ-G99X-1457",
+   "derived": false,
+   "via": null,
+   "viaName": "",
+   "where": "notes/senj-grandic-deaths-2026-12-02.md",
+   "href": "https://github.com/daviddef/TheBlazevic/blob/main/notes/senj-grandic-deaths-2026-12-02.md",
+   "indexOnly": false,
+   "slug": "jure-juraj-georgius-grandic",
+   "name": "Jure Juraj Georgius Grandic",
+   "ahn": null
+  },
+  {
+   "kind": "death-of-child",
+   "year": "1891",
+   "cite": "Senj deaths 1859–1907 image 438 entry 15 — named as the father: 10 February 1891: «Tonica Grandić», aged 2, child of «Jure Grandić», «Kr. cestar» (a royal road mender), and «Luca rodj. Blažević», Senj; cause «Pneumonia»; buried at Sv. Vid on 12 February, in the afternoon; READ FROM THE IMAGE; ark 3:1:3QS7-L99X-1HQB",
+   "derived": false,
+   "via": null,
+   "viaName": "",
+   "where": "notes/senj-grandic-deaths-2026-12-02.md",
+   "href": "https://github.com/daviddef/TheBlazevic/blob/main/notes/senj-grandic-deaths-2026-12-02.md",
+   "indexOnly": false,
+   "slug": "jure-juraj-georgius-grandic",
+   "name": "Jure Juraj Georgius Grandic",
+   "ahn": null
+  },
+  {
    "kind": "baptism",
    "year": "1891",
    "cite": "Senj births 1878–1894 image 224 entry 79 — 8 November 1891: named as the child: born 6 November 1891, baptised 8 November 1891, «Jure Milkan», son of Joso Špalj, a peasant, and Ana née Prpić, of house 152 in Krivi Put; READ FROM THE IMAGE; ark 3:1:3QS7-899X-1QD2",
@@ -13792,6 +14072,34 @@
    "indexOnly": false,
    "slug": "luce-tomljanovic",
    "name": "Luce Tomljanovic",
+   "ahn": null
+  },
+  {
+   "kind": "death-of-child",
+   "year": "1891",
+   "cite": "Senj deaths 1859–1907 image 437 entry 10 — named as the mother: 28 January 1891: «Frane, Ivan Grandić», aged «3½», son of «Jure Grandić», road mender («cestar»), and «Luca rodj. Blažević», Senj; cause «Pneumonia crouposa»; buried at Sv. Vid on 30 January, in the afternoon; READ FROM THE IMAGE; ark 3:1:3QSQ-G99X-1457",
+   "derived": false,
+   "via": null,
+   "viaName": "",
+   "where": "notes/senj-grandic-deaths-2026-12-02.md",
+   "href": "https://github.com/daviddef/TheBlazevic/blob/main/notes/senj-grandic-deaths-2026-12-02.md",
+   "indexOnly": false,
+   "slug": "lucia-luce-lucija-blazevic",
+   "name": "Lucia Luce Lucija Blažević",
+   "ahn": null
+  },
+  {
+   "kind": "death-of-child",
+   "year": "1891",
+   "cite": "Senj deaths 1859–1907 image 438 entry 15 — named as the mother: 10 February 1891: «Tonica Grandić», aged 2, child of «Jure Grandić», «Kr. cestar» (a royal road mender), and «Luca rodj. Blažević», Senj; cause «Pneumonia»; buried at Sv. Vid on 12 February, in the afternoon; READ FROM THE IMAGE; ark 3:1:3QS7-L99X-1HQB",
+   "derived": false,
+   "via": null,
+   "viaName": "",
+   "where": "notes/senj-grandic-deaths-2026-12-02.md",
+   "href": "https://github.com/daviddef/TheBlazevic/blob/main/notes/senj-grandic-deaths-2026-12-02.md",
+   "indexOnly": false,
+   "slug": "lucia-luce-lucija-blazevic",
+   "name": "Lucia Luce Lucija Blažević",
    "ahn": null
   },
   {
@@ -14002,6 +14310,20 @@
    "indexOnly": false,
    "slug": "tereza-prpic",
    "name": "Tereza Prpic",
+   "ahn": null
+  },
+  {
+   "kind": "death",
+   "year": "1891",
+   "cite": "Senj deaths 1859–1907 image 438 entry 15 — named as the dead: 10 February 1891: «Tonica Grandić», aged 2, child of «Jure Grandić», «Kr. cestar» (a royal road mender), and «Luca rodj. Blažević», Senj; cause «Pneumonia»; buried at Sv. Vid on 12 February, in the afternoon; READ FROM THE IMAGE; ark 3:1:3QS7-L99X-1HQB",
+   "derived": false,
+   "via": null,
+   "viaName": "",
+   "where": "notes/senj-grandic-deaths-2026-12-02.md",
+   "href": "https://github.com/daviddef/TheBlazevic/blob/main/notes/senj-grandic-deaths-2026-12-02.md",
+   "indexOnly": false,
+   "slug": "tonica-grandic",
+   "name": "Tonica Grandic",
    "ahn": null
   },
   {
@@ -14840,8 +15162,8 @@
    "where": "notes/senj-margins-matching-2026-11-29.md",
    "href": "https://github.com/daviddef/TheBlazevic/blob/main/notes/senj-margins-matching-2026-11-29.md",
    "indexOnly": false,
-   "slug": "vicenco-marijan-papic",
-   "name": "Vicenco Marijan Papić",
+   "slug": "vincenco-papic",
+   "name": "Vincenco Papić",
    "ahn": null
   },
   {
@@ -22753,9 +23075,20 @@
      "where": "notes/senj-births-1859-1877-matches.md",
      "href": "https://github.com/daviddef/TheBlazevic/blob/main/notes/senj-births-1859-1877-matches.md",
      "indexOnly": false
+    },
+    {
+     "kind": "death",
+     "year": "1883",
+     "cite": "Senj deaths 1859–1907 image 345 entry 97 — named as the dead: 9 September 1883: «Franjo Grandić», aged 13, son of «Juraj Grandić», gardener («vrtlar»), and his wife «Johana», Senj; cause «Atrophia»; the sacraments were given; buried at Sv. Vid on 11 September; READ FROM THE IMAGE; ark 3:1:3QS7-899X-14MW",
+     "derived": false,
+     "via": null,
+     "viaName": "",
+     "where": "notes/senj-grandic-deaths-2026-12-02.md",
+     "href": "https://github.com/daviddef/TheBlazevic/blob/main/notes/senj-grandic-deaths-2026-12-02.md",
+     "indexOnly": false
     }
    ],
-   "direct": 1,
+   "direct": 2,
    "derived": 0
   },
   "franjo-tomljanovic": {
@@ -22915,9 +23248,20 @@
      "where": "notes/senj-births-1859-1877-matches.md",
      "href": "https://github.com/daviddef/TheBlazevic/blob/main/notes/senj-births-1859-1877-matches.md",
      "indexOnly": false
+    },
+    {
+     "kind": "death",
+     "year": "1875",
+     "cite": "Senj deaths 1859–1907 image 229 entry 15 — named as the dead: 1 February 1875 (the day figure is read as 1: the burial on 3 February rules out a 7): «Petrus Grandić», a legitimate son, aged «1 7/12», one year and seven months, son of «Georgius Grandić», labourer («operarius»), and his wife «Joanna», Senj house 508; cause «Tussis spasmodica»; the sacraments were not given because of his age; buried at Sv. Vid on 3 February; READ FROM THE IMAGE; ark 3:1:3QS7-899X-14QZ",
+     "derived": false,
+     "via": null,
+     "viaName": "",
+     "where": "notes/senj-grandic-deaths-2026-12-02.md",
+     "href": "https://github.com/daviddef/TheBlazevic/blob/main/notes/senj-grandic-deaths-2026-12-02.md",
+     "indexOnly": false
     }
    ],
-   "direct": 1,
+   "direct": 2,
    "derived": 0
   },
   "frane-franjo-franciscus-papic": {
@@ -23108,9 +23452,20 @@
      "where": "notes/senj-births-1859-1877-matches.md",
      "href": "https://github.com/daviddef/TheBlazevic/blob/main/notes/senj-births-1859-1877-matches.md",
      "indexOnly": false
+    },
+    {
+     "kind": "death",
+     "year": "1877",
+     "cite": "Senj deaths 1859–1907 image 258 entry 10 — named as the dead: 31 January 1877: «Antonius Grandić», a legitimate son, aged «8/12», eight months, son of «Georgius Grandić», mason («murarius»), and his wife «Joanna nata Bažić», Senj house 508; cause written «Gronica»; the sacraments were not given because of his age; buried at Sv. Vid on 2 February; READ FROM THE IMAGE; ark 3:1:3QS7-899X-1479",
+     "derived": false,
+     "via": null,
+     "viaName": "",
+     "where": "notes/senj-grandic-deaths-2026-12-02.md",
+     "href": "https://github.com/daviddef/TheBlazevic/blob/main/notes/senj-grandic-deaths-2026-12-02.md",
+     "indexOnly": false
     }
    ],
-   "direct": 1,
+   "direct": 2,
    "derived": 0
   },
   "simeon-grzin": {
@@ -23681,6 +24036,28 @@
      "indexOnly": false
     },
     {
+     "kind": "death-of-child",
+     "year": "1875",
+     "cite": "Senj deaths 1859–1907 image 229 entry 15 — named as the father: 1 February 1875 (the day figure is read as 1: the burial on 3 February rules out a 7): «Petrus Grandić», a legitimate son, aged «1 7/12», one year and seven months, son of «Georgius Grandić», labourer («operarius»), and his wife «Joanna», Senj house 508; cause «Tussis spasmodica»; the sacraments were not given because of his age; buried at Sv. Vid on 3 February; READ FROM THE IMAGE; ark 3:1:3QS7-899X-14QZ",
+     "derived": false,
+     "via": null,
+     "viaName": "",
+     "where": "notes/senj-grandic-deaths-2026-12-02.md",
+     "href": "https://github.com/daviddef/TheBlazevic/blob/main/notes/senj-grandic-deaths-2026-12-02.md",
+     "indexOnly": false
+    },
+    {
+     "kind": "death-of-child",
+     "year": "1877",
+     "cite": "Senj deaths 1859–1907 image 258 entry 10 — named as the father: 31 January 1877: «Antonius Grandić», a legitimate son, aged «8/12», eight months, son of «Georgius Grandić», mason («murarius»), and his wife «Joanna nata Bažić», Senj house 508; cause written «Gronica»; the sacraments were not given because of his age; buried at Sv. Vid on 2 February; READ FROM THE IMAGE; ark 3:1:3QS7-899X-1479",
+     "derived": false,
+     "via": null,
+     "viaName": "",
+     "where": "notes/senj-grandic-deaths-2026-12-02.md",
+     "href": "https://github.com/daviddef/TheBlazevic/blob/main/notes/senj-grandic-deaths-2026-12-02.md",
+     "indexOnly": false
+    },
+    {
      "kind": "baptism-of-child",
      "year": "1879",
      "cite": "Senj births 1878–1894 image 26 entry 22 — named as a parent: «Josip», born 8 March 1879, baptised 16 March, son of «Juraj Grandić», labourer, and «Johana rodjena Bašić», Senj; a note of 1973 records that he was declared dead as of 31 December 1968; READ FROM THE IMAGE; ark 3:1:3QS7-899X-1Q1C",
@@ -23689,6 +24066,50 @@
      "viaName": "",
      "where": "notes/senj-births-1878-1894-person-pages-2026-11-30.md",
      "href": "https://github.com/daviddef/TheBlazevic/blob/main/notes/senj-births-1878-1894-person-pages-2026-11-30.md",
+     "indexOnly": false
+    },
+    {
+     "kind": "baptism-of-child",
+     "year": "1881",
+     "cite": "Senj births 1878–1894 image 57 entry 9 — named as the father: born 10 February 1881, baptised 13 February: «Matija», entered as legitimate («zakonit»), of «Juraj Grandić» and «Ivka rodj. Bašić», Senj; godparents «Vinko Gersalj» and «Pavao Pav[…]»; baptised by «Juraj Dobrovoj», chaplain; a slip pasted in the remarks column gives his death at Senj on 6 January 1953, and a note under it, seen on the next image, a second marriage as a widower at Sv. Juraj on 24 May 1925 to Anđa Vrban; READ FROM THE IMAGE; ark 3:1:3QS7-L99X-17WX",
+     "derived": false,
+     "via": null,
+     "viaName": "",
+     "where": "notes/senj-grandic-deaths-2026-12-02.md",
+     "href": "https://github.com/daviddef/TheBlazevic/blob/main/notes/senj-grandic-deaths-2026-12-02.md",
+     "indexOnly": false
+    },
+    {
+     "kind": "death-of-child",
+     "year": "1882",
+     "cite": "Senj deaths 1859–1907 image 334 entry 115 — named as the father: 20 December 1882: «Toma Grandić», two days old, son of «Juraj Grandić», labourer («težak»), and his wife «Ivka», Senj; cause «Prirodjena slabina», born weak; the sacraments were not given because of his age; buried at Sv. Vid on 22 December; READ FROM THE IMAGE; ark 3:1:3QS7-L99X-147S",
+     "derived": false,
+     "via": null,
+     "viaName": "",
+     "where": "notes/senj-grandic-deaths-2026-12-02.md",
+     "href": "https://github.com/daviddef/TheBlazevic/blob/main/notes/senj-grandic-deaths-2026-12-02.md",
+     "indexOnly": false
+    },
+    {
+     "kind": "baptism-of-child",
+     "year": "1882",
+     "cite": "Senj births 1878–1894 image 87 entry 87 — named as the father: born 19 December 1882, baptised 20 December: «Toma», entered as legitimate («zakonit»), of «Juraj Grandić», labourer («težak»), and «Ivka rodj. Bašić», Senj; godparents «Ivan Gregović» and «Bara Bašić»; baptised by «Juraj Dobrovoj», chaplain; READ FROM THE IMAGE; ark 3:1:3QS7-899X-1QGY",
+     "derived": false,
+     "via": null,
+     "viaName": "",
+     "where": "notes/senj-grandic-deaths-2026-12-02.md",
+     "href": "https://github.com/daviddef/TheBlazevic/blob/main/notes/senj-grandic-deaths-2026-12-02.md",
+     "indexOnly": false
+    },
+    {
+     "kind": "death-of-child",
+     "year": "1883",
+     "cite": "Senj deaths 1859–1907 image 345 entry 97 — named as the father: 9 September 1883: «Franjo Grandić», aged 13, son of «Juraj Grandić», gardener («vrtlar»), and his wife «Johana», Senj; cause «Atrophia»; the sacraments were given; buried at Sv. Vid on 11 September; READ FROM THE IMAGE; ark 3:1:3QS7-899X-14MW",
+     "derived": false,
+     "via": null,
+     "viaName": "",
+     "where": "notes/senj-grandic-deaths-2026-12-02.md",
+     "href": "https://github.com/daviddef/TheBlazevic/blob/main/notes/senj-grandic-deaths-2026-12-02.md",
      "indexOnly": false
     },
     {
@@ -23758,6 +24179,39 @@
      "indexOnly": false
     },
     {
+     "kind": "death-of-child",
+     "year": "1890",
+     "cite": "Senj deaths 1859–1907 image 433 entry 87 — named as the father: 3 November 1890 («dne 3. studena»; the name index reads March): «Nikola Grandić», a theology student («bogoslov»), aged «21½», son of «Juraj Grandić», gardener («vrtlar»), and the late «Ika rodjena Bašić», Senj; cause «Tuberculosis pulm. et laring.»; the sacraments were given; buried at Sv. Vid on 5 November, before noon; READ FROM THE IMAGE; ark 3:1:3QS7-L99X-1HM8",
+     "derived": false,
+     "via": null,
+     "viaName": "",
+     "where": "notes/senj-grandic-deaths-2026-12-02.md",
+     "href": "https://github.com/daviddef/TheBlazevic/blob/main/notes/senj-grandic-deaths-2026-12-02.md",
+     "indexOnly": false
+    },
+    {
+     "kind": "death-of-child",
+     "year": "1891",
+     "cite": "Senj deaths 1859–1907 image 437 entry 10 — named as the father: 28 January 1891: «Frane, Ivan Grandić», aged «3½», son of «Jure Grandić», road mender («cestar»), and «Luca rodj. Blažević», Senj; cause «Pneumonia crouposa»; buried at Sv. Vid on 30 January, in the afternoon; READ FROM THE IMAGE; ark 3:1:3QSQ-G99X-1457",
+     "derived": false,
+     "via": null,
+     "viaName": "",
+     "where": "notes/senj-grandic-deaths-2026-12-02.md",
+     "href": "https://github.com/daviddef/TheBlazevic/blob/main/notes/senj-grandic-deaths-2026-12-02.md",
+     "indexOnly": false
+    },
+    {
+     "kind": "death-of-child",
+     "year": "1891",
+     "cite": "Senj deaths 1859–1907 image 438 entry 15 — named as the father: 10 February 1891: «Tonica Grandić», aged 2, child of «Jure Grandić», «Kr. cestar» (a royal road mender), and «Luca rodj. Blažević», Senj; cause «Pneumonia»; buried at Sv. Vid on 12 February, in the afternoon; READ FROM THE IMAGE; ark 3:1:3QS7-L99X-1HQB",
+     "derived": false,
+     "via": null,
+     "viaName": "",
+     "where": "notes/senj-grandic-deaths-2026-12-02.md",
+     "href": "https://github.com/daviddef/TheBlazevic/blob/main/notes/senj-grandic-deaths-2026-12-02.md",
+     "indexOnly": false
+    },
+    {
      "kind": "baptism-of-child",
      "year": "1893",
      "cite": "Senj births 1878–1894 image 245 entry 26 — named as a parent: «Marijan», born 20 March 1893, baptised 16 April, entered as a son («zakoniti»), of «Jure Grandić», road mender, and «Lucija rodj. Blažević», Senj; READ FROM THE IMAGE; ark 3:1:3QS7-899X-1QCW",
@@ -23803,17 +24257,6 @@
     },
     {
      "kind": "named-on-a-child-baptism",
-     "year": "1875",
-     "cite": "Senj births 1859–1877 image 338 entry 8 — Gaspar, born 5 January 1875, baptised 10 January 1875, «Georgius Grandić operarius et Joanna nata Bašić»; READ FROM THE IMAGE; ark 3:1:3QS7-L99X-17XT",
-     "derived": true,
-     "via": "gaspar-grandic",
-     "viaName": "Gaspar Grandic",
-     "where": "notes/senj-births-1859-1877-matches.md",
-     "href": "https://github.com/daviddef/TheBlazevic/blob/main/notes/senj-births-1859-1877-matches.md",
-     "indexOnly": false
-    },
-    {
-     "kind": "named-on-a-child-baptism",
      "year": "1876",
      "cite": "Senj births 1859–1877 image 362 entry 61 — Antonius, born 30 May 1876, baptised 4 June 1876, «Georgius Grandić murarius et Joanna nata Bašić»; READ FROM THE IMAGE; ark 3:1:3QS7-899X-1QY8",
      "derived": true,
@@ -23822,21 +24265,10 @@
      "where": "notes/senj-births-1859-1877-matches.md",
      "href": "https://github.com/daviddef/TheBlazevic/blob/main/notes/senj-births-1859-1877-matches.md",
      "indexOnly": false
-    },
-    {
-     "kind": "named-on-a-child-baptism",
-     "year": "1877",
-     "cite": "Senj births 1859–1877 image 385 entry 77 — Maria Barbara, born 17 September 1877, baptised 23 September 1877, «Georgius Grandić murarius et Johanna nata Bašić»; READ FROM THE IMAGE; ark 3:1:3QSQ-G99X-1QXJ",
-     "derived": true,
-     "via": "maria-barbara-grandic",
-     "viaName": "Maria Barbara Grandic",
-     "where": "notes/senj-births-1859-1877-matches.md",
-     "href": "https://github.com/daviddef/TheBlazevic/blob/main/notes/senj-births-1859-1877-matches.md",
-     "indexOnly": false
     }
    ],
-   "direct": 10,
-   "derived": 5
+   "direct": 19,
+   "derived": 3
   },
   "frano-franciscus-grandic": {
    "slug": "frano-franciscus-grandic",
@@ -23917,6 +24349,28 @@
      "indexOnly": false
     },
     {
+     "kind": "death-of-child",
+     "year": "1875",
+     "cite": "Senj deaths 1859–1907 image 229 entry 15 — named as the mother: 1 February 1875 (the day figure is read as 1: the burial on 3 February rules out a 7): «Petrus Grandić», a legitimate son, aged «1 7/12», one year and seven months, son of «Georgius Grandić», labourer («operarius»), and his wife «Joanna», Senj house 508; cause «Tussis spasmodica»; the sacraments were not given because of his age; buried at Sv. Vid on 3 February; READ FROM THE IMAGE; ark 3:1:3QS7-899X-14QZ",
+     "derived": false,
+     "via": null,
+     "viaName": "",
+     "where": "notes/senj-grandic-deaths-2026-12-02.md",
+     "href": "https://github.com/daviddef/TheBlazevic/blob/main/notes/senj-grandic-deaths-2026-12-02.md",
+     "indexOnly": false
+    },
+    {
+     "kind": "death-of-child",
+     "year": "1877",
+     "cite": "Senj deaths 1859–1907 image 258 entry 10 — named as the mother: 31 January 1877: «Antonius Grandić», a legitimate son, aged «8/12», eight months, son of «Georgius Grandić», mason («murarius»), and his wife «Joanna nata Bažić», Senj house 508; cause written «Gronica»; the sacraments were not given because of his age; buried at Sv. Vid on 2 February; READ FROM THE IMAGE; ark 3:1:3QS7-899X-1479",
+     "derived": false,
+     "via": null,
+     "viaName": "",
+     "where": "notes/senj-grandic-deaths-2026-12-02.md",
+     "href": "https://github.com/daviddef/TheBlazevic/blob/main/notes/senj-grandic-deaths-2026-12-02.md",
+     "indexOnly": false
+    },
+    {
      "kind": "baptism-of-child",
      "year": "1879",
      "cite": "Senj births 1878–1894 image 26 entry 22 — named as a parent: «Josip», born 8 March 1879, baptised 16 March, son of «Juraj Grandić», labourer, and «Johana rodjena Bašić», Senj; a note of 1973 records that he was declared dead as of 31 December 1968; READ FROM THE IMAGE; ark 3:1:3QS7-899X-1Q1C",
@@ -23925,6 +24379,50 @@
      "viaName": "",
      "where": "notes/senj-births-1878-1894-person-pages-2026-11-30.md",
      "href": "https://github.com/daviddef/TheBlazevic/blob/main/notes/senj-births-1878-1894-person-pages-2026-11-30.md",
+     "indexOnly": false
+    },
+    {
+     "kind": "baptism-of-child",
+     "year": "1881",
+     "cite": "Senj births 1878–1894 image 57 entry 9 — named as the mother, written «Ivka rodj. Bašić»: born 10 February 1881, baptised 13 February: «Matija», entered as legitimate («zakonit»), of «Juraj Grandić» and «Ivka rodj. Bašić», Senj; godparents «Vinko Gersalj» and «Pavao Pav[…]»; baptised by «Juraj Dobrovoj», chaplain; a slip pasted in the remarks column gives his death at Senj on 6 January 1953, and a note under it, seen on the next image, a second marriage as a widower at Sv. Juraj on 24 May 1925 to Anđa Vrban; READ FROM THE IMAGE; ark 3:1:3QS7-L99X-17WX",
+     "derived": false,
+     "via": null,
+     "viaName": "",
+     "where": "notes/senj-grandic-deaths-2026-12-02.md",
+     "href": "https://github.com/daviddef/TheBlazevic/blob/main/notes/senj-grandic-deaths-2026-12-02.md",
+     "indexOnly": false
+    },
+    {
+     "kind": "death-of-child",
+     "year": "1882",
+     "cite": "Senj deaths 1859–1907 image 334 entry 115 — named as the mother, written «Ivka»: 20 December 1882: «Toma Grandić», two days old, son of «Juraj Grandić», labourer («težak»), and his wife «Ivka», Senj; cause «Prirodjena slabina», born weak; the sacraments were not given because of his age; buried at Sv. Vid on 22 December; READ FROM THE IMAGE; ark 3:1:3QS7-L99X-147S",
+     "derived": false,
+     "via": null,
+     "viaName": "",
+     "where": "notes/senj-grandic-deaths-2026-12-02.md",
+     "href": "https://github.com/daviddef/TheBlazevic/blob/main/notes/senj-grandic-deaths-2026-12-02.md",
+     "indexOnly": false
+    },
+    {
+     "kind": "baptism-of-child",
+     "year": "1882",
+     "cite": "Senj births 1878–1894 image 87 entry 87 — named as the mother, written «Ivka rodj. Bašić»: born 19 December 1882, baptised 20 December: «Toma», entered as legitimate («zakonit»), of «Juraj Grandić», labourer («težak»), and «Ivka rodj. Bašić», Senj; godparents «Ivan Gregović» and «Bara Bašić»; baptised by «Juraj Dobrovoj», chaplain; READ FROM THE IMAGE; ark 3:1:3QS7-899X-1QGY",
+     "derived": false,
+     "via": null,
+     "viaName": "",
+     "where": "notes/senj-grandic-deaths-2026-12-02.md",
+     "href": "https://github.com/daviddef/TheBlazevic/blob/main/notes/senj-grandic-deaths-2026-12-02.md",
+     "indexOnly": false
+    },
+    {
+     "kind": "death-of-child",
+     "year": "1883",
+     "cite": "Senj deaths 1859–1907 image 345 entry 97 — named as the mother: 9 September 1883: «Franjo Grandić», aged 13, son of «Juraj Grandić», gardener («vrtlar»), and his wife «Johana», Senj; cause «Atrophia»; the sacraments were given; buried at Sv. Vid on 11 September; READ FROM THE IMAGE; ark 3:1:3QS7-899X-14MW",
+     "derived": false,
+     "via": null,
+     "viaName": "",
+     "where": "notes/senj-grandic-deaths-2026-12-02.md",
+     "href": "https://github.com/daviddef/TheBlazevic/blob/main/notes/senj-grandic-deaths-2026-12-02.md",
      "indexOnly": false
     },
     {
@@ -23972,6 +24470,17 @@
      "indexOnly": false
     },
     {
+     "kind": "death-of-child",
+     "year": "1890",
+     "cite": "Senj deaths 1859–1907 image 433 entry 87 — named as the mother, written «Ika rodjena Bašić», already dead: 3 November 1890 («dne 3. studena»; the name index reads March): «Nikola Grandić», a theology student («bogoslov»), aged «21½», son of «Juraj Grandić», gardener («vrtlar»), and the late «Ika rodjena Bašić», Senj; cause «Tuberculosis pulm. et laring.»; the sacraments were given; buried at Sv. Vid on 5 November, before noon; READ FROM THE IMAGE; ark 3:1:3QS7-L99X-1HM8",
+     "derived": false,
+     "via": null,
+     "viaName": "",
+     "where": "notes/senj-grandic-deaths-2026-12-02.md",
+     "href": "https://github.com/daviddef/TheBlazevic/blob/main/notes/senj-grandic-deaths-2026-12-02.md",
+     "indexOnly": false
+    },
+    {
      "kind": "named-on-a-child-baptism",
      "year": "1870",
      "cite": "Senj births 1859–1877 image 256 entry 84 — Franciscus, born 1 October 1870, baptised 2 October 1870, «Georgius Grandić Hortulanus et Joanna nata Bašić»; READ FROM THE IMAGE; ark 3:1:3QS7-L99X-17X3",
@@ -23995,17 +24504,6 @@
     },
     {
      "kind": "named-on-a-child-baptism",
-     "year": "1875",
-     "cite": "Senj births 1859–1877 image 338 entry 8 — Gaspar, born 5 January 1875, baptised 10 January 1875, «Georgius Grandić operarius et Joanna nata Bašić»; READ FROM THE IMAGE; ark 3:1:3QS7-L99X-17XT",
-     "derived": true,
-     "via": "gaspar-grandic",
-     "viaName": "Gaspar Grandic",
-     "where": "notes/senj-births-1859-1877-matches.md",
-     "href": "https://github.com/daviddef/TheBlazevic/blob/main/notes/senj-births-1859-1877-matches.md",
-     "indexOnly": false
-    },
-    {
-     "kind": "named-on-a-child-baptism",
      "year": "1876",
      "cite": "Senj births 1859–1877 image 362 entry 61 — Antonius, born 30 May 1876, baptised 4 June 1876, «Georgius Grandić murarius et Joanna nata Bašić»; READ FROM THE IMAGE; ark 3:1:3QS7-899X-1QY8",
      "derived": true,
@@ -24014,21 +24512,10 @@
      "where": "notes/senj-births-1859-1877-matches.md",
      "href": "https://github.com/daviddef/TheBlazevic/blob/main/notes/senj-births-1859-1877-matches.md",
      "indexOnly": false
-    },
-    {
-     "kind": "named-on-a-child-baptism",
-     "year": "1877",
-     "cite": "Senj births 1859–1877 image 385 entry 77 — Maria Barbara, born 17 September 1877, baptised 23 September 1877, «Georgius Grandić murarius et Johanna nata Bašić»; READ FROM THE IMAGE; ark 3:1:3QSQ-G99X-1QXJ",
-     "derived": true,
-     "via": "maria-barbara-grandic",
-     "viaName": "Maria Barbara Grandic",
-     "where": "notes/senj-births-1859-1877-matches.md",
-     "href": "https://github.com/daviddef/TheBlazevic/blob/main/notes/senj-births-1859-1877-matches.md",
-     "indexOnly": false
     }
    ],
-   "direct": 6,
-   "derived": 5
+   "direct": 13,
+   "derived": 3
   },
   "toma-tomljanovic": {
    "slug": "toma-tomljanovic",
@@ -37480,9 +37967,20 @@
      "where": "notes/senj-margins-matching-2026-11-29.md",
      "href": "https://github.com/daviddef/TheBlazevic/blob/main/notes/senj-margins-matching-2026-11-29.md",
      "indexOnly": false
+    },
+    {
+     "kind": "death",
+     "year": "1891",
+     "cite": "Senj deaths 1859–1907 image 437 entry 10 — named as the dead: 28 January 1891: «Frane, Ivan Grandić», aged «3½», son of «Jure Grandić», road mender («cestar»), and «Luca rodj. Blažević», Senj; cause «Pneumonia crouposa»; buried at Sv. Vid on 30 January, in the afternoon; READ FROM THE IMAGE; ark 3:1:3QSQ-G99X-1457",
+     "derived": false,
+     "via": null,
+     "viaName": "",
+     "where": "notes/senj-grandic-deaths-2026-12-02.md",
+     "href": "https://github.com/daviddef/TheBlazevic/blob/main/notes/senj-grandic-deaths-2026-12-02.md",
+     "indexOnly": false
     }
    ],
-   "direct": 1,
+   "direct": 2,
    "derived": 0
   },
   "lucia-luce-lucija-blazevic": {
@@ -37513,6 +38011,28 @@
      "indexOnly": false
     },
     {
+     "kind": "death-of-child",
+     "year": "1891",
+     "cite": "Senj deaths 1859–1907 image 437 entry 10 — named as the mother: 28 January 1891: «Frane, Ivan Grandić», aged «3½», son of «Jure Grandić», road mender («cestar»), and «Luca rodj. Blažević», Senj; cause «Pneumonia crouposa»; buried at Sv. Vid on 30 January, in the afternoon; READ FROM THE IMAGE; ark 3:1:3QSQ-G99X-1457",
+     "derived": false,
+     "via": null,
+     "viaName": "",
+     "where": "notes/senj-grandic-deaths-2026-12-02.md",
+     "href": "https://github.com/daviddef/TheBlazevic/blob/main/notes/senj-grandic-deaths-2026-12-02.md",
+     "indexOnly": false
+    },
+    {
+     "kind": "death-of-child",
+     "year": "1891",
+     "cite": "Senj deaths 1859–1907 image 438 entry 15 — named as the mother: 10 February 1891: «Tonica Grandić», aged 2, child of «Jure Grandić», «Kr. cestar» (a royal road mender), and «Luca rodj. Blažević», Senj; cause «Pneumonia»; buried at Sv. Vid on 12 February, in the afternoon; READ FROM THE IMAGE; ark 3:1:3QS7-L99X-1HQB",
+     "derived": false,
+     "via": null,
+     "viaName": "",
+     "where": "notes/senj-grandic-deaths-2026-12-02.md",
+     "href": "https://github.com/daviddef/TheBlazevic/blob/main/notes/senj-grandic-deaths-2026-12-02.md",
+     "indexOnly": false
+    },
+    {
      "kind": "baptism-of-child",
      "year": "1893",
      "cite": "Senj births 1878–1894 image 245 entry 26 — named as a parent: «Marijan», born 20 March 1893, baptised 16 April, entered as a son («zakoniti»), of «Jure Grandić», road mender, and «Lucija rodj. Blažević», Senj; READ FROM THE IMAGE; ark 3:1:3QS7-899X-1QCW",
@@ -37535,7 +38055,7 @@
      "indexOnly": false
     }
    ],
-   "direct": 4,
+   "direct": 6,
    "derived": 0
   },
   "ivan-blazevic-3": {
@@ -37678,9 +38198,9 @@
    "direct": 1,
    "derived": 0
   },
-  "vicenco-marijan-papic": {
-   "slug": "vicenco-marijan-papic",
-   "name": "Vicenco Marijan Papić",
+  "vincenco-papic": {
+   "slug": "vincenco-papic",
+   "name": "Vincenco Papić",
    "ahn": null,
    "rows": [
     {
@@ -37693,9 +38213,20 @@
      "where": "notes/senj-margins-matching-2026-11-29.md",
      "href": "https://github.com/daviddef/TheBlazevic/blob/main/notes/senj-margins-matching-2026-11-29.md",
      "indexOnly": false
+    },
+    {
+     "kind": "death",
+     "year": "1893",
+     "cite": "Senj deaths 1859–1907 image 477 entry 82 — named as the dead: 16 November 1893: «Vincenco Papić», four months old, parents «Stjepan Papić» and «Anka r. Fajdetić», Senj; a long-standing catarrh of the bowel; buried at Sv. Vid on 18 November; READ FROM THE IMAGE; ark 3:1:3QS7-899X-1459",
+     "derived": false,
+     "via": null,
+     "viaName": "",
+     "where": "notes/senj-grandic-papic-2026-11-30.md",
+     "href": "https://github.com/daviddef/TheBlazevic/blob/main/notes/senj-grandic-papic-2026-11-30.md",
+     "indexOnly": false
     }
    ],
-   "direct": 1,
+   "direct": 2,
    "derived": 0
   },
   "martin-spalj-spalj": {
@@ -38860,20 +39391,20 @@
    "direct": 1,
    "derived": 0
   },
-  "vincenco-papic": {
-   "slug": "vincenco-papic",
-   "name": "Vincenco Papić",
+  "tonica-grandic": {
+   "slug": "tonica-grandic",
+   "name": "Tonica Grandic",
    "ahn": null,
    "rows": [
     {
      "kind": "death",
-     "year": "1893",
-     "cite": "Senj deaths 1859–1907 image 477 entry 82 — named as the dead: 16 November 1893: «Vincenco Papić», four months old, parents «Stjepan Papić» and «Anka r. Fajdetić», Senj; a long-standing catarrh of the bowel; buried at Sv. Vid on 18 November; READ FROM THE IMAGE; ark 3:1:3QS7-899X-1459",
+     "year": "1891",
+     "cite": "Senj deaths 1859–1907 image 438 entry 15 — named as the dead: 10 February 1891: «Tonica Grandić», aged 2, child of «Jure Grandić», «Kr. cestar» (a royal road mender), and «Luca rodj. Blažević», Senj; cause «Pneumonia»; buried at Sv. Vid on 12 February, in the afternoon; READ FROM THE IMAGE; ark 3:1:3QS7-L99X-1HQB",
      "derived": false,
      "via": null,
      "viaName": "",
-     "where": "notes/senj-grandic-papic-2026-11-30.md",
-     "href": "https://github.com/daviddef/TheBlazevic/blob/main/notes/senj-grandic-papic-2026-11-30.md",
+     "where": "notes/senj-grandic-deaths-2026-12-02.md",
+     "href": "https://github.com/daviddef/TheBlazevic/blob/main/notes/senj-grandic-deaths-2026-12-02.md",
      "indexOnly": false
     }
    ],
