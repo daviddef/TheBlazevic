@@ -1489,7 +1489,7 @@
  ],
  "islands": [
   {
-   "n": 2996,
+   "n": 2995,
    "home": true,
    "families": [
     [
@@ -1639,12 +1639,12 @@
    "slugs": []
   },
   {
-   "n": 67,
+   "n": 66,
    "home": false,
    "families": [
     [
      "blazevic",
-     36
+     35
     ],
     [
      "",
@@ -2240,32 +2240,6 @@
    "families": [
     [
      "prpic",
-     7
-    ],
-    [
-     "",
-     1
-    ]
-   ],
-   "from": 1866,
-   "to": 1880,
-   "bridge": {
-    "id": "@I508759@",
-    "name": "Josip Prpic",
-    "slug": "josip-prpic-5",
-    "byear": 1866,
-    "place": "Senj, Croatia, Senj, Općina Senj, Lika-Senj County, Croatia",
-    "children": 0,
-    "window": "1884–1896"
-   },
-   "slugs": []
-  },
-  {
-   "n": 8,
-   "home": false,
-   "families": [
-    [
-     "prpic",
      3
     ],
     [
@@ -2365,6 +2339,32 @@
     "place": "Mrzli Dol, Senj, Croatia",
     "children": 0,
     "window": "1925–1937"
+   },
+   "slugs": []
+  },
+  {
+   "n": 7,
+   "home": false,
+   "families": [
+    [
+     "prpic",
+     6
+    ],
+    [
+     "",
+     1
+    ]
+   ],
+   "from": 1866,
+   "to": 1880,
+   "bridge": {
+    "id": "@I508759@",
+    "name": "Josip Prpic",
+    "slug": "josip-prpic-5",
+    "byear": 1866,
+    "place": "Senj, Croatia, Senj, Općina Senj, Lika-Senj County, Croatia",
+    "children": 0,
+    "window": "1884–1896"
    },
    "slugs": []
   },
@@ -4835,7 +4835,7 @@
   },
   {
    "family": "prpic",
-   "published": 121,
+   "published": 120,
    "connected": 8,
    "pct": 7
   },
@@ -4865,20 +4865,20 @@
   },
   {
    "family": "blazevic",
-   "published": 228,
+   "published": 227,
    "connected": 59,
+   "pct": 26
+  },
+  {
+   "family": "papic",
+   "published": 115,
+   "connected": 30,
    "pct": 26
   },
   {
    "family": "babic",
    "published": 15,
    "connected": 4,
-   "pct": 27
-  },
-  {
-   "family": "papic",
-   "published": 116,
-   "connected": 31,
    "pct": 27
   },
   {
@@ -8974,8 +8974,8 @@
    "pct": 100
   }
  ],
- "connected": 2904,
- "publishedTotal": 4262,
+ "connected": 2903,
+ "publishedTotal": 4259,
  "specific": {
   "agree": 9,
   "disagree": 0,
