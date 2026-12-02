@@ -1,11 +1,11 @@
 {
 "_note": "Built by tools/build_looked.py from the search register, the people records, the Roots & Routes Atlas place data and the Record Atlas surname catalogue; do not edit by hand. Read by site/src/lib/looked.js for the kit's #looked section.",
 "built": "2026-12-02",
-"catalogueBuilt": "2026-12-01",
+"catalogueBuilt": "2026-12-02",
 "inputs": {
-"site/src/data/searched.json": "ab13776c894ea222",
-"site/src/data/people.json": "d7baa93320916480",
-"site/src/data/families.json": "2c09d8799b4b961c",
+"site/src/data/searched.json": "8932b446b060c7da",
+"site/src/data/people.json": "f2d17ddcbaf8164b",
+"site/src/data/families.json": "215bf2ad1acabe8e",
 "site/src/data/living.json": "347436be3b469fca",
 "data/tree-page/atlas-data.json": "c3bd62e2c7ec59e3",
 "data/tree-page/place_map.json": "eaa79ba0b7913a00"
@@ -185,6 +185,30 @@
 "href": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L99X-17WX?cc=2040054",
 "volumes": [
 "9R2D-JWL"
+]
+},
+{
+"id": 348,
+"src": "FamilySearch",
+"volume": "Senj deaths 1859–1907, image 605, from the cached book",
+"years": "1859–1907",
+"span": [
+1859,
+1907
+],
+"what": "The death of Vladimir Blažević (1905), whose parents the tree gave as «Ivana Blažević» and «Marije»: read on the page, and settled as the second record of Ivan Blažević and Marija Tomljanović",
+"when": "2 Dec 2026",
+"ord": 20261202,
+"outcome": "yield",
+"surnames": [
+"blazevic"
+],
+"places": [
+"senj"
+],
+"href": "https://www.familysearch.org/ark:/61903/3:1:3QS7-899X-14PX?cc=2040054",
+"volumes": [
+"9R2D-K6D"
 ]
 },
 {
@@ -6557,12 +6581,12 @@
 "stats": {
 "a surname but no place the people records name": 57,
 "internal (the archive's own data audits, not a source)": 9,
-"shown on person pages (by tag)": 219,
+"shown on person pages (by tag)": 220,
 "no surname tag": 60,
 "wanted at a place (pending or blocked, no surname): shown to anyone at the place": 3
 },
 "totals": {
-"register": 348,
-"shown": 222
+"register": 349,
+"shown": 223
 }
 }

@@ -1,7 +1,7 @@
 {
  "note": "Built by the archive kit's tools/snapshots.py. Do not edit by hand.",
- "count": 1022,
- "images": 1248,
+ "count": 1023,
+ "images": 1249,
  "rows": [
   {
    "id": "karlobag-marriage-1774",
@@ -30482,6 +30482,43 @@
     }
    ],
    "noteUrl": "https://github.com/daviddef/TheBlazevic/blob/main/notes/senj-grandic-deaths-2026-12-02.md"
+  },
+  {
+   "id": "senj-death-1905-02-vladimir-blazevic",
+   "entry": "senj-death-1905-02-vladimir-blazevic.jpg",
+   "page": "",
+   "title": "Senj, 8 February 1905 — Vladimir Blažević, aged four",
+   "film": "Senj deaths 1859–1907 (FamilySearch waypoint 9R2D-K6D, 645 images)",
+   "where": "image 605 of the waypoint's list (ark 3QS7-899X-14PX): the entry's row under its column headings",
+   "view": "https://www.familysearch.org/ark:/61903/3:1:3QS7-899X-14PX?cc=2040054",
+   "says": "Entry 16: 8 February 1905: «Blažević Vladimir», a son («sin»), aged four («4 god.»), of «Financ. nadstražara Ivana Blaževića i supruge mu Marije» (a finance overseer and his wife; the father’s and the mother’s names in the genitive), Senj, Roman Catholic; cause «Rachitis»; no sacraments entered; buried at Sv. Vid on 10 February; the burier «Nikola Franki», chaplain. Read at full size.",
+   "captured": "2 December 2026",
+   "note": "notes/senj-second-blazevic-family-2026-12-02.md",
+   "w": 1800,
+   "h": 287,
+   "slugs": [
+    "vladamir-blazevic",
+    "ivan-blazevic-2",
+    "marija-tomljanovic-2"
+   ],
+   "people": [
+    {
+     "slug": "vladamir-blazevic",
+     "name": "Vladamir Blažević",
+     "href": "/people/vladamir-blazevic/"
+    },
+    {
+     "slug": "ivan-blazevic-2",
+     "name": "Ivan Blažević",
+     "href": "/people/ivan-blazevic-2/"
+    },
+    {
+     "slug": "marija-tomljanovic-2",
+     "name": "Marija Tomljanovic",
+     "href": "/people/marija-tomljanovic-2/"
+    }
+   ],
+   "noteUrl": "https://github.com/daviddef/TheBlazevic/blob/main/notes/senj-second-blazevic-family-2026-12-02.md"
   }
  ],
  "bySlug": {
@@ -32888,7 +32925,8 @@
    "senj-baptism-1885-11-josip-blazevic",
    "senj-baptism-1888-01-ivan-blazevic",
    "senj-baptism-1891-12-marijan-blazevic",
-   "senj-birth-1890-02-mate-blazevic"
+   "senj-birth-1890-02-mate-blazevic",
+   "senj-death-1905-02-vladimir-blazevic"
   ],
   "marija-tomljanovic-2": [
    "senj-birth-1894-01-josip-blazevic",
@@ -32897,7 +32935,8 @@
    "senj-baptism-1885-11-josip-blazevic",
    "senj-baptism-1888-01-ivan-blazevic",
    "senj-baptism-1891-12-marijan-blazevic",
-   "senj-birth-1890-02-mate-blazevic"
+   "senj-birth-1890-02-mate-blazevic",
+   "senj-death-1905-02-vladimir-blazevic"
   ],
   "leon-davorim-krmpotic": [
    "senj-death-1896-04-leon-krmpotic",
@@ -34651,6 +34690,9 @@
   ],
   "tonica-grandic": [
    "senj-death-1891-02-tonica-grandic"
+  ],
+  "vladamir-blazevic": [
+   "senj-death-1905-02-vladimir-blazevic"
   ]
  }
 }
