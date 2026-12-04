@@ -13030,62 +13030,6 @@
   }
  },
  {
-  "id": "@I508712@",
-  "slug": "marije-2",
-  "name": "Marije",
-  "given": "Marije",
-  "surname": "",
-  "nick": "",
-  "sex": "F",
-  "born": "",
-  "bornPlace": "",
-  "died": "",
-  "diedPlace": "",
-  "cause": "",
-  "burial": "",
-  "baptised": "",
-  "baptisedPlace": "",
-  "occupations": [],
-  "byear": null,
-  "dyear": null,
-  "sources": [],
-  "notes": [],
-  "events": [
-   {
-    "kind": "death",
-    "date": "",
-    "place": "",
-    "detail": "Y",
-    "note": ""
-   }
-  ],
-  "family": null,
-  "rel": {
-   "parents": [],
-   "spouses": [
-    {
-     "name": "Ivana Blažević",
-     "slug": "ivana-blazevic-2",
-     "id": "@I508709@",
-     "born": null,
-     "died": null,
-     "marriedDate": "",
-     "marriedPlace": ""
-    }
-   ],
-   "siblings": [],
-   "children": [
-    {
-     "name": "Vladamir Blažević",
-     "slug": "vladamir-blazevic",
-     "id": "@I508711@",
-     "born": 1901,
-     "died": 1905
-    }
-   ]
-  }
- },
- {
   "id": "@I509016@",
   "slug": "mari",
   "name": "Mariæ",
@@ -41621,13 +41565,6 @@
      "died": 1880
     },
     {
-     "name": "Ivana Blažević",
-     "slug": "ivana-blazevic-2",
-     "id": "@I508709@",
-     "born": null,
-     "died": null
-    },
-    {
      "name": "Marije Blažević",
      "slug": "marije-blazevic",
      "id": "@I508728@",
@@ -42050,13 +41987,6 @@
      "id": "@I508751@",
      "born": 1835,
      "died": 1886
-    },
-    {
-     "name": "Ivana Blažević",
-     "slug": "ivana-blazevic-2",
-     "id": "@I508709@",
-     "born": null,
-     "died": null
     },
     {
      "name": "Marije Blažević",
@@ -48803,6 +48733,13 @@
      "id": "@I509127@",
      "born": 1894,
      "died": 1895
+    },
+    {
+     "name": "Vladamir Blažević",
+     "slug": "vladamir-blazevic",
+     "id": "@I508711@",
+     "born": 1901,
+     "died": 1905
     }
    ],
    "children": []
@@ -49424,6 +49361,13 @@
      "id": "@I509127@",
      "born": 1894,
      "died": 1895
+    },
+    {
+     "name": "Vladamir Blažević",
+     "slug": "vladamir-blazevic",
+     "id": "@I508711@",
+     "born": 1901,
+     "died": 1905
     }
    ],
    "children": []
@@ -50057,6 +50001,13 @@
      "id": "@I509127@",
      "born": 1894,
      "died": 1895
+    },
+    {
+     "name": "Vladamir Blažević",
+     "slug": "vladamir-blazevic",
+     "id": "@I508711@",
+     "born": 1901,
+     "died": 1905
     }
    ],
    "children": []
@@ -50146,6 +50097,13 @@
      "id": "@I509127@",
      "born": 1894,
      "died": 1895
+    },
+    {
+     "name": "Vladamir Blažević",
+     "slug": "vladamir-blazevic",
+     "id": "@I508711@",
+     "born": 1901,
+     "died": 1905
     }
    ],
    "children": []
@@ -50927,6 +50885,13 @@
      "id": "@I508817@",
      "born": 1891,
      "died": 1969
+    },
+    {
+     "name": "Vladamir Blažević",
+     "slug": "vladamir-blazevic",
+     "id": "@I508711@",
+     "born": 1901,
+     "died": 1905
     }
    ],
    "children": []
@@ -51454,22 +51419,58 @@
   "rel": {
    "parents": [
     {
-     "name": "Ivana Blažević",
-     "slug": "ivana-blazevic-2",
-     "id": "@I508709@",
+     "name": "Ivan Blažević",
+     "slug": "ivan-blazevic-2",
+     "id": "@I508307@",
      "born": null,
      "died": null
     },
     {
-     "name": "Marije",
-     "slug": "marije-2",
-     "id": "@I508712@",
+     "name": "Marija Tomljanovic",
+     "slug": "marija-tomljanovic-2",
+     "id": "@I508308@",
      "born": null,
      "died": null
     }
    ],
    "spouses": [],
-   "siblings": [],
+   "siblings": [
+    {
+     "name": "Josip \"Joso\" Blažević",
+     "slug": "josip-blazevic-3",
+     "id": "@I508347@",
+     "born": 1885,
+     "died": 1890
+    },
+    {
+     "name": "Ivan Blažević",
+     "slug": "ivan-blazevic-3",
+     "id": "@I508310@",
+     "born": 1888,
+     "died": 1944
+    },
+    {
+     "name": "Mate Blažević",
+     "slug": "mate-blazevic-3",
+     "id": "@I508309@",
+     "born": 1890,
+     "died": null
+    },
+    {
+     "name": "Marijan Blažević",
+     "slug": "marijan-blazevic-3",
+     "id": "@I508817@",
+     "born": 1891,
+     "died": 1969
+    },
+    {
+     "name": "Josip Anton Blažević",
+     "slug": "josip-anton-blazevic",
+     "id": "@I509127@",
+     "born": 1894,
+     "died": 1895
+    }
+   ],
    "children": []
   }
  },
@@ -53752,13 +53753,6 @@
      "died": 1880
     },
     {
-     "name": "Ivana Blažević",
-     "slug": "ivana-blazevic-2",
-     "id": "@I508709@",
-     "born": null,
-     "died": null
-    },
-    {
      "name": "Marije Blažević",
      "slug": "marije-blazevic",
      "id": "@I508728@",
@@ -54953,13 +54947,6 @@
      "died": 1880
     },
     {
-     "name": "Ivana Blažević",
-     "slug": "ivana-blazevic-2",
-     "id": "@I508709@",
-     "born": null,
-     "died": null
-    },
-    {
      "name": "Marije Blažević",
      "slug": "marije-blazevic",
      "id": "@I508728@",
@@ -55640,13 +55627,6 @@
      "id": "@I508756@",
      "born": 1837,
      "died": 1880
-    },
-    {
-     "name": "Ivana Blažević",
-     "slug": "ivana-blazevic-2",
-     "id": "@I508709@",
-     "born": null,
-     "died": null
     },
     {
      "name": "Marije Blažević",
@@ -56790,13 +56770,6 @@
      "died": 1880
     },
     {
-     "name": "Ivana Blažević",
-     "slug": "ivana-blazevic-2",
-     "id": "@I508709@",
-     "born": null,
-     "died": null
-    },
-    {
      "name": "Marije Blažević",
      "slug": "marije-blazevic",
      "id": "@I508728@",
@@ -56936,13 +56909,6 @@
      "id": "@I508756@",
      "born": 1837,
      "died": 1880
-    },
-    {
-     "name": "Ivana Blažević",
-     "slug": "ivana-blazevic-2",
-     "id": "@I508709@",
-     "born": null,
-     "died": null
     },
     {
      "name": "Marije Blažević",
@@ -57318,6 +57284,15 @@
     "note": ""
    }
   ],
+  "merged": [
+   {
+    "id": "@I508709@",
+    "name": "Ivana Blažević",
+    "slug": "ivana-blazevic-2",
+    "source": "tree owner's instruction, David Defranceski, 2 December 2026, on the Senj registers (deaths image 490 entry 45 and image 605 entry 16)",
+    "grade": "parish registers"
+   }
+  ],
   "family": "blazevic",
   "rel": {
    "parents": [],
@@ -57572,6 +57547,13 @@
      "id": "@I509127@",
      "born": 1894,
      "died": 1895
+    },
+    {
+     "name": "Vladamir Blažević",
+     "slug": "vladamir-blazevic",
+     "id": "@I508711@",
+     "born": 1901,
+     "died": 1905
     }
    ]
   }
@@ -58922,13 +58904,6 @@
      "died": 1880
     },
     {
-     "name": "Ivana Blažević",
-     "slug": "ivana-blazevic-2",
-     "id": "@I508709@",
-     "born": null,
-     "died": null
-    },
-    {
      "name": "Marije Blažević",
      "slug": "marije-blazevic",
      "id": "@I508728@",
@@ -59132,154 +59107,6 @@
      "id": "@I508539@",
      "born": 1863,
      "died": null
-    }
-   ]
-  }
- },
- {
-  "id": "@I508709@",
-  "slug": "ivana-blazevic-2",
-  "name": "Ivana Blažević",
-  "given": "Ivana",
-  "surname": "Blažević",
-  "nick": "",
-  "sex": "M",
-  "born": "",
-  "bornPlace": "",
-  "died": "",
-  "diedPlace": "",
-  "cause": "",
-  "burial": "",
-  "baptised": "",
-  "baptisedPlace": "",
-  "occupations": [],
-  "byear": null,
-  "dyear": null,
-  "sources": [],
-  "notes": [],
-  "events": [
-   {
-    "kind": "death",
-    "date": "",
-    "place": "",
-    "detail": "Y",
-    "note": ""
-   }
-  ],
-  "family": "blazevic",
-  "rel": {
-   "parents": [],
-   "spouses": [
-    {
-     "name": "Marije",
-     "slug": "marije-2",
-     "id": "@I508712@",
-     "born": null,
-     "died": null,
-     "marriedDate": "",
-     "marriedPlace": ""
-    }
-   ],
-   "siblings": [
-    {
-     "name": "Anton Blažević",
-     "slug": "anton-blazevic-2",
-     "id": "@I508751@",
-     "born": 1835,
-     "died": 1886
-    },
-    {
-     "name": "Gerga Blažević",
-     "slug": "gerga-blazevic",
-     "id": "@I508756@",
-     "born": 1837,
-     "died": 1880
-    },
-    {
-     "name": "Marije Blažević",
-     "slug": "marije-blazevic",
-     "id": "@I508728@",
-     "born": null,
-     "died": null
-    },
-    {
-     "name": "Antonius \"Ante\" Blažević",
-     "slug": "antonius-blazevic-3",
-     "id": "@I508748@",
-     "born": null,
-     "died": null
-    },
-    {
-     "name": "Antonius Blažević",
-     "slug": "antonius-blazevic-4",
-     "id": "@I508760@",
-     "born": null,
-     "died": null
-    },
-    {
-     "name": "Theresia Blažević",
-     "slug": "theresia-blazevic",
-     "id": "@I508782@",
-     "born": null,
-     "died": null
-    },
-    {
-     "name": "Ivan Blažević",
-     "slug": "ivan-blazevic-14",
-     "id": "@I508842@",
-     "born": null,
-     "died": null
-    },
-    {
-     "name": "Josip \"Joso\" Blažević",
-     "slug": "josip-blazevic-6",
-     "id": "@I508859@",
-     "born": null,
-     "died": null
-    },
-    {
-     "name": "Franjo Blažević",
-     "slug": "franjo-blazevic",
-     "id": "@I508863@",
-     "born": null,
-     "died": null
-    },
-    {
-     "name": "Anton Blažević",
-     "slug": "anton-blazevic-3",
-     "id": "@I508902@",
-     "born": null,
-     "died": null
-    },
-    {
-     "name": "Gregorius Gregoru Blažević",
-     "slug": "gregorius-gregoru-blazevic",
-     "id": "@I508951@",
-     "born": null,
-     "died": null
-    },
-    {
-     "name": "Pavao Pave \"Pavao\" Blažević",
-     "slug": "pavao-pave-blazevic",
-     "id": "@I508869@",
-     "born": null,
-     "died": null
-    },
-    {
-     "name": "Maria Blažević",
-     "slug": "maria-blazevic-4",
-     "id": "@I509179@",
-     "born": null,
-     "died": null
-    }
-   ],
-   "children": [
-    {
-     "name": "Vladamir Blažević",
-     "slug": "vladamir-blazevic",
-     "id": "@I508711@",
-     "born": 1901,
-     "died": 1905
     }
    ]
   }
@@ -60121,13 +59948,6 @@
      "id": "@I508756@",
      "born": 1837,
      "died": 1880
-    },
-    {
-     "name": "Ivana Blažević",
-     "slug": "ivana-blazevic-2",
-     "id": "@I508709@",
-     "born": null,
-     "died": null
     },
     {
      "name": "Marije Blažević",
@@ -61535,13 +61355,6 @@
      "died": 1880
     },
     {
-     "name": "Ivana Blažević",
-     "slug": "ivana-blazevic-2",
-     "id": "@I508709@",
-     "born": null,
-     "died": null
-    },
-    {
      "name": "Marije Blažević",
      "slug": "marije-blazevic",
      "id": "@I508728@",
@@ -62002,13 +61815,6 @@
      "id": "@I508756@",
      "born": 1837,
      "died": 1880
-    },
-    {
-     "name": "Ivana Blažević",
-     "slug": "ivana-blazevic-2",
-     "id": "@I508709@",
-     "born": null,
-     "died": null
     },
     {
      "name": "Antonius \"Ante\" Blažević",
@@ -66112,13 +65918,6 @@
      "died": 1880
     },
     {
-     "name": "Ivana Blažević",
-     "slug": "ivana-blazevic-2",
-     "id": "@I508709@",
-     "born": null,
-     "died": null
-    },
-    {
      "name": "Marije Blažević",
      "slug": "marije-blazevic",
      "id": "@I508728@",
@@ -67592,13 +67391,6 @@
      "id": "@I508756@",
      "born": 1837,
      "died": 1880
-    },
-    {
-     "name": "Ivana Blažević",
-     "slug": "ivana-blazevic-2",
-     "id": "@I508709@",
-     "born": null,
-     "died": null
     },
     {
      "name": "Marije Blažević",
@@ -384343,6 +384135,15 @@
     "note": ""
    }
   ],
+  "merged": [
+   {
+    "id": "@I508712@",
+    "name": "Marije",
+    "slug": "marije-2",
+    "source": "tree owner's instruction, David Defranceski, 2 December 2026, on the Senj registers (deaths image 490 entry 45 and image 605 entry 16)",
+    "grade": "parish registers"
+   }
+  ],
   "family": "tomljanovic",
   "rel": {
    "parents": [],
@@ -384393,6 +384194,13 @@
      "id": "@I509127@",
      "born": 1894,
      "died": 1895
+    },
+    {
+     "name": "Vladamir Blažević",
+     "slug": "vladamir-blazevic",
+     "id": "@I508711@",
+     "born": 1901,
+     "died": 1905
     }
    ]
   }

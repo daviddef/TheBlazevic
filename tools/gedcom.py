@@ -267,6 +267,41 @@ def _merge_event(keep, drop, label, why):
     return took
 
 
+def _merge_same_couple_families(people, families, k):
+    """After a merge, two families of the survivor that now name the SAME two spouses are one family (the couple was
+    recorded twice): the children are pooled (a child once), the first family stands, and every person who named the
+    other names the first. A family with only one spouse is left alone. A different marriage date or place on the
+    two stops the build."""
+    first_of = {}
+    for fid in list(k["fams"]):
+        f = families.get(fid)
+        if not f or not f["husb"] or not f["wife"]:
+            continue
+        key = (f["husb"], f["wife"])
+        if key not in first_of:
+            first_of[key] = fid
+            continue
+        keep_id = first_of[key]
+        keep_f = families[keep_id]
+        for e in f["events"]:
+            same = [x for x in keep_f["events"] if x["kind"] == e["kind"]]
+            if not same:
+                keep_f["events"].append(dict(e))
+                continue
+            for x in same:
+                for field in ("date", "place"):
+                    if x.get(field) and e.get(field) and x[field] != e[field]:
+                        raise SystemExit(f"data/tree-merges.tsv: the two families of one couple give a different "
+                                         f"{e['kind']} {field}: {x[field]!r} and {e[field]!r}")
+        keep_f["chil"] = list(dict.fromkeys(list(keep_f["chil"]) + list(f["chil"])))
+        keep_f["notes"] = list(dict.fromkeys(list(keep_f["notes"]) + list(f["notes"])))
+        del families[fid]
+        for p in people.values():
+            for field in ("famc", "fams"):
+                if fid in p[field]:
+                    p[field] = list(dict.fromkeys(keep_id if x == fid else x for x in p[field]))
+
+
 def apply_merges(people, families):
     """ONE MAN RECORDED TWICE, CONFIRMED BY THE OWNER OF THE TREE (25 October 2026), WITHOUT EDITING THE TREE.
 
@@ -285,6 +320,9 @@ def apply_merges(people, families):
           parents=keep  the retired record names a different set of parents and it is the survivor's that stand (the
                         retired record was hung on the wrong family): the retired person leaves that family's children.
         Without the option, a different sex stops the build, and the retired record's parents are added to the survivor's.
+
+        When the two records were each the spouse of a recorded couple, the two families that now name the same two spouses
+        are pooled into one (the children once each): a couple recorded twice is not shown as two marriages.
 
         Applied after apply_overlays (a corrected year is what the other record is compared with) and before the parent
         links are made. load(corrected=False) is the tree as exported and applies none of it.
@@ -352,6 +390,7 @@ def apply_merges(people, families):
             f["chil"] = list(dict.fromkeys(keep if c == drop else c for c in f["chil"]))
         k["famc"] = list(dict.fromkeys(list(k["famc"]) + dropped_famc))
         k["fams"] = list(dict.fromkeys(list(k["fams"]) + list(d["fams"])))
+        _merge_same_couple_families(people, families, k)
         del people[drop]
     return people
 
