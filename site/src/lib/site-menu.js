@@ -65,7 +65,7 @@ export const MENU = [
   ]],
   ["People", [
     { head: "Lists", items: [
-      ["/people", "The People"], ["/who/", "Every Name"], ["/register", "The Register"], ["/marriages/", "The Marriages"],
+      ["/people", "The People"], ["/who/", "Every Name"], ["/register", "The Register"], ["/households/", "Households"], ["/marriages/", "The Marriages"],
     ] },
     /* ONE link to the hub page /drawn/ (23 November 2026): the drawn pages are listed there, from DRAWN below */
     { head: "Drawn", href: "/drawn/", items: [] },

@@ -63,7 +63,7 @@ export function householdsOf(keys, onSpine = new Set(), pred = null) {
         return {
           name: displayName(c.name),
           href: c.slug ? `/people/${c.slug}/` : null,
-          living: !!full.living,
+          living: !!(c.living || full.living),
           dates: [c.born, c.died].filter(Boolean).join("–") || "",
           /* The child this archive came down through — read off the spine
              by id, so it is the spine's own answer and not a name match. */
