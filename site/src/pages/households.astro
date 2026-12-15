@@ -1,0 +1,89 @@
+---
+/* HOUSEHOLDS (16 December 2026, menu plan 1d): the estate's shared page, on the kit's Households component, for the one archive that lacked it.
+ *
+ * A COUPLE AND THE CHILDREN THE TREE RECORDS UNDER THEM. Nothing is typed here: every row comes from src/lib/households.js, the same
+ * definition the family pages use for their count (a couple is kept once, a person with neither spouse nor child is not a household),
+ * run over every person this archive publishes. The count below is read from the rows.
+ *
+ * THE LIVING RULE IS APPLIED AGAIN HERE, NOT ASSUMED. A household is held back, counted and not drawn, when either partner is living or born
+ * within the last 80 years with no death recorded (the archive's living window, livingset.cutoff_year()). A child marked living in the
+ * relative's own entry, or in that window with no death recorded, is named and nothing else: the kit's component draws a living child as a
+ * name only, and no date is passed for one. check:living reads the built page like any other.
+ */
+import Base from "../layouts/Base.astro";
+import Households from "@daviddef/archive-kit/components/Households.astro";
+import { householdsOf } from "../lib/households.js";
+import { people } from "../lib/people.js";
+
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+const u = (h) => base + h;
+
+const CUTOFF = new Date().getFullYear() - 80;
+const BY_ID = new Map(people.map((p) => [p.id, p]));
+const inWindow = (p) => !!p && !!p.byear && p.byear >= CUTOFF && !p.dyear && !p.died;
+const mayName = (p) => !!p && !p.living && !inWindow(p);
+
+/* householdsOf drops the ids; this lets the page check each partner's own record before a row is drawn. The keys are the head's name and
+   slug as the lib writes them, so the lookup goes by slug, which every drawn household carries or lacks. */
+const BY_SLUG = new Map(people.filter((p) => p.slug).map((p) => [p.slug, p]));
+const slugOf = (h) => (h ? String(h).replace(/^\/people\//, "").replace(/\/$/, "") : "");
+
+const all = householdsOf([], new Set(), () => true);
+let keptBack = 0;
+const rows = [];
+for (const r of all) {
+  const head = BY_SLUG.get(slugOf(r.headHref));
+  const spouse = r.spouseHref ? BY_SLUG.get(slugOf(r.spouseHref)) : null;
+  /* A partner with no page of their own (an unlinked name) cannot be checked, so the household is not drawn. */
+  if (!head || (r.spouse && !spouse) || !mayName(head) || (spouse && !mayName(spouse))) { keptBack += 1; continue; }
+  /* THE GATE'S RULE IS STRICTER THAN "HAS A DEATH ON RECORD": a year from the living window on may not be printed unless a death sits beside it
+     on the card, and the card prints the head's birth year alone. So a partner born in the window (and since dead) is drawn with no birth year. */
+  rows.push({
+    ...r,
+    born: head.byear && head.byear >= CUTOFF ? "" : r.born,
+    children: r.children.map((c) => {
+      const rec = c.href ? BY_SLUG.get(slugOf(c.href)) : null;
+      const living = !!c.living || !rec || !mayName(rec);
+      if (living) return { name: c.name, href: c.href, living: true };
+      /* a child born in the window who has died: both years or none */
+      if (rec.byear && rec.byear >= CUTOFF) return { ...c, dates: rec.dyear ? `${rec.byear}\u2013${rec.dyear}` : "" };
+      return c;
+    }),
+  });
+}
+const withKids = rows.filter((r) => r.children.length).length;
+const kids = rows.reduce((a, r) => a + r.children.length, 0);
+---
+<Base title="Households" noAutolink
+      eyebrow={`${rows.length} couples and parents · ${kids} children placed under them`}
+      dek="Every couple this archive can name, and every child the tree records under them. A household here is a reconstruction with a record or a tree behind it, not a box on a chart.">
+
+<section class="blk">
+  <h2>What counts as a household</h2>
+  <div class="prose">
+    <p>A couple, and the children the tree places under them; a person with a spouse and no child, or a child and no spouse, counts too, and says which.
+      <strong>{rows.length}</strong> households are drawn below, <strong>{withKids}</strong> of them with at least one child recorded. A couple is
+      shown once, whichever of the two the tree starts from, and a person with more than one spouse is drawn with the first spouse the tree lists.
+      The tree cannot say how many children a couple had, only which it recorded.</p>
+    <p>Who is named follows the rule the rest of this archive keeps. A household is drawn only when each partner is a person this archive publishes
+      and may name; <strong>{keptBack}</strong> {keptBack === 1 ? "household is" : "households are"} held back because a partner is living, is born
+      within the last 80 years with no death recorded, or cannot be checked, and is not drawn at all. A living child is named and nothing more: no date,
+      no place, no relationship beyond the parents it sits under.</p>
+    <p>This is not <a href={u("/lines/")}>The Lines of a Name</a>, which follows a surname's separate households and says which of them join; nothing
+      on this page places anybody on a line.</p>
+  </div>
+</section>
+
+<section class="blk">
+  <Households rows={rows} u={u} sort="size" />
+</section>
+
+<section class="blk">
+  <p class="cap">
+    <a href={u("/people/")}>Everyone &rarr;</a> ·
+    <a href={u("/marriages/")}>The marriages &rarr;</a> ·
+    <a href={u("/register/")}>The register &rarr;</a> ·
+    <a href={u("/families/")}>The families &rarr;</a></p>
+</section>
+
+</Base>
