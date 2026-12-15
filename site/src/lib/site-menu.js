@@ -51,7 +51,7 @@ export const DRAWN = [
 
 export const MENU = [
   ["Start", [
-    ["/", "Home"], ["/story/", "The Story"], ["/about/", "About"], ["/how-far-back", "How Far Back"],
+    ["/", "Home"], ["/story/", "The story"], ["/about/", "About"], ["/how-far-back", "How Far Back"],
   ]],
   ["Our line", [
     { head: "The line", items: [
