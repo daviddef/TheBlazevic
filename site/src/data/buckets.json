@@ -66,8 +66,8 @@
   {
    "name": "Senj For Sorting Working Other Unknown Blažević",
    "id": "@I508708@",
-   "children": 14,
-   "published": 14,
+   "children": 13,
+   "published": 13,
    "family": "blazevic"
   },
   {
@@ -1408,7 +1408,7 @@
    "specific": false,
    "agree": 1,
    "disagree": 3,
-   "blank": 10,
+   "blank": 9,
    "yearIn": 0,
    "yearOut": 0
   },
@@ -1639,16 +1639,16 @@
    "slugs": []
   },
   {
-   "n": 66,
+   "n": 63,
    "home": false,
    "families": [
     [
      "blazevic",
-     35
+     33
     ],
     [
      "",
-     9
+     8
     ],
     [
      "zupan",
@@ -2269,6 +2269,32 @@
    "home": false,
    "families": [
     [
+     "blazevic",
+     7
+    ],
+    [
+     "tomljanovic",
+     1
+    ]
+   ],
+   "from": 1885,
+   "to": 1901,
+   "bridge": {
+    "id": "@I508347@",
+    "name": "Josip \"Joso\" Blažević",
+    "slug": "josip-blazevic-3",
+    "byear": 1885,
+    "place": "Senj, Croatia",
+    "children": 0,
+    "window": "1903–1915"
+   },
+   "slugs": []
+  },
+  {
+   "n": 8,
+   "home": false,
+   "families": [
+    [
      "zubrinic",
      7
     ],
@@ -2395,32 +2421,6 @@
     "place": "Senj, Općina Senj, Lika-Senj County, Croatia",
     "children": 0,
     "window": "1904–1916"
-   },
-   "slugs": []
-  },
-  {
-   "n": 7,
-   "home": false,
-   "families": [
-    [
-     "blazevic",
-     6
-    ],
-    [
-     "tomljanovic",
-     1
-    ]
-   ],
-   "from": 1885,
-   "to": 1894,
-   "bridge": {
-    "id": "@I508347@",
-    "name": "Josip \"Joso\" Blažević",
-    "slug": "josip-blazevic-3",
-    "byear": 1885,
-    "place": "Senj, Croatia",
-    "children": 0,
-    "window": "1903–1915"
    },
    "slugs": []
   },
@@ -4865,7 +4865,7 @@
   },
   {
    "family": "blazevic",
-   "published": 227,
+   "published": 226,
    "connected": 59,
    "pct": 26
   },
@@ -8975,7 +8975,7 @@
   }
  ],
  "connected": 2903,
- "publishedTotal": 4259,
+ "publishedTotal": 4258,
  "specific": {
   "agree": 9,
   "disagree": 0,
@@ -8984,7 +8984,7 @@
  "vague": {
   "agree": 5,
   "disagree": 13,
-  "blank": 105
+  "blank": 104
  },
- "hanging": 315
+ "hanging": 314
 }

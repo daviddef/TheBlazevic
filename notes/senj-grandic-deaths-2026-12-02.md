@@ -60,6 +60,4 @@ On 2 December 2026 the tree's owner confirmed that each of three pairs of tree r
 `tools/gedcom.py` (`apply_merges`) learnt the two options for this. Without `sex=keep` a different sex still stops the build, and
 without `parents=keep` the retired record's parents are still added to the survivor's.
 
-**Left alone, for the tree owner:** the second Blažević family (Ivana Blažević and Marije, with a Vladamir) may itself be a second record of
-Ivan Blažević and Marija Tomljanović; the death the tree gives to the Josip born in 1866 is the baby's (/people/josip-prpic-5/ says
-so).
+**The second Blažević family** (Ivana Blažević and Marije, with a Vladamir) was a second record of Ivan Blažević and Marija Tomljanović. It is settled in notes/senj-second-blazevic-family-2026-12-02.md. **Left alone, for the tree owner:** the death the tree gives to the Josip born in 1866 is the baby's (/people/josip-prpic-5/ says so).
