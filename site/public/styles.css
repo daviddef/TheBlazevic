@@ -455,9 +455,9 @@ header.site{position:sticky;top:0;z-index:60;background:var(--panel);
 header.site nav.topnav{display:flex;align-items:center;gap:1px;flex-wrap:nowrap}
 .topnav details.menu{position:relative}
 /* the Tree Canvas button: the same round orange icon in every archive (spec of the estate coordinator, 16 Nov 2026) */
-.topnav a.tcbtn{display:inline-flex;align-items:center;justify-content:center;flex:none;width:34px;height:34px;margin-left:8px;padding:0;border-radius:50%;background:#D9822B;border:1px solid #D9822B;color:#fff;text-decoration:none}
-.topnav a.tcbtn:hover,.topnav a.tcbtn:focus-visible{background:#C4721F;border-color:#C4721F;color:#fff}
-.topnav a.tcbtn:focus-visible{outline:2px solid var(--accent-2);outline-offset:3px;border-radius:50%}
+.topnav .tcbtn{display:inline-flex;align-items:center;justify-content:center;flex:none;width:34px;height:34px;margin-left:8px;padding:0;border-radius:50%;background:#D9822B;border:1px solid #D9822B;color:#fff;text-decoration:none}
+.topnav .tcbtn:hover,.topnav .tcbtn:focus-visible{background:#C4721F;border-color:#C4721F;color:#fff}
+.topnav .tcbtn:focus-visible{outline:2px solid var(--accent-2);outline-offset:3px;border-radius:50%}
 .topnav summary{list-style:none;cursor:pointer;font-family:var(--sans);font-size:12.5px;
   color:var(--ink-2);padding:6px 9px;border-radius:999px;white-space:nowrap;
   border:1px solid transparent}
@@ -488,6 +488,16 @@ header.site nav.topnav{display:flex;align-items:center;gap:1px;flex-wrap:nowrap}
 .topnav .panel .pg.cols2>*{display:block;break-inside:avoid}
 .topnav .panel a.ph{font-weight:600;color:var(--ink);letter-spacing:.01em;border-bottom:1px solid var(--rule);border-radius:8px 8px 0 0;margin-bottom:4px}
 .topnav .panel .ps{font-family:var(--sans);font-size:10.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-3);padding:11px 11px 3px}
+/* the tree tools menu (this change): the orange button opens a small panel with the four places a tree can be opened, each a direct link into the Atlas's canvas. It is a details.menu, so the header's own script closes it with the others. */
+.topnav .toolsmenu summary.tcbtn{padding:0;border:1px solid #D9822B;border-radius:50%;background:#D9822B;color:#fff}
+.topnav .toolsmenu summary.tcbtn::after{display:none}
+.topnav .toolsmenu summary.tcbtn:hover,.topnav .toolsmenu[open] summary.tcbtn{color:#fff;background:#C4721F;border-color:#C4721F}
+.topnav .panel.tools{left:auto;right:0;min-width:250px}
+.topnav .panel.tools a{display:grid;gap:1px;white-space:normal;padding:8px 11px 8px 26px;position:relative}
+.topnav .panel.tools a b{font-weight:600;color:var(--ink)}
+.topnav .panel.tools a small{font-size:12px;color:var(--ink-3)}
+.topnav .panel.tools a::before{content:"";position:absolute;left:10px;top:14px;width:9px;height:9px;border-radius:50%;background:#C4721F}
+.topnav .panel.tools a.t-compass::before{background:#2E62B0} .topnav .panel.tools a.t-orbit::before{background:#6B4FC8} .topnav .panel.tools a.t-atlas::before{background:#3F8A33}
 .drawer .dsub{margin:2px 0 8px;display:flex;flex-direction:column}
 .drawer a.ph{font-weight:600;color:var(--ink)}
 .drawer .ps{font-family:var(--sans);font-size:10.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-3);padding:8px 0 2px}
