@@ -1,0 +1,27 @@
+---
+/* The Gallery: every photograph and register picture the tree holds for this archive, in one sheet. Rows come from src/lib/plates.js
+   (media.json, with every person on each picture checked against the living rule); a picture with anyone on it who cannot be named
+   is held back and counted below. Register images from FamilySearch are not here; Snapshots shows the cropped pages. */
+import Base from "../layouts/Base.astro";
+import Gallery from "@daviddef/archive-kit/components/Gallery.astro";
+import { plates, held } from "../lib/plates.js";
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+const u = (h) => base + h;
+const rows = plates.map((p) => ({
+  src: u("/photos/line/" + p.file), w: p.w, h: p.h, title: p.caption || "Untitled", alt: p.caption || "",
+  kind: p.isDoc ? "Register or document" : "Photograph",
+  when: p.year ? String(p.year) : "",
+  what: p.people.slice(0, 4).map((x) => x.years ? `${x.name} (${x.years})` : x.name).join("; ")
+        + (p.people.length > 4 ? `; and ${p.people.length - 4} more` : ""),
+  href: "/people/" + p.people[0].slug + "/", hrefLabel: "Who this is",
+})).sort((a, b) => (+a.when || 9999) - (+b.when || 9999));
+---
+<Base title="Gallery"
+  eyebrow={`${rows.length} pictures from the family's own tree`}
+  dek="The photographs and register pictures attached to the people in this archive, in one sheet. Click one to open it full size; the arrow keys move along.">
+  <p>Each picture is attached, in the family tree, to the people named under it. <strong>No picture with a living person on it is
+  published</strong>: {held.length} {held.length === 1 ? "picture is" : "pictures are"} held back because someone on {held.length === 1 ? "it" : "them"} is living or cannot be
+  shown to be dead. <a href={u("/snapshots/")}>Snapshots</a> shows the register pages behind the readings; <a href={u("/documents/")}>Documents</a>
+  lists the papers.</p>
+  <Gallery rows={rows} u={u} unit="pictures" />
+</Base>

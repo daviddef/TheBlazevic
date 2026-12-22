@@ -1,0 +1,22 @@
+---
+/* Documents: the register entries and papers in the tree's media, oldest first. Same rows as the Gallery, the ones that are not
+   photographs (src/lib/plates.js), each title opening the full-size picture. */
+import Base from "../layouts/Base.astro";
+import Documents from "@daviddef/archive-kit/components/Documents.astro";
+import { plates, held } from "../lib/plates.js";
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+const u = (h) => base + h;
+const rows = plates.filter((p) => p.isDoc)
+  .sort((a, b) => (a.year || 9999) - (b.year || 9999))
+  .map((p) => ({
+    year: p.year || "", title: p.caption || "Untitled", href: "/photos/line/" + p.file,
+    what: p.people.slice(0, 4).map((x) => x.years ? `${x.name} (${x.years})` : x.name).join("; "),
+    source: "the family tree's media",
+  }));
+---
+<Base title="Documents"
+  eyebrow={`${rows.length} papers reproduced whole`}
+  dek="An archive that only summarises its documents is asking to be trusted. These are shown whole, so you can disagree with what has been made of them.">
+  <p>Each title opens the full-size picture. The pictures of people are on <a href={u("/gallery/")}>the Gallery</a>. {held.length} {held.length === 1 ? "picture is" : "pictures are"} held back because someone on {held.length === 1 ? "it" : "them"} is living or cannot be shown to be dead; <a href={u("/snapshots/")}>Snapshots</a> shows the register pages behind the readings.</p>
+  <Documents rows={rows} u={u} />
+</Base>
