@@ -39,6 +39,8 @@ export const RESEARCH = [
       { href: "/sources/", label: "Sources", asks: "What does this stand on, and where do I check?" },
       { href: "/method/", label: "Method", asks: "What would make you believe or not believe this?" },
       { href: "/snapshots/", label: "Snapshots", asks: "What does the page behind a reading look like?" },
+      { href: "/documents/", label: "Documents", asks: "What is reproduced whole, and what does it say?" },
+      { href: "/gallery/", label: "Gallery", asks: "What do the pages themselves look like?" },
       { deep: true, href: "/readings/", label: "What the Registers Say", asks: "What does each document read off a page say, in the register's own words?" },
       { deep: true, href: "/indexed/", label: "Which Books Are Indexed", atlas: true, asks: "Can this book be searched as text, or must it be read?" },
       { sub: "Deep dives", id: "deep-dives",
