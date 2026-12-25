@@ -1,8 +1,8 @@
 {
  "note": "Every document this archive has read out, with the citation in the register's own words. Built by tools/readingsdata.py from sources/readings.psv.",
  "counts": {
-  "rows": 1282,
-  "people": 718,
+  "rows": 1285,
+  "people": 719,
   "derived": 235,
   "onDirectLine": 0,
   "indexOnly": 16,
@@ -28,11 +28,11 @@
   ],
   [
    "death",
-   68
+   69
   ],
   [
    "death-of-child",
-   54
+   56
   ],
   [
    "census",
@@ -16343,6 +16343,48 @@
    "ahn": null
   },
   {
+   "kind": "death-of-child",
+   "year": "1905",
+   "cite": "Senj deaths 1859–1907 image 605 entry 16 — His son Vladimir died on 8 February 1905, aged four. The entry gives the father as «Financ. nadstražara Ivana Blaževića», a finance overseer, in the genitive, and the mother as «supruge mu Marije» (his wife Marije); cause «Rachitis»; buried at Sv. Vid on 10 February; READ FROM THE IMAGE; ark 3:1:3QS7-899X-14PX",
+   "derived": false,
+   "via": null,
+   "viaName": "",
+   "where": "notes/senj-second-blazevic-family-2026-12-02.md",
+   "href": "https://github.com/daviddef/TheBlazevic/blob/main/notes/senj-second-blazevic-family-2026-12-02.md",
+   "indexOnly": false,
+   "slug": "ivan-blazevic-2",
+   "name": "Ivan Blažević",
+   "ahn": null
+  },
+  {
+   "kind": "death-of-child",
+   "year": "1905",
+   "cite": "Senj deaths 1859–1907 image 605 entry 16 — Her son Vladimir died on 8 February 1905, aged four. The entry gives her as «supruge mu Marije» (the wife of the finance overseer «Ivana Blaževića»), in the genitive, with no maiden name; cause «Rachitis»; buried at Sv. Vid on 10 February; READ FROM THE IMAGE; ark 3:1:3QS7-899X-14PX",
+   "derived": false,
+   "via": null,
+   "viaName": "",
+   "where": "notes/senj-second-blazevic-family-2026-12-02.md",
+   "href": "https://github.com/daviddef/TheBlazevic/blob/main/notes/senj-second-blazevic-family-2026-12-02.md",
+   "indexOnly": false,
+   "slug": "marija-tomljanovic-2",
+   "name": "Marija Tomljanovic",
+   "ahn": null
+  },
+  {
+   "kind": "death",
+   "year": "1905",
+   "cite": "Senj deaths 1859–1907 image 605 entry 16 — Died 8 February 1905, aged four, of «Rachitis»: «Blažević Vladimir», a son («sin»), of «Financ. nadstražara Ivana Blaževića i supruge mu Marije», Senj; no sacraments entered; buried at Sv. Vid on 10 February; READ FROM THE IMAGE; ark 3:1:3QS7-899X-14PX",
+   "derived": false,
+   "via": null,
+   "viaName": "",
+   "where": "notes/senj-second-blazevic-family-2026-12-02.md",
+   "href": "https://github.com/daviddef/TheBlazevic/blob/main/notes/senj-second-blazevic-family-2026-12-02.md",
+   "indexOnly": false,
+   "slug": "vladamir-blazevic",
+   "name": "Vladamir Blažević",
+   "ahn": null
+  },
+  {
    "kind": "marriage",
    "year": "1906",
    "cite": "Senj marriages 1859–1920 image 291 entry 21 — 14 October 1906: «Albert Došen pl. od Bilajgrada», 36, born at Arad on 25 November 1870, and «Marija Pilepić», 54, servant, of Karlobag; parents the late Leopold Došen, general, and Albertina née baroness Rohn; the late Vicko Pilepić, seaman, and Matija née Uroda; READ FROM THE IMAGE; ark 3:1:3QSQ-G99X-17QT",
@@ -28739,6 +28781,17 @@
     },
     {
      "kind": "death-of-child",
+     "year": "1905",
+     "cite": "Senj deaths 1859–1907 image 605 entry 16 — His son Vladimir died on 8 February 1905, aged four. The entry gives the father as «Financ. nadstražara Ivana Blaževića», a finance overseer, in the genitive, and the mother as «supruge mu Marije» (his wife Marije); cause «Rachitis»; buried at Sv. Vid on 10 February; READ FROM THE IMAGE; ark 3:1:3QS7-899X-14PX",
+     "derived": false,
+     "via": null,
+     "viaName": "",
+     "where": "notes/senj-second-blazevic-family-2026-12-02.md",
+     "href": "https://github.com/daviddef/TheBlazevic/blob/main/notes/senj-second-blazevic-family-2026-12-02.md",
+     "indexOnly": false
+    },
+    {
+     "kind": "death-of-child",
      "year": "1906",
      "cite": "Senj deaths 1859–1907 image 624 entry 41 — His son Mate died on 4 May 1906. The entry: «Blažević Mate», 15, apprentice opanak-maker, died 4 May 1906, son of Ivan Blažević, retired finance guard, and Marija; buried 6 May; READ FROM THE IMAGE; ark 3:1:3QS7-L99X-1467",
      "derived": false,
@@ -28749,7 +28802,7 @@
      "indexOnly": false
     }
    ],
-   "direct": 7,
+   "direct": 8,
    "derived": 0
   },
   "marija-tomljanovic-2": {
@@ -28825,6 +28878,17 @@
     },
     {
      "kind": "death-of-child",
+     "year": "1905",
+     "cite": "Senj deaths 1859–1907 image 605 entry 16 — Her son Vladimir died on 8 February 1905, aged four. The entry gives her as «supruge mu Marije» (the wife of the finance overseer «Ivana Blaževića»), in the genitive, with no maiden name; cause «Rachitis»; buried at Sv. Vid on 10 February; READ FROM THE IMAGE; ark 3:1:3QS7-899X-14PX",
+     "derived": false,
+     "via": null,
+     "viaName": "",
+     "where": "notes/senj-second-blazevic-family-2026-12-02.md",
+     "href": "https://github.com/daviddef/TheBlazevic/blob/main/notes/senj-second-blazevic-family-2026-12-02.md",
+     "indexOnly": false
+    },
+    {
+     "kind": "death-of-child",
      "year": "1906",
      "cite": "Senj deaths 1859–1907 image 624 entry 41 — Her son Mate died on 4 May 1906. The entry: «Blažević Mate», 15, apprentice opanak-maker, died 4 May 1906, son of Ivan Blažević, retired finance guard, and Marija; buried 6 May; READ FROM THE IMAGE; ark 3:1:3QS7-L99X-1467",
      "derived": false,
@@ -28835,7 +28899,7 @@
      "indexOnly": false
     }
    ],
-   "direct": 7,
+   "direct": 8,
    "derived": 0
   },
   "leon-davorim-krmpotic": {
@@ -39405,6 +39469,26 @@
      "viaName": "",
      "where": "notes/senj-grandic-deaths-2026-12-02.md",
      "href": "https://github.com/daviddef/TheBlazevic/blob/main/notes/senj-grandic-deaths-2026-12-02.md",
+     "indexOnly": false
+    }
+   ],
+   "direct": 1,
+   "derived": 0
+  },
+  "vladamir-blazevic": {
+   "slug": "vladamir-blazevic",
+   "name": "Vladamir Blažević",
+   "ahn": null,
+   "rows": [
+    {
+     "kind": "death",
+     "year": "1905",
+     "cite": "Senj deaths 1859–1907 image 605 entry 16 — Died 8 February 1905, aged four, of «Rachitis»: «Blažević Vladimir», a son («sin»), of «Financ. nadstražara Ivana Blaževića i supruge mu Marije», Senj; no sacraments entered; buried at Sv. Vid on 10 February; READ FROM THE IMAGE; ark 3:1:3QS7-899X-14PX",
+     "derived": false,
+     "via": null,
+     "viaName": "",
+     "where": "notes/senj-second-blazevic-family-2026-12-02.md",
+     "href": "https://github.com/daviddef/TheBlazevic/blob/main/notes/senj-second-blazevic-family-2026-12-02.md",
      "indexOnly": false
     }
    ],

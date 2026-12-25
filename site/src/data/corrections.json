@@ -3934,7 +3934,36 @@
   "what": "Josip Anton Blažević and Joso Blažević are one child, entered in the tree twice",
   "tree": "Two children born in 1894: Josip Anton Blažević, a son of Ivan Blažević and Marija Tomljanović with no death date, and Joso Blažević, who died in 1895, on a second family of Ivana Blažević and Marije",
   "record": "One child: «Josip, Anton», born 15 January 1894 and baptised 17 January, who died at Senj on 13 May 1895, aged one and a half",
-  "why": "The owner of the family tree confirmed on 2 December 2026 that these are one child. It is the only Blažević baptism of 1894 in the births book (image 255 entry 6; snapshot /snapshots/#senj-birth-1894-01-josip-blazevic). The death register has «Joso Blažević», one and a half, on 13 May 1895, a son of «Ivana Blažević» and «Marije», the genitive of Ivan and Marija (image 490 entry 45; snapshot /snapshots/#senj-death-1895-05-joso-blazevic). Joso is a short form of Josip. The record on the second family leaves it; the second family itself is not touched. The tree file is not edited: the merge is written down in this archive’s data (data/tree-merges.tsv) and applied when the pages are built.",
+  "why": "The owner of the family tree confirmed on 2 December 2026 that these are one child. It is the only Blažević baptism of 1894 in the births book (image 255 entry 6; snapshot /snapshots/#senj-birth-1894-01-josip-blazevic). The death register has «Joso Blažević», one and a half, on 13 May 1895, a son of «Ivana Blažević» and «Marije», the genitive of Ivan and Marija (image 490 entry 45; snapshot /snapshots/#senj-death-1895-05-joso-blazevic). Joso is a short form of Josip. The record on the second family leaves it; the second family itself is the subject of the entry for Ivan Blažević: it is the same couple. The tree file is not edited: the merge is written down in this archive’s data (data/tree-merges.tsv) and applied when the pages are built.",
   "href": "/duplicates"
+ },
+ {
+  "id": "@I508307@",
+  "kind": "corrected",
+  "label": "Corrected — two records, one couple, published as one",
+  "what": "Ivan Blažević and «Ivana Blažević» are one man, entered in the tree twice, with his wife Marija Tomljanović and «Marije»",
+  "tree": "Two couples: Ivan Blažević and Marija Tomljanović, with five children baptised from 1885 to 1894, and «Ivana Blažević», recorded as a man, and «Marije», with a son Vladamir who died in 1905",
+  "record": "One couple: Ivan Blažević, a finance guard at Senj, and Marija née Tomljanović, whose son Vladimir died on 8 February 1905, aged four",
+  "why": "The owner of the family tree confirmed on 2 December 2026 that these are one couple. The registers write the parents of one child both ways. The baptism of 1894 names «Ivan Blažević» and «Marija r. Tomljanović» (Senj births 1878–1894 image 255 entry 6); the death of that child in 1895 names «Ivana Blažević» and «Marije» (Senj deaths 1859–1907 image 490 entry 45); and the death of Vladimir in 1905 names «Financ. nadstražara Ivana Blaževića i supruge mu Marije» (image 605 entry 16; snapshot /snapshots/#senj-death-1905-02-vladimir-blazevic). Ivana and Marije are the genitive of Ivan and Marija, as a register writes a parent’s name; the father is a finance guard in the baptisms of 1885, 1888 and 1890 and an overseer of the finance guard in 1905, at Senj throughout, and the births book of 1878–1894 has no other Blažević father called Ivan at Senj. The tree’s record of the father, entered as a man called «Ivana», was hung on a family of an unnamed father and thirteen other children; the parents of the surviving record stand, and it leaves that family’s children. The two families of the couple are one family with six children. The tree file is not edited: the merge is written down in this archive’s data (data/tree-merges.tsv) and applied when the pages are built.",
+  "href": "/duplicates"
+ },
+ {
+  "id": "@I508308@",
+  "kind": "corrected",
+  "label": "Corrected — two records, one couple, published as one",
+  "what": "Marija Tomljanović and «Marije» are one woman, entered in the tree twice",
+  "tree": "«Marije», with no surname, the wife of «Ivana Blažević» and the mother of Vladamir, and Marija Tomljanović, the wife of Ivan Blažević",
+  "record": "One woman: Marija née Tomljanović, wife of the finance guard Ivan Blažević; the register of 1905 writes her «Marije», in the genitive, without her maiden name",
+  "why": "The owner of the family tree confirmed on 2 December 2026 that these are one couple. It is the same couple as the entry for Ivan Blažević (the registers of 1894, 1895 and 1905 write the parents the same two ways) and «Marije» is the genitive of Marija. The two families of the couple are one family. The tree file is not edited: the merge is written down in this archive’s data (data/tree-merges.tsv) and applied when the pages are built.",
+  "href": "/duplicates"
+ },
+ {
+  "id": "@I508711@",
+  "kind": "upgraded",
+  "what": "Death",
+  "tree": "Died in 1905, with no day",
+  "record": "Died at Senj on 8 February 1905, aged four, of rachitis; buried at Sv. Vid on 10 February. The register writes the name Vladimir; the tree has Vladamir",
+  "why": "Senj deaths 1859–1907 image 605 entry 16, read at full size. Snapshot /snapshots/#senj-death-1905-02-vladimir-blazevic.",
+  "href": "/people/vladamir-blazevic/"
  }
 ]
