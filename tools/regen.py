@@ -89,6 +89,10 @@ HAND_KEPT = {
     "era-snapshot.json":     "the Record Atlas's region eras as this archive committed them, rebuilt deliberately by tools/build_era.py --snapshot from a copy of "
                              "the Atlas's context.json (the file records the contract's version and sha256); nothing in a build reads the Atlas; check:era holds "
                              "the built pages to it",
+    "atlas-events.json":     "the Record Atlas's dated mass-death events, in full, for the events this archive's Roots & Routes slice names (the input of «What was happening "
+                             "around them» on a person page), built by the kit's tools/build_atlas_events.py from data/tree-page/atlas-data.json and the Atlas's "
+                             "mass-death-events.json (it needs the Atlas checkout, which CI does not have, so CI cannot re-derive it); check:events holds it to the "
+                             "slice and, where the Atlas is present, to the Atlas",
 }
 
 ORDER = [

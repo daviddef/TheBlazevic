@@ -34,6 +34,10 @@ import PersonLore from "@daviddef/archive-kit/components/PersonLore.astro";
 import PersonRootsViews from "@daviddef/archive-kit/components/PersonRootsViews.astro";
 import PersonLooked from "@daviddef/archive-kit/components/PersonLooked.astro";
 import { lookedFor, OUTCOMES as LOOKED_OUTCOMES } from "../../lib/looked.js";
+import PersonWorldAround from "@daviddef/archive-kit/components/PersonWorldAround.astro";
+import { worldFor } from "../../lib/worldAround.js";
+import atlasSlice from "../../../../data/tree-page/atlas-data.json";
+import atlasEvents from "../../data/atlas-events.json";
 import { storyOf, hasStory, ancestryOf, GRADE_SAY } from "@daviddef/archive-kit/lib/personstory.js";
 import { STORIES } from "../../lib/lifeStories.js";
 import { bySlug, hasPage, livingSlugs, drawn, TREE_BY, gedYear } from "../../lib/storyFamily.js";
@@ -297,6 +301,10 @@ const PID = String(p.id).replace(/@/g, "");
    by person, and the volumes the Record Atlas lists there that nobody has opened for the name. Story mode only and never a living person's page; null (no section)
    unless a search or a place held matches. How the rows are matched, and what is left out, is the header of tools/build_looked.py. */
 const LOOKED = STORYMODE ? lookedFor(p) : null;
+/* WHAT WAS HAPPENING AROUND THEM (kit #world, Kit PR #57): the mass-death events the Record Atlas dates and places at somewhere this person is dated at, in the years
+   they could have been there. Story mode only; never a living person (not computed), and not a person born inside the living window (the living-years gate
+   reads a year beside a birth). lib/worldAround.js says which places and years count. */
+const WORLD = STORYMODE && !LIVE && !LATE ? worldFor(p, atlasSlice, atlasEvents) : [];
 /* a spouse is told in the record table: the story's stops hold no spouse. A living spouse is a name and nothing more (no date, no place). */
 const spouseLine = (r) => ({ name: displayName(r.name, { style: "titleCase" }), href: r.slug && hasPage.has(r.slug) ? u(`/people/${r.slug}/`) : "",
   living: livingRow(r) || isLivingKit({ id: r.id || r.slug, born: canonDate(r.born), died: canonDate(r.died), ...ruleOf(r.born, r.died), saidLiving: r.living === true || undefined, citations: [] }, RULE),
@@ -326,6 +334,7 @@ const SPOUSES = STORYMODE && !OWN ? spouses.filter((r) => !heldOutRow(r)).map(sp
 
     {STORYMODE && <Fragment slot="story"><PersonStory stages={STORY} md={(x) => mdNote(x)} gradeSay={GRADE_SAY} u={u} /></Fragment>}
     {STORYMODE && drawn.has(PID) && <Fragment slot="where"><PersonRootsViews pid={PID} u={u} /></Fragment>}
+    {WORLD.length > 0 && <Fragment slot="world"><PersonWorldAround events={WORLD} name={displayName(p.name, { style: "titleCase" }).split(" ")[0]} /></Fragment>}
     {LOOKED && <Fragment slot="looked"><PersonLooked rows={LOOKED.rows} places={LOOKED.places} names={LOOKED.names} span={LOOKED.span} outcomes={LOOKED_OUTCOMES} cap={8} u={u} moreHref="/searched/" moreLabel="the search register" /></Fragment>}
     {LS && <Fragment slot="lore"><PersonLore claims={LS.lore || []} u={u} md={(x) => mdNote(x)} dek={LS.loreDek} /></Fragment>}
 
