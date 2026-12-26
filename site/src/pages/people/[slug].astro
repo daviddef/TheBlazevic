@@ -299,7 +299,7 @@ const STORYMODE = !LIVE && !!FAM && (!!LS || hasStory(STORY));
 const PID = String(p.id).replace(/@/g, "");
 /* WHERE WE HAVE LOOKED (kit #looked, 5 November 2026): the searches in the search register made for this person's surname family at their places, by tag and never
    by person, and the volumes the Record Atlas lists there that nobody has opened for the name. Story mode only and never a living person's page; null (no section)
-   unless a search or a place held matches. How the rows are matched, and what is left out, is the header of tools/build_looked.py. */
+   unless a search or a place held matches. How the rows are matched, and what is left out, is the header of the kit's tools/build_looked.py (kit/docs/looked-standard.md). */
 const LOOKED = STORYMODE ? lookedFor(p) : null;
 /* WHAT WAS HAPPENING AROUND THEM (kit #world, Kit PR #57): the mass-death events the Record Atlas dates and places at somewhere this person is dated at, in the years
    they could have been there. Story mode only; never a living person (not computed), and not a person born inside the living window (the living-years gate

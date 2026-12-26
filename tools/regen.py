@@ -83,7 +83,7 @@ HAND_KEPT = {
     "lines.json":            "the lines of a surname — which families of one name are kept in separate lanes until a document joins them. Conclusions somebody reached",
     "era-places.json":       "the place -> Record Atlas region table behind the «at the time» notes, built by tools/build_era.py from data/era-ground.tsv and "
                              "data/era-towns.tsv (a decision made place by place, not derived from the GEDCOM); check:era-ground holds the file to the rows",
-    "looked.json":           "the input of the kit's #looked section («Where we have looked» on a person page), built by tools/build_looked.py from the search register, "
+    "looked.json":           "the input of the kit's #looked section («Where we have looked» on a person page), built by the kit's tools/build_looked.py through tools/looked_adapter.py from the search register, "
                              "the people records, the Roots & Routes Atlas place data and the Record Atlas surname catalogue (it needs the Atlas checkout, which CI "
                              "does not have, so CI cannot re-derive it); check:looked holds it to the sha256 of every input it was built from",
     "era-snapshot.json":     "the Record Atlas's region eras as this archive committed them, rebuilt deliberately by tools/build_era.py --snapshot from a copy of "
