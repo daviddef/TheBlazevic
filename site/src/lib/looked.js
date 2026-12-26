@@ -1,5 +1,5 @@
 /* «WHERE WE HAVE LOOKED» for one person: the input of the kit's #looked section (kit/lib/personlooked.js), built from site/src/data/looked.json, which
-   tools/build_looked.py writes from the search register, the Roots & Routes Atlas place data and the Record Atlas surname catalogue (the file's own header
+   the kit's tools/build_looked.py (through tools/looked_adapter.py) writes from the search register, the Roots & Routes Atlas place data and the Record Atlas surname catalogue (the file's own header
    says what it matches and what it leaves out). A row reaches a person by TAG: the surname family and a place the person's own record names. Never by
    person. Nothing here reads a living person: the page passes only a person who has died, and a row carries sources, surnames and places only.
 
@@ -8,7 +8,7 @@ import looked from "../data/looked.json";
 import { gedYear } from "./storyFamily.js";
 
 const fold = (s) => String(s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z0-9]/g, "");
-/* the same tokens tools/build_looked.py place_tokens makes: each comma part, a trailing house number removed, folded */
+/* the same tokens the kit's tools/build_looked.py place_tokens makes: each comma part, a trailing house number removed, folded */
 const tokens = (s) => String(s || "").split(",").map((x) => fold(x.trim().replace(/\s+\d+[a-z]?$/i, ""))).filter(Boolean);
 const rank = { covered: 0, unknown: 1, missed: 2 };
 
