@@ -7,6 +7,12 @@ import { chartGroups } from "../lib/marriedin.js";
 import SovereigntyTimeline from "@daviddef/archive-kit/components/SovereigntyTimeline.astro";
 import WaysIn from "@daviddef/archive-kit/components/WaysIn.astro";
 import Descent from "@daviddef/archive-kit/components/Descent.astro";
+import HomeViews from "@daviddef/archive-kit/components/HomeViews.astro";
+import story from "../data/story.json";
+import questionsData from "../data/questions.json";
+/* The people file the /roots/ viewer is built from (tools/build-tree-page.py; living people are omitted from it). HomeViews draws one star for
+   each dead, drawn person in it, with no name, and stops the build if a star could be a living person. */
+import treeFile from "../../../data/tree-page/tree.json";
 import { u } from "../lib/url.js";
 import recent from "../data/recent.json";
 import line from "../data/line.json";
@@ -79,6 +85,24 @@ const spineRows = line.map((p) => {
    Hedviga's marriage out of this archive reaches the Istrian one. */
 const familyDoors = families.map((f) => ({ label: f.label, href: `/${f.slug}/` }));
 
+/* THE FOUR PICTURES under the doors (Kit HomeViews, 27 December 2026).
+   COMPASS: the moves the story already draws on its two maps (story.json: places with coordinates, legs with the years the archive can give
+   and how well each is known). The one leg marked living (South Africa to Australia) is left out; no living person is placed or dated here.
+   ORBIT: the tree file above, stars only, nobody named. CANVAS: the descent's rows. PLAN: the open questions, in the page's own order; every
+   question not marked answered is open (none is marked blocked). */
+const storyLegs = story.maps.flatMap((m) => {
+  const P = Object.fromEntries(m.places.map((p) => [p.id, p]));
+  return m.legs.filter((l) => !l.living).map((l) => ({
+    from: { name: P[l.from].name, lat: P[l.from].lat, lon: P[l.from].lon },
+    to: { name: P[l.to].name, lat: P[l.to].lat, lon: P[l.to].lon },
+    when: l.years || "",
+    grade: l.grade,
+  }));
+});
+const openQuestions = questionsData.rows
+  .filter((r) => r.state !== "answered")
+  .map((r) => ({ q: String(r.q).replace(/<[^>]*>/g, ""), status: "open" }));
+
 ---
 <Base title="The Blažević Archive" bare
   dek="An evidence-first archive for the family of Hedviga Blažević of Senj.">
@@ -135,6 +159,11 @@ const familyDoors = families.map((f) => ({ label: f.label, href: `/${f.slug}/` }
     { href: u("/direct-line/"), name: "The spine, nine generations", blurb: "Seventy named ancestors, the earliest born about 1717, with every claim labelled as sourced, reasoned in the open, or something the family says.", cta: "Follow the line →" },
     { href: u("/senj-1943/"), name: "Senj, 1943", blurb: "What happened to the town, and to this family in it. The hardest page in the archive to write and the one it exists for.", cta: "Read it →" },
   ]} />
+
+  <HomeViews archive="blazevic" legs={storyLegs} tree={treeFile} rows={spineRows} questions={openQuestions}
+             livingIds={livingRows.map((r) => r.slug)}
+             planHref={u("/open-questions/")} planLabel="Open the questions" u={u} />
+
   <section class="feat">
     <h2 style="margin-top:6px">Where this family can actually be put</h2>
     <p class="dek" style="margin-top:10px">Almost all of it inside one mountain county, and then Port Pirie. <strong>Every dot is a place this archive can put a named person in, and its size is how many stand there.</strong> The biggest are labelled; the colours are this archive's own regions. The coast and the borders under them are real — Natural Earth, clipped to this frame — so a dot can be read as somewhere rather than as a position in an empty box.</p>
